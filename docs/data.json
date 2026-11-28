@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-27T21:49:18.422459+00:00",
+  "generated_at": "2026-11-28T20:45:30.331869+00:00",
   "composite": {
-    "status": "Mild Watch",
-    "watches": 2,
-    "alerts": 0,
-    "vix_term_note": null,
+    "status": "Elevated",
+    "watches": 1,
+    "alerts": 1,
+    "vix_term_note": "VIX term structure is inverted (VIX9D > VIX3M), confirming acute stress \u2014 escalated the VIX flag from watch to alert in the composite.",
     "crisis_override_note": null
   },
   "indicators": {
     "t10y2y": {
       "label": "10Y-2Y Treasury Spread",
-      "latest_date": "2026-11-25",
-      "latest_value": 0.24,
+      "latest_date": "2026-11-27",
+      "latest_value": 0.25,
       "unit": "pp",
       "status": "Watch",
       "thresholds": "Calm >0.25 \u00b7 Watch 0\u20130.25 \u00b7 Alert <0",
@@ -255,6 +255,10 @@
         {
           "date": "2026-11-25",
           "value": 0.24
+        },
+        {
+          "date": "2026-11-27",
+          "value": 0.25
         }
       ]
     },
@@ -797,13 +801,13 @@
     },
     "vix_term": {
       "label": "VIX Term Structure (VIX3M \u2212 VIX9D)",
-      "latest_date": "2026-11-26",
-      "vix9d": null,
-      "vix": 26.8,
-      "vix3m": null,
-      "spread": null,
+      "latest_date": "2026-11-27",
+      "vix9d": 24.1,
+      "vix": 23.81,
+      "vix3m": 23.82,
+      "spread": -0.28000000000000114,
       "unit": "",
-      "status": null,
+      "status": "Alert",
       "thresholds": "Calm: spread \u22652 (contango) \u00b7 Watch 0\u20132 (flattening) \u00b7 Alert <0 (inverted)",
       "history": [
         {
@@ -1189,14 +1193,20 @@
           "vix9d": null,
           "vix": 26.8,
           "vix3m": null
+        },
+        {
+          "date": "2026-11-27",
+          "vix9d": 24.1,
+          "vix": 23.81,
+          "vix3m": 23.82
         }
       ]
     },
     "dxy": {
       "label": "US Dollar Index (DXY)",
       "latest_date": "2026-11-27",
-      "latest_value": 104.01399993896484,
-      "pct_change_20d": 2.094623815348877,
+      "latest_value": 104.01000213623047,
+      "pct_change_20d": 2.090699784290621,
       "unit": "",
       "status": "Watch",
       "thresholds": "Based on 20-day move: Calm <2% \u00b7 Watch 2\u20134% \u00b7 Alert >4%",
@@ -1459,17 +1469,17 @@
         },
         {
           "date": "2026-11-27",
-          "value": 104.01399993896484
+          "value": 104.01000213623047
         }
       ]
     },
     "gold": {
       "label": "Gold (GC=F)",
       "latest_date": "2026-11-27",
-      "latest_value": 3668.5,
-      "pct_change_20d": -5.909356693288008,
+      "latest_value": 3639.60009765625,
+      "pct_change_20d": -6.650588914365994,
       "unit": "$",
-      "status": "Calm",
+      "status": "Watch",
       "thresholds": "Based on 20-day move: Calm <6% \u00b7 Watch 6\u201312% \u00b7 Alert >12%",
       "history": [
         {
@@ -1730,7 +1740,7 @@
         },
         {
           "date": "2026-11-27",
-          "value": 3668.5
+          "value": 3639.60009765625
         }
       ]
     }
@@ -1787,9 +1797,39 @@
         "headline": null
       }
     ],
-    "last_refreshed": "2026-11-27T21:49:16.565317+00:00"
+    "last_refreshed": "2026-11-28T20:45:28.900156+00:00"
   },
   "headlines": [
+    {
+      "headline": "T Stamp president Andrew Carl Gowasack buys $4,850 in company stock",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/insider-trading-news/t-stamp-president-andrew-carl-gowasack-buys-4850-in-company-stock-93CH-5054387",
+      "published_at": "2026-11-28T20:00:49+00:00"
+    },
+    {
+      "headline": "5.0 earthquake strikes near Los Angeles, no major damage reported",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/stock-market-news/50-earthquake-strikes-near-los-angeles-no-major-damage-reported-93CH-5054384",
+      "published_at": "2026-11-28T19:54:55+00:00"
+    },
+    {
+      "headline": "Thailand eyes EU trade deal by end of 2027, PM says after U.S. pact",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/stock-market-news/thailand-eyes-eu-trade-deal-by-end-of-2027-pm-says-after-us-pact-93CH-5054382",
+      "published_at": "2026-11-28T19:40:21+00:00"
+    },
+    {
+      "headline": "Volkswagen stock fights $1.2B India tax demand, citing rival imports, Reuters reports",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/stock-market-news/volkswagen-stock-fights-12b-india-tax-demand-citing-rival-imports-reuters-reports-93CH-5054380",
+      "published_at": "2026-11-28T19:17:41+00:00"
+    },
+    {
+      "headline": "These tech stocks may let you play defense without giving up on AI",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e2c5b1c4-3da2-4a87-923e-a80dd280bd48&mod=mw_rss_bulletins",
+      "published_at": "2026-11-28T14:13:16+00:00"
+    },
     {
       "headline": "enCore Energy receives Nasdaq notice for minimum bid price non-compliance",
       "source": "Investing.com",
@@ -1819,36 +1859,6 @@
       "source": "MarketWatch",
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d9baf9af-37f0-4df3-8934-42c904ceaf6a&mod=mw_rss_bulletins",
       "published_at": "2026-11-27T21:26:25+00:00"
-    },
-    {
-      "headline": "Dow, S&P 500 clinch best weekly gains of the year",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e1eacab1-b5ac-4df2-b12a-4dcad71d6731&mod=mw_rss_bulletins",
-      "published_at": "2026-11-27T18:02:49+00:00"
-    },
-    {
-      "headline": "The artificial-intelligence trade is breaking a foundational rule of economics",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=4c739c92-c54a-45fa-b6c2-c097bffefee1&mod=mw_rss_bulletins",
-      "published_at": "2026-11-27T17:02:29+00:00"
-    },
-    {
-      "headline": "Here's how to spot Black Friday shopping scams",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5455d023-a5b5-42c7-9e1a-b5d81111b221&mod=mw_rss_bulletins",
-      "published_at": "2026-11-27T15:18:08+00:00"
-    },
-    {
-      "headline": "Bradesco\u2019s Trabuco accepts invitation to be Brazil\u2019s finance minister, source says",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/stock-market-news/brazils-lula-sounds-out-bradescochairman-as-finance-minister-sources-say-5052498",
-      "published_at": "2026-11-26T22:00:38+00:00"
-    },
-    {
-      "headline": "Loonie weakens amid Thanksgiving holiday lull, Canadian labor market data",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/forex-news/loonie-weakens-amid-thanksgiving-holiday-lull-canadian-labor-market-data-5052729",
-      "published_at": "2026-11-26T21:58:03+00:00"
     }
   ]
 }
