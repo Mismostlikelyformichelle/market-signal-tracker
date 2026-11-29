@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T20:45:30.331869+00:00",
+  "generated_at": "2026-11-29T21:09:43.824057+00:00",
   "composite": {
     "status": "Elevated",
     "watches": 1,
@@ -1476,10 +1476,10 @@
     "gold": {
       "label": "Gold (GC=F)",
       "latest_date": "2026-11-27",
-      "latest_value": 3639.60009765625,
-      "pct_change_20d": -6.650588914365994,
+      "latest_value": 3668.5,
+      "pct_change_20d": -5.909356693288008,
       "unit": "$",
-      "status": "Watch",
+      "status": "Calm",
       "thresholds": "Based on 20-day move: Calm <6% \u00b7 Watch 6\u201312% \u00b7 Alert >12%",
       "history": [
         {
@@ -1740,7 +1740,7 @@
         },
         {
           "date": "2026-11-27",
-          "value": 3639.60009765625
+          "value": 3668.5
         }
       ]
     }
@@ -1797,9 +1797,51 @@
         "headline": null
       }
     ],
-    "last_refreshed": "2026-11-28T20:45:28.900156+00:00"
+    "last_refreshed": "2026-11-29T21:09:42.332269+00:00"
   },
   "headlines": [
+    {
+      "headline": "Which strategies performed best and worst in Q3 2026?",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/stock-market-news/which-strategies-performed-best-and-worst-in-q3-2026-5054618",
+      "published_at": "2026-11-29T20:50:33+00:00"
+    },
+    {
+      "headline": "United States Lime & Minerals director sells $2.2M in stock",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/insider-trading-news/united-states-lime--minerals-director-sells-22m-in-stock-93CH-5054707",
+      "published_at": "2026-11-29T20:30:56+00:00"
+    },
+    {
+      "headline": "Veeva Systems director Priscilla Hung sells $195,780 in stock",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/insider-trading-news/veeva-systems-director-priscilla-hung-sells-195780-in-stock-93CH-5054697",
+      "published_at": "2026-11-29T20:16:13+00:00"
+    },
+    {
+      "headline": "Magnite director Paul Caine sells $117,650 in stock",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/insider-trading-news/magnite-director-paul-caine-sells-117650-in-stock-93CH-5054696",
+      "published_at": "2026-11-29T20:16:08+00:00"
+    },
+    {
+      "headline": "The stock-market warning signs just beneath the surface of last week\u2019s rebound",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2aabae71-3630-4ebb-8d98-07bfe08321bd&mod=mw_rss_bulletins",
+      "published_at": "2026-11-29T16:18:25+00:00"
+    },
+    {
+      "headline": "Economic calendar: It\u2019s a big week for job-market data",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=95c0ea13-8ad2-4f4d-96f3-a0d06fd565d2&mod=mw_rss_bulletins",
+      "published_at": "2026-11-29T14:37:47+00:00"
+    },
+    {
+      "headline": "A stock-market bottom may be forming. The Fed remains a wild card.",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=edd115cc-c3e9-45cf-885e-0687fd1b5b9d&mod=mw_rss_bulletins",
+      "published_at": "2026-11-29T14:08:58+00:00"
+    },
     {
       "headline": "T Stamp president Andrew Carl Gowasack buys $4,850 in company stock",
       "source": "Investing.com",
@@ -1817,48 +1859,6 @@
       "source": "Investing.com",
       "link": "https://www.investing.com/news/stock-market-news/thailand-eyes-eu-trade-deal-by-end-of-2027-pm-says-after-us-pact-93CH-5054382",
       "published_at": "2026-11-28T19:40:21+00:00"
-    },
-    {
-      "headline": "Volkswagen stock fights $1.2B India tax demand, citing rival imports, Reuters reports",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/stock-market-news/volkswagen-stock-fights-12b-india-tax-demand-citing-rival-imports-reuters-reports-93CH-5054380",
-      "published_at": "2026-11-28T19:17:41+00:00"
-    },
-    {
-      "headline": "These tech stocks may let you play defense without giving up on AI",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e2c5b1c4-3da2-4a87-923e-a80dd280bd48&mod=mw_rss_bulletins",
-      "published_at": "2026-11-28T14:13:16+00:00"
-    },
-    {
-      "headline": "enCore Energy receives Nasdaq notice for minimum bid price non-compliance",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/sec-filings/encore-energy-receives-nasdaq-notice-for-minimum-bid-price-noncompliance-93CH-5053899",
-      "published_at": "2026-11-27T21:41:15+00:00"
-    },
-    {
-      "headline": "Longeveron appoints CEO Paul Lehr to board and approves retention bonus",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/sec-filings/longeveron-appoints-ceo-paul-lehr-to-board-and-approves-retention-bonus-93CH-5053891",
-      "published_at": "2026-11-27T21:36:46+00:00"
-    },
-    {
-      "headline": "IPST faces Nasdaq delisting risk over missing quarterly report",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/company-news/ipst-faces-nasdaq-delisting-risk-over-missing-quarterly-report-93CH-5053890",
-      "published_at": "2026-11-27T21:36:28+00:00"
-    },
-    {
-      "headline": "Why is Strategy stock gaining today?",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-strategy-stock-gaining-today-93CH-5053886",
-      "published_at": "2026-11-27T21:31:59+00:00"
-    },
-    {
-      "headline": "These stocks soared the most during the wild week on Wall Street",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d9baf9af-37f0-4df3-8934-42c904ceaf6a&mod=mw_rss_bulletins",
-      "published_at": "2026-11-27T21:26:25+00:00"
     }
   ]
 }
