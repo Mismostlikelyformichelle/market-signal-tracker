@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T21:09:43.824057+00:00",
+  "generated_at": "2026-12-01T03:35:03.416501+00:00",
   "composite": {
     "status": "Elevated",
     "watches": 1,
@@ -10,20 +10,12 @@
   "indicators": {
     "t10y2y": {
       "label": "10Y-2Y Treasury Spread",
-      "latest_date": "2026-11-27",
-      "latest_value": 0.25,
+      "latest_date": "2026-11-30",
+      "latest_value": 0.19,
       "unit": "pp",
       "status": "Watch",
       "thresholds": "Calm >0.25 \u00b7 Watch 0\u20130.25 \u00b7 Alert <0",
       "history": [
-        {
-          "date": "2026-08-31",
-          "value": 0.41
-        },
-        {
-          "date": "2026-09-01",
-          "value": 0.4
-        },
         {
           "date": "2026-09-02",
           "value": 0.4
@@ -259,26 +251,22 @@
         {
           "date": "2026-11-27",
           "value": 0.25
+        },
+        {
+          "date": "2026-11-30",
+          "value": 0.19
         }
       ]
     },
     "hy": {
       "label": "ICE BofA High Yield Spread",
-      "latest_date": "2026-11-26",
-      "latest_value": 3.77,
-      "latest_value_bps": 377.0,
+      "latest_date": "2026-11-27",
+      "latest_value": 3.68,
+      "latest_value_bps": 368.0,
       "unit": "pp",
       "status": "Calm",
       "thresholds": "Calm <400bps \u00b7 Watch 400\u2013500bps \u00b7 Alert >500bps",
       "history": [
-        {
-          "date": "2026-08-31",
-          "value": 2.63
-        },
-        {
-          "date": "2026-09-01",
-          "value": 2.65
-        },
         {
           "date": "2026-09-02",
           "value": 2.66
@@ -526,25 +514,21 @@
         {
           "date": "2026-11-26",
           "value": 3.77
+        },
+        {
+          "date": "2026-11-27",
+          "value": 3.68
         }
       ]
     },
     "vix": {
       "label": "VIX (Close)",
-      "latest_date": "2026-11-27",
-      "latest_value": 23.809999465942383,
+      "latest_date": "2026-11-30",
+      "latest_value": 21.959999084472656,
       "unit": "",
       "status": "Elevated",
       "thresholds": "Calm <15 \u00b7 Normal 15\u201320 \u00b7 Elevated 20\u201325 \u00b7 High >25",
       "history": [
-        {
-          "date": "2026-08-31",
-          "value": 14.920000076293945
-        },
-        {
-          "date": "2026-09-01",
-          "value": 16.34000015258789
-        },
         {
           "date": "2026-09-02",
           "value": 15.199999809265137
@@ -796,32 +780,24 @@
         {
           "date": "2026-11-27",
           "value": 23.809999465942383
+        },
+        {
+          "date": "2026-11-30",
+          "value": 21.959999084472656
         }
       ]
     },
     "vix_term": {
       "label": "VIX Term Structure (VIX3M \u2212 VIX9D)",
-      "latest_date": "2026-11-27",
-      "vix9d": 24.1,
-      "vix": 23.81,
-      "vix3m": 23.82,
-      "spread": -0.28000000000000114,
+      "latest_date": "2026-11-30",
+      "vix9d": 22.89,
+      "vix": 21.96,
+      "vix3m": 22.63,
+      "spread": -0.26000000000000156,
       "unit": "",
       "status": "Alert",
       "thresholds": "Calm: spread \u22652 (contango) \u00b7 Watch 0\u20132 (flattening) \u00b7 Alert <0 (inverted)",
       "history": [
-        {
-          "date": "2026-08-31",
-          "vix9d": 12.34,
-          "vix": 14.92,
-          "vix3m": 17.53
-        },
-        {
-          "date": "2026-09-01",
-          "vix9d": 14.33,
-          "vix": 16.34,
-          "vix3m": 18.33
-        },
         {
           "date": "2026-09-02",
           "vix9d": 12.57,
@@ -1199,26 +1175,24 @@
           "vix9d": 24.1,
           "vix": 23.81,
           "vix3m": 23.82
+        },
+        {
+          "date": "2026-11-30",
+          "vix9d": 22.89,
+          "vix": 21.96,
+          "vix3m": 22.63
         }
       ]
     },
     "dxy": {
       "label": "US Dollar Index (DXY)",
-      "latest_date": "2026-11-27",
-      "latest_value": 104.01000213623047,
-      "pct_change_20d": 2.090699784290621,
+      "latest_date": "2026-11-30",
+      "latest_value": 104.3550033569336,
+      "pct_change_20d": 2.5601998593941953,
       "unit": "",
       "status": "Watch",
       "thresholds": "Based on 20-day move: Calm <2% \u00b7 Watch 2\u20134% \u00b7 Alert >4%",
       "history": [
-        {
-          "date": "2026-08-31",
-          "value": 99.43000030517578
-        },
-        {
-          "date": "2026-09-01",
-          "value": 99.66999816894531
-        },
         {
           "date": "2026-09-02",
           "value": 99.55999755859375
@@ -1470,26 +1444,22 @@
         {
           "date": "2026-11-27",
           "value": 104.01000213623047
+        },
+        {
+          "date": "2026-11-30",
+          "value": 104.3550033569336
         }
       ]
     },
     "gold": {
       "label": "Gold (GC=F)",
-      "latest_date": "2026-11-27",
-      "latest_value": 3668.5,
-      "pct_change_20d": -5.909356693288008,
+      "latest_date": "2026-11-30",
+      "latest_value": 3638.699951171875,
+      "pct_change_20d": -8.335855963923082,
       "unit": "$",
-      "status": "Calm",
+      "status": "Watch",
       "thresholds": "Based on 20-day move: Calm <6% \u00b7 Watch 6\u201312% \u00b7 Alert >12%",
       "history": [
-        {
-          "date": "2026-08-31",
-          "value": 4431.10009765625
-        },
-        {
-          "date": "2026-09-01",
-          "value": 4348.0
-        },
         {
           "date": "2026-09-02",
           "value": 4366.2998046875
@@ -1740,7 +1710,11 @@
         },
         {
           "date": "2026-11-27",
-          "value": 3668.5
+          "value": 3639.60009765625
+        },
+        {
+          "date": "2026-11-30",
+          "value": 3638.699951171875
         }
       ]
     }
@@ -1797,68 +1771,68 @@
         "headline": null
       }
     ],
-    "last_refreshed": "2026-11-29T21:09:42.332269+00:00"
+    "last_refreshed": "2026-12-01T03:35:01.865526+00:00"
   },
   "headlines": [
+    {
+      "headline": "Asia\u2019s factory activity expands, outlook clouded by AI uncertainty",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/economic-indicators/asias-factory-activity-expands-outlook-clouded-by-ai-uncertainty-5057335",
+      "published_at": "2026-12-01T03:12:22+00:00"
+    },
+    {
+      "headline": "Workhorse director Paul Timothy Savoie buys $10,125 in stock",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/insider-trading-news/workhorse-director-paul-timothy-savoie-buys-10125-in-stock-93CH-5057330",
+      "published_at": "2026-12-01T03:04:49+00:00"
+    },
+    {
+      "headline": "Major owner Gary Magness buys $150k in Workhorse Group stock",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/insider-trading-news/major-owner-gary-magness-buys-150k-in-workhorse-group-stock-93CH-5057324",
+      "published_at": "2026-12-01T03:01:21+00:00"
+    },
+    {
+      "headline": "Carl Icahn sells $55.8M in Centuri Holdings stock",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/insider-trading-news/carl-icahn-sells-558m-in-centuri-holdings-stock-93CH-5057323",
+      "published_at": "2026-12-01T03:01:01+00:00"
+    },
+    {
+      "headline": "This new $1,000 tax break is another great reason to donate on Giving Tuesday",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=16981973-d841-4a5a-b1c3-81eed4e31651&mod=mw_rss_bulletins",
+      "published_at": "2026-12-01T00:48:03+00:00"
+    },
+    {
+      "headline": "I'm 73 with $88,000 in RMDs coming next year. How can I keep my taxes low?",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b4424676-eecd-4c2b-9411-eca501259af2&mod=mw_rss_bulletins",
+      "published_at": "2026-11-30T23:13:03+00:00"
+    },
+    {
+      "headline": "Will stocks rise in December? What history shows for the Dow, S&P 500 and Nasdaq",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=72198529-e586-46cf-a7d0-744efb29f6ea&mod=mw_rss_bulletins",
+      "published_at": "2026-11-30T22:32:56+00:00"
+    },
+    {
+      "headline": "A SpaceX-Tesla merger would finally give Elon Musk the control he seeks",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=62da2977-c706-4cd6-bfaf-24494f97aa3c&mod=mw_rss_bulletins",
+      "published_at": "2026-11-30T21:26:41+00:00"
+    },
+    {
+      "headline": "Mike Khouw: Costco has returned more than 700% in the past 10 years. I\u2019m buying it into next week\u2019s earnings",
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/11/30/costco-has-returned-more-than-700percent-in-the-past-10-years-mike-khouw-is-buying-it.html",
+      "published_at": "2026-11-30T17:37:30+00:00"
+    },
     {
       "headline": "Which strategies performed best and worst in Q3 2026?",
       "source": "Investing.com",
       "link": "https://www.investing.com/news/stock-market-news/which-strategies-performed-best-and-worst-in-q3-2026-5054618",
       "published_at": "2026-11-29T20:50:33+00:00"
-    },
-    {
-      "headline": "United States Lime & Minerals director sells $2.2M in stock",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/insider-trading-news/united-states-lime--minerals-director-sells-22m-in-stock-93CH-5054707",
-      "published_at": "2026-11-29T20:30:56+00:00"
-    },
-    {
-      "headline": "Veeva Systems director Priscilla Hung sells $195,780 in stock",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/insider-trading-news/veeva-systems-director-priscilla-hung-sells-195780-in-stock-93CH-5054697",
-      "published_at": "2026-11-29T20:16:13+00:00"
-    },
-    {
-      "headline": "Magnite director Paul Caine sells $117,650 in stock",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/insider-trading-news/magnite-director-paul-caine-sells-117650-in-stock-93CH-5054696",
-      "published_at": "2026-11-29T20:16:08+00:00"
-    },
-    {
-      "headline": "The stock-market warning signs just beneath the surface of last week\u2019s rebound",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2aabae71-3630-4ebb-8d98-07bfe08321bd&mod=mw_rss_bulletins",
-      "published_at": "2026-11-29T16:18:25+00:00"
-    },
-    {
-      "headline": "Economic calendar: It\u2019s a big week for job-market data",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=95c0ea13-8ad2-4f4d-96f3-a0d06fd565d2&mod=mw_rss_bulletins",
-      "published_at": "2026-11-29T14:37:47+00:00"
-    },
-    {
-      "headline": "A stock-market bottom may be forming. The Fed remains a wild card.",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=edd115cc-c3e9-45cf-885e-0687fd1b5b9d&mod=mw_rss_bulletins",
-      "published_at": "2026-11-29T14:08:58+00:00"
-    },
-    {
-      "headline": "T Stamp president Andrew Carl Gowasack buys $4,850 in company stock",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/insider-trading-news/t-stamp-president-andrew-carl-gowasack-buys-4850-in-company-stock-93CH-5054387",
-      "published_at": "2026-11-28T20:00:49+00:00"
-    },
-    {
-      "headline": "5.0 earthquake strikes near Los Angeles, no major damage reported",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/stock-market-news/50-earthquake-strikes-near-los-angeles-no-major-damage-reported-93CH-5054384",
-      "published_at": "2026-11-28T19:54:55+00:00"
-    },
-    {
-      "headline": "Thailand eyes EU trade deal by end of 2027, PM says after U.S. pact",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/stock-market-news/thailand-eyes-eu-trade-deal-by-end-of-2027-pm-says-after-us-pact-93CH-5054382",
-      "published_at": "2026-11-28T19:40:21+00:00"
     }
   ]
 }
