@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T11:35:59.334981+00:00",
+  "generated_at": "2026-12-03T15:38:47.236603+00:00",
   "composite": {
     "status": "Mild Watch",
     "watches": 1,
@@ -10,16 +10,12 @@
   "indicators": {
     "t10y2y": {
       "label": "10Y-2Y Treasury Spread",
-      "latest_date": "2026-11-30",
-      "latest_value": 0.19,
+      "latest_date": "2026-12-02",
+      "latest_value": 0.21,
       "unit": "pp",
       "status": "Watch",
       "thresholds": "Calm >0.25 \u00b7 Watch 0\u20130.25 \u00b7 Alert <0",
       "history": [
-        {
-          "date": "2026-09-03",
-          "value": 0.43
-        },
         {
           "date": "2026-09-04",
           "value": 0.41
@@ -251,22 +247,26 @@
         {
           "date": "2026-11-30",
           "value": 0.19
+        },
+        {
+          "date": "2026-12-01",
+          "value": 0.22
+        },
+        {
+          "date": "2026-12-02",
+          "value": 0.21
         }
       ]
     },
     "hy": {
       "label": "ICE BofA High Yield Spread",
-      "latest_date": "2026-11-30",
-      "latest_value": 3.6,
-      "latest_value_bps": 360.0,
+      "latest_date": "2026-12-02",
+      "latest_value": 3.48,
+      "latest_value_bps": 348.0,
       "unit": "pp",
       "status": "Calm",
       "thresholds": "Calm <400bps \u00b7 Watch 400\u2013500bps \u00b7 Alert >500bps",
       "history": [
-        {
-          "date": "2026-09-03",
-          "value": 2.65
-        },
         {
           "date": "2026-09-04",
           "value": 2.68
@@ -514,21 +514,25 @@
         {
           "date": "2026-11-30",
           "value": 3.6
+        },
+        {
+          "date": "2026-12-01",
+          "value": 3.51
+        },
+        {
+          "date": "2026-12-02",
+          "value": 3.48
         }
       ]
     },
     "vix": {
       "label": "VIX (Close)",
-      "latest_date": "2026-12-02",
-      "latest_value": 19.690000534057617,
+      "latest_date": "2026-12-03",
+      "latest_value": 19.65999984741211,
       "unit": "",
       "status": "Normal",
       "thresholds": "Calm <15 \u00b7 Normal 15\u201320 \u00b7 Elevated 20\u201325 \u00b7 High >25",
       "history": [
-        {
-          "date": "2026-09-03",
-          "value": 14.319999694824219
-        },
         {
           "date": "2026-09-04",
           "value": 14.529999732971191
@@ -783,27 +787,25 @@
         },
         {
           "date": "2026-12-02",
-          "value": 19.690000534057617
+          "value": 18.3799991607666
+        },
+        {
+          "date": "2026-12-03",
+          "value": 19.65999984741211
         }
       ]
     },
     "vix_term": {
       "label": "VIX Term Structure (VIX3M \u2212 VIX9D)",
-      "latest_date": "2026-12-01",
-      "vix9d": 19.41,
-      "vix": 19.26,
-      "vix3m": 20.78,
-      "spread": 1.370000000000001,
+      "latest_date": "2026-12-02",
+      "vix9d": 17.76,
+      "vix": 18.38,
+      "vix3m": 20.25,
+      "spread": 2.4899999999999984,
       "unit": "",
-      "status": "Watch",
+      "status": "Calm",
       "thresholds": "Calm: spread \u22652 (contango) \u00b7 Watch 0\u20132 (flattening) \u00b7 Alert <0 (inverted)",
       "history": [
-        {
-          "date": "2026-09-03",
-          "vix9d": 11.68,
-          "vix": 14.32,
-          "vix3m": 17.42
-        },
         {
           "date": "2026-09-04",
           "vix9d": 11.97,
@@ -1181,22 +1183,24 @@
           "vix9d": 19.41,
           "vix": 19.26,
           "vix3m": 20.78
+        },
+        {
+          "date": "2026-12-02",
+          "vix9d": 17.76,
+          "vix": 18.38,
+          "vix3m": 20.25
         }
       ]
     },
     "dxy": {
       "label": "US Dollar Index (DXY)",
-      "latest_date": "2026-12-02",
-      "latest_value": 104.7040023803711,
-      "pct_change_20d": 3.1464882050284553,
+      "latest_date": "2026-12-03",
+      "latest_value": 105.01100158691406,
+      "pct_change_20d": 3.4081717687317594,
       "unit": "",
       "status": "Watch",
       "thresholds": "Based on 20-day move: Calm <2% \u00b7 Watch 2\u20134% \u00b7 Alert >4%",
       "history": [
-        {
-          "date": "2026-09-03",
-          "value": 99.0
-        },
         {
           "date": "2026-09-04",
           "value": 99.16000366210938
@@ -1451,23 +1455,23 @@
         },
         {
           "date": "2026-12-02",
-          "value": 104.7040023803711
+          "value": 104.83999633789062
+        },
+        {
+          "date": "2026-12-03",
+          "value": 105.01100158691406
         }
       ]
     },
     "gold": {
       "label": "Gold (GC=F)",
-      "latest_date": "2026-12-02",
-      "latest_value": 3659.300048828125,
-      "pct_change_20d": -10.157131136063713,
+      "latest_date": "2026-12-03",
+      "latest_value": 3786.699951171875,
+      "pct_change_20d": -7.9445739352892915,
       "unit": "$",
       "status": "Watch",
       "thresholds": "Based on 20-day move: Calm <6% \u00b7 Watch 6\u201312% \u00b7 Alert >12%",
       "history": [
-        {
-          "date": "2026-09-03",
-          "value": 4491.7001953125
-        },
         {
           "date": "2026-09-04",
           "value": 4429.7998046875
@@ -1722,7 +1726,11 @@
         },
         {
           "date": "2026-12-02",
-          "value": 3659.300048828125
+          "value": 3679.5
+        },
+        {
+          "date": "2026-12-03",
+          "value": 3786.699951171875
         }
       ]
     }
@@ -1744,16 +1752,6 @@
   "econ_calendar": {
     "days_ahead": 30,
     "events": [
-      {
-        "date": "2026-11-25",
-        "name": "GDP Release",
-        "is_past": true,
-        "headline": {
-          "text": "US third-quarter GDP growth revised sharply higher",
-          "source": "Reuters",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONjZ1Y2k2ZHFiNlFJRV9fUWVWNXk5R0puemhyQTF6X2xiV0NTblNua3dFVTlQWE1keGQ0TDVMdHNSUHZlYURmbUE3cVZpRDlLdDRiSXNRTTYzZEpXcjViSGd2SV83emptZFRrUWtTczl4b3ItMVdBOEpNOHFSOVFWN096T083eV9KaWVCbXgwczlLLVl1VHNRNGZ0clRZS3NFXzRwQnVR?oc=5"
-        }
-      },
       {
         "date": "2026-12-04",
         "name": "Employment Situation (Jobs Report)",
@@ -1779,68 +1777,68 @@
         "headline": null
       }
     ],
-    "last_refreshed": "2026-12-02T11:35:57.701940+00:00"
+    "last_refreshed": "2026-12-03T15:38:44.855781+00:00"
   },
   "headlines": [
+    {
+      "headline": "Jensen Huang testimony live: Nvidia CEO appears before Senate Banking Committee",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/stock-market-news/nvidia-shares-slip-ahead-of-huang-appearance-before-senate-committee-5064148",
+      "published_at": "2026-12-03T15:26:29+00:00"
+    },
+    {
+      "headline": "Air Products and Chemicals stock hits 52-week high at $324.11",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/company-news/air-products-and-chemicals-stock-hits-52week-high-at-32411-93CH-5064969",
+      "published_at": "2026-12-03T15:25:31+00:00"
+    },
+    {
+      "headline": "Interlink Electronics stock surges 38% on $20M EMP acquisition",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/stock-market-news/interlink-electronics-stock-surges-38-on-20m-emp-acquisition-5064968",
+      "published_at": "2026-12-03T15:25:13+00:00"
+    },
+    {
+      "headline": "Wall St falls as investors focus on Nvidia CEO Huang\u2019s Senate hearing",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/economy-news/wall-st-futures-fall-as-investors-await-huangs-senate-hearing-5063926",
+      "published_at": "2026-12-03T15:24:59+00:00"
+    },
+    {
+      "headline": "Here's what to know as Jensen Huang testifies before the Senate: live updates",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=65d1e0bb-6a8a-49a2-bb54-d4754b9e93db&mod=mw_rss_bulletins",
+      "published_at": "2026-12-03T14:59:52+00:00"
+    },
+    {
+      "headline": "Dow, S&P 500 and Nasdaq open lower as crypto stocks sink amid encryption scare",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3b224d7a-8221-4ad6-a3b0-3480ecbfc71e&mod=mw_rss_bulletins",
+      "published_at": "2026-12-03T14:30:49+00:00"
+    },
+    {
+      "headline": "November's jobs report could be key for the Fed's next interest-rate decision",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b238233f-d305-48cb-bd4f-13c2307f0f20&mod=mw_rss_bulletins",
+      "published_at": "2026-12-03T13:57:29+00:00"
+    },
+    {
+      "headline": "Buffett's best advice for most individual investors",
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/03/buffetts-best-advice-for-most-individual-investors.html",
+      "published_at": "2026-12-03T13:46:23+00:00"
+    },
+    {
+      "headline": "Economic calendar: latest data on manufacturing, services and layoffs",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f730c228-24b6-43ed-985a-d58726b46c8b&mod=mw_rss_bulletins",
+      "published_at": "2026-12-03T12:32:41+00:00"
+    },
     {
       "headline": "Oil extends rally as attacks on Gulf shipping mount",
       "source": "Investing.com",
       "link": "https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200",
       "published_at": "2026-12-02T11:24:30+00:00"
-    },
-    {
-      "headline": "Playtika announces 15% workforce reduction with estimated $15 million in costs",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/sec-filings/playtika-announces-15-workforce-reduction-with-estimated-15-million-in-costs-93CH-5061059",
-      "published_at": "2026-12-02T11:23:57+00:00"
-    },
-    {
-      "headline": "Vestas shares jump 4% as BofA sees U.S. wind orders gathering pace",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/stock-market-news/vestas-shares-jump-4-as-bofa-sees-us-wind-orders-gathering-pace-5061056",
-      "published_at": "2026-12-02T11:22:22+00:00"
-    },
-    {
-      "headline": "Dexcom executive Sadie Stern sells $219,230 in stock",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/insider-trading-news/dexcom-executive-sadie-stern-sells-219230-in-stock-93CH-5061054",
-      "published_at": "2026-12-02T11:20:00+00:00"
-    },
-    {
-      "headline": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-      "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-      "published_at": "2026-12-02T01:10:27+00:00"
-    },
-    {
-      "headline": "Don\u2019t cross this Medicare income threshold: It can cost you thousands of dollars",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=aa7ee21f-cd71-4bed-9823-14f50ac10719&mod=mw_rss_bulletins",
-      "published_at": "2026-12-02T01:09:28+00:00"
-    },
-    {
-      "headline": "Warren Buffett, legendary investor and former chairman of Berkshire, dies at 96",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c7b91474-6bcd-4d64-815f-18b956602ba8&mod=mw_rss_bulletins",
-      "published_at": "2026-12-01T23:54:22+00:00"
-    },
-    {
-      "headline": "Warren Buffett, legendary investor and former chairman of Berkshire, dies at 96",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=516c704b-ae5b-4ca3-9169-c73630ba5764&mod=mw_rss_bulletins",
-      "published_at": "2026-12-01T23:19:23+00:00"
-    },
-    {
-      "headline": "Treasury yields, oil prices are surging: Is that finally good news for economy?",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f20532d7-7a5f-4319-833f-e7f12a2844b4&mod=mw_rss_bulletins",
-      "published_at": "2026-12-01T22:37:14+00:00"
-    },
-    {
-      "headline": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds",
-      "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html",
-      "published_at": "2026-12-01T18:37:32+00:00"
     }
   ]
 }
