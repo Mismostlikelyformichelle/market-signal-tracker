@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-03T16:00:12.875222+00:00",
+  "generated_at": "2026-12-04T21:22:39.939095+00:00",
   "composite": {
     "status": "Mild Watch",
-    "watches": 1,
+    "watches": 2,
     "alerts": 0,
     "vix_term_note": null,
     "crisis_override_note": null
@@ -10,16 +10,12 @@
   "indicators": {
     "t10y2y": {
       "label": "10Y-2Y Treasury Spread",
-      "latest_date": "2026-12-02",
-      "latest_value": 0.21,
+      "latest_date": "2026-12-03",
+      "latest_value": 0.22,
       "unit": "pp",
       "status": "Watch",
       "thresholds": "Calm >0.25 \u00b7 Watch 0\u20130.25 \u00b7 Alert <0",
       "history": [
-        {
-          "date": "2026-09-04",
-          "value": 0.41
-        },
         {
           "date": "2026-09-08",
           "value": 0.41
@@ -255,22 +251,22 @@
         {
           "date": "2026-12-02",
           "value": 0.21
+        },
+        {
+          "date": "2026-12-03",
+          "value": 0.22
         }
       ]
     },
     "hy": {
       "label": "ICE BofA High Yield Spread",
-      "latest_date": "2026-12-02",
+      "latest_date": "2026-12-03",
       "latest_value": 3.48,
       "latest_value_bps": 348.0,
       "unit": "pp",
       "status": "Calm",
       "thresholds": "Calm <400bps \u00b7 Watch 400\u2013500bps \u00b7 Alert >500bps",
       "history": [
-        {
-          "date": "2026-09-04",
-          "value": 2.68
-        },
         {
           "date": "2026-09-07",
           "value": 2.68
@@ -522,21 +518,21 @@
         {
           "date": "2026-12-02",
           "value": 3.48
+        },
+        {
+          "date": "2026-12-03",
+          "value": 3.48
         }
       ]
     },
     "vix": {
       "label": "VIX (Close)",
-      "latest_date": "2026-12-03",
-      "latest_value": 19.65999984741211,
+      "latest_date": "2026-12-04",
+      "latest_value": 21.81999969482422,
       "unit": "",
-      "status": "Normal",
+      "status": "Elevated",
       "thresholds": "Calm <15 \u00b7 Normal 15\u201320 \u00b7 Elevated 20\u201325 \u00b7 High >25",
       "history": [
-        {
-          "date": "2026-09-04",
-          "value": 14.529999732971191
-        },
         {
           "date": "2026-09-07",
           "value": 15.300000190734863
@@ -791,27 +787,25 @@
         },
         {
           "date": "2026-12-03",
-          "value": 19.65999984741211
+          "value": 18.459999084472656
+        },
+        {
+          "date": "2026-12-04",
+          "value": 21.81999969482422
         }
       ]
     },
     "vix_term": {
       "label": "VIX Term Structure (VIX3M \u2212 VIX9D)",
-      "latest_date": "2026-12-02",
-      "vix9d": 17.76,
-      "vix": 18.38,
-      "vix3m": 20.25,
-      "spread": 2.4899999999999984,
+      "latest_date": "2026-12-03",
+      "vix9d": 17.99,
+      "vix": 18.46,
+      "vix3m": 20.31,
+      "spread": 2.3200000000000003,
       "unit": "",
       "status": "Calm",
       "thresholds": "Calm: spread \u22652 (contango) \u00b7 Watch 0\u20132 (flattening) \u00b7 Alert <0 (inverted)",
       "history": [
-        {
-          "date": "2026-09-04",
-          "vix9d": 11.97,
-          "vix": 14.53,
-          "vix3m": 17.61
-        },
         {
           "date": "2026-09-07",
           "vix9d": null,
@@ -1189,22 +1183,24 @@
           "vix9d": 17.76,
           "vix": 18.38,
           "vix3m": 20.25
+        },
+        {
+          "date": "2026-12-03",
+          "vix9d": 17.99,
+          "vix": 18.46,
+          "vix3m": 20.31
         }
       ]
     },
     "dxy": {
       "label": "US Dollar Index (DXY)",
-      "latest_date": "2026-12-03",
-      "latest_value": 105.01100158691406,
-      "pct_change_20d": 3.4081717687317594,
+      "latest_date": "2026-12-04",
+      "latest_value": 104.92900085449219,
+      "pct_change_20d": 2.5698902485899793,
       "unit": "",
       "status": "Watch",
       "thresholds": "Based on 20-day move: Calm <2% \u00b7 Watch 2\u20134% \u00b7 Alert >4%",
       "history": [
-        {
-          "date": "2026-09-04",
-          "value": 99.16000366210938
-        },
         {
           "date": "2026-09-07",
           "value": 98.90299987792969
@@ -1459,23 +1455,23 @@
         },
         {
           "date": "2026-12-03",
-          "value": 105.01100158691406
+          "value": 105.04000091552734
+        },
+        {
+          "date": "2026-12-04",
+          "value": 104.92900085449219
         }
       ]
     },
     "gold": {
       "label": "Gold (GC=F)",
-      "latest_date": "2026-12-03",
-      "latest_value": 3786.699951171875,
-      "pct_change_20d": -7.9445739352892915,
+      "latest_date": "2026-12-04",
+      "latest_value": 3808.60009765625,
+      "pct_change_20d": -6.5351250599881725,
       "unit": "$",
       "status": "Watch",
       "thresholds": "Based on 20-day move: Calm <6% \u00b7 Watch 6\u201312% \u00b7 Alert >12%",
       "history": [
-        {
-          "date": "2026-09-04",
-          "value": 4429.7998046875
-        },
         {
           "date": "2026-09-07",
           "value": 4476.60009765625
@@ -1730,7 +1726,11 @@
         },
         {
           "date": "2026-12-03",
-          "value": 3786.699951171875
+          "value": 3770.89990234375
+        },
+        {
+          "date": "2026-12-04",
+          "value": 3808.60009765625
         }
       ]
     }
@@ -1747,7 +1747,7 @@
       }
     ],
     "session_date": "2026-12-03",
-    "is_stale": false
+    "is_stale": true
   },
   "econ_calendar": {
     "days_ahead": 30,
@@ -1756,7 +1756,11 @@
         "date": "2026-12-04",
         "name": "Employment Situation (Jobs Report)",
         "is_past": false,
-        "headline": null
+        "headline": {
+          "text": "November Jobs Report Live Updates: U.S. Hiring Stalled as Labor Market Lost Steam",
+          "source": "The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9QdS02a01Uamk4bGs0dUxPSGxlQUNCd2Y0a0JrVVlwQU5ZWDk1dWJWN1ZZZ1J5NEl1NlVsV082dHdYN25VdlJIazNCNUNYT2hPTnJDclBjRzRDYnozZUpkemVsYjQ0Nnhxcl92a1d3MVNockEzbmc4?oc=5"
+        }
       },
       {
         "date": "2026-12-09",
@@ -1777,68 +1781,68 @@
         "headline": null
       }
     ],
-    "last_refreshed": "2026-12-03T15:38:44.855781+00:00"
+    "last_refreshed": "2026-12-04T21:22:37.970290+00:00"
   },
   "headlines": [
     {
-      "headline": "Jensen Huang testimony live: Nvidia CEO appears before Senate Banking Committee",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/stock-market-news/nvidia-shares-slip-ahead-of-huang-appearance-before-senate-committee-5064148",
-      "published_at": "2026-12-03T15:26:29+00:00"
-    },
-    {
-      "headline": "Air Products and Chemicals stock hits 52-week high at $324.11",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/company-news/air-products-and-chemicals-stock-hits-52week-high-at-32411-93CH-5064969",
-      "published_at": "2026-12-03T15:25:31+00:00"
-    },
-    {
-      "headline": "Interlink Electronics stock surges 38% on $20M EMP acquisition",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/stock-market-news/interlink-electronics-stock-surges-38-on-20m-emp-acquisition-5064968",
-      "published_at": "2026-12-03T15:25:13+00:00"
-    },
-    {
-      "headline": "Wall St falls as investors focus on Nvidia CEO Huang\u2019s Senate hearing",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/economy-news/wall-st-futures-fall-as-investors-await-huangs-senate-hearing-5063926",
-      "published_at": "2026-12-03T15:24:59+00:00"
-    },
-    {
-      "headline": "Here's what to know as Jensen Huang testifies before the Senate: live updates",
+      "headline": "Stocks end the week with sharp losses as tech selloff accelerates",
       "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=65d1e0bb-6a8a-49a2-bb54-d4754b9e93db&mod=mw_rss_bulletins",
-      "published_at": "2026-12-03T14:59:52+00:00"
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=81b65590-fee6-4f77-98f9-c36a493dadbc&mod=mw_rss_bulletins",
+      "published_at": "2026-12-04T21:09:13+00:00"
     },
     {
-      "headline": "Dow, S&P 500 and Nasdaq open lower as crypto stocks sink amid encryption scare",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3b224d7a-8221-4ad6-a3b0-3480ecbfc71e&mod=mw_rss_bulletins",
-      "published_at": "2026-12-03T14:30:49+00:00"
+      "headline": "Crescent Biopharma closes $287.5M public offering of shares",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/company-news/crescent-biopharma-closes-2875m-public-offering-of-shares-93CH-5067990",
+      "published_at": "2026-12-04T21:04:32+00:00"
     },
     {
-      "headline": "November's jobs report could be key for the Fed's next interest-rate decision",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b238233f-d305-48cb-bd4f-13c2307f0f20&mod=mw_rss_bulletins",
-      "published_at": "2026-12-03T13:57:29+00:00"
+      "headline": "L.B. Foster CEO John Kasel sells $196,850 in company stock",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/insider-trading-news/lb-foster-ceo-john-kasel-sells-196850-in-company-stock-93CH-5067983",
+      "published_at": "2026-12-04T21:01:00+00:00"
     },
     {
-      "headline": "Buffett's best advice for most individual investors",
+      "headline": "Global Partners LP stock hits 52-week low at 39.56 USD",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/company-news/global-partners-lp-stock-hits-52week-low-at-3956-usd-93CH-5067975",
+      "published_at": "2026-12-04T20:59:00+00:00"
+    },
+    {
+      "headline": "S&P lowers Carter\u2019s rating to \u2019BB\u2019, cites demographic and competitive pressures",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/stock-market-news/sp-lowers-carters-rating-to-bb-cites-demographic-and-competitive-pressures-5067972",
+      "published_at": "2026-12-04T20:50:15+00:00"
+    },
+    {
+      "headline": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
       "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/03/buffetts-best-advice-for-most-individual-investors.html",
-      "published_at": "2026-12-03T13:46:23+00:00"
+      "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+      "published_at": "2026-12-04T20:45:30+00:00"
     },
     {
-      "headline": "Economic calendar: latest data on manufacturing, services and layoffs",
+      "headline": "Oracle shares sink toward their worst year since 2001 as debt fears mount",
       "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f730c228-24b6-43ed-985a-d58726b46c8b&mod=mw_rss_bulletins",
-      "published_at": "2026-12-03T12:32:41+00:00"
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5ac73694-59b7-43d9-bb0f-837fa4c3f1fe&mod=mw_rss_bulletins",
+      "published_at": "2026-12-04T20:40:00+00:00"
     },
     {
-      "headline": "Oil extends rally as attacks on Gulf shipping mount",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200",
-      "published_at": "2026-12-02T11:24:30+00:00"
+      "headline": "Bitcoin sinks below $49,000, heads for worst 2-day slide in 4 years",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=146f3784-5414-45aa-8c47-275eb40d1fac&mod=mw_rss_bulletins",
+      "published_at": "2026-12-04T20:21:14+00:00"
+    },
+    {
+      "headline": "Options bulls flock to overlooked cybersecurity ETFs as tech stocks suffer",
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/04/as-tech-stocks-tank-options-bulls-find-new-hero-in-overlooked-cyber-etfs.html",
+      "published_at": "2026-12-04T20:13:14+00:00"
+    },
+    {
+      "headline": "Read this before giving an AI agent access to your bank account",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=891d2933-7df1-4f0a-9d0a-63c1cf4a0af6&mod=mw_rss_bulletins",
+      "published_at": "2026-12-04T19:39:17+00:00"
     }
   ]
 }
