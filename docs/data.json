@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-04T21:22:39.939095+00:00",
+  "generated_at": "2026-12-05T21:09:16.683315+00:00",
   "composite": {
-    "status": "Mild Watch",
-    "watches": 2,
-    "alerts": 0,
-    "vix_term_note": null,
+    "status": "Elevated",
+    "watches": 1,
+    "alerts": 1,
+    "vix_term_note": "VIX term structure is inverted (VIX9D > VIX3M), confirming acute stress \u2014 escalated the VIX flag from watch to alert in the composite.",
     "crisis_override_note": null
   },
   "indicators": {
     "t10y2y": {
       "label": "10Y-2Y Treasury Spread",
-      "latest_date": "2026-12-03",
+      "latest_date": "2026-12-04",
       "latest_value": 0.22,
       "unit": "pp",
       "status": "Watch",
@@ -254,6 +254,10 @@
         },
         {
           "date": "2026-12-03",
+          "value": 0.22
+        },
+        {
+          "date": "2026-12-04",
           "value": 0.22
         }
       ]
@@ -528,7 +532,7 @@
     "vix": {
       "label": "VIX (Close)",
       "latest_date": "2026-12-04",
-      "latest_value": 21.81999969482422,
+      "latest_value": 21.670000076293945,
       "unit": "",
       "status": "Elevated",
       "thresholds": "Calm <15 \u00b7 Normal 15\u201320 \u00b7 Elevated 20\u201325 \u00b7 High >25",
@@ -791,19 +795,19 @@
         },
         {
           "date": "2026-12-04",
-          "value": 21.81999969482422
+          "value": 21.670000076293945
         }
       ]
     },
     "vix_term": {
       "label": "VIX Term Structure (VIX3M \u2212 VIX9D)",
-      "latest_date": "2026-12-03",
-      "vix9d": 17.99,
-      "vix": 18.46,
-      "vix3m": 20.31,
-      "spread": 2.3200000000000003,
+      "latest_date": "2026-12-04",
+      "vix9d": 22.55,
+      "vix": 21.67,
+      "vix3m": 22.54,
+      "spread": -0.010000000000001563,
       "unit": "",
-      "status": "Calm",
+      "status": "Alert",
       "thresholds": "Calm: spread \u22652 (contango) \u00b7 Watch 0\u20132 (flattening) \u00b7 Alert <0 (inverted)",
       "history": [
         {
@@ -1189,14 +1193,20 @@
           "vix9d": 17.99,
           "vix": 18.46,
           "vix3m": 20.31
+        },
+        {
+          "date": "2026-12-04",
+          "vix9d": 22.55,
+          "vix": 21.67,
+          "vix3m": 22.54
         }
       ]
     },
     "dxy": {
       "label": "US Dollar Index (DXY)",
       "latest_date": "2026-12-04",
-      "latest_value": 104.92900085449219,
-      "pct_change_20d": 2.5698902485899793,
+      "latest_value": 104.9000015258789,
+      "pct_change_20d": 2.5415429096376925,
       "unit": "",
       "status": "Watch",
       "thresholds": "Based on 20-day move: Calm <2% \u00b7 Watch 2\u20134% \u00b7 Alert >4%",
@@ -1459,15 +1469,15 @@
         },
         {
           "date": "2026-12-04",
-          "value": 104.92900085449219
+          "value": 104.9000015258789
         }
       ]
     },
     "gold": {
       "label": "Gold (GC=F)",
       "latest_date": "2026-12-04",
-      "latest_value": 3808.60009765625,
-      "pct_change_20d": -6.5351250599881725,
+      "latest_value": 3783.300048828125,
+      "pct_change_20d": -7.156000405013783,
       "unit": "$",
       "status": "Watch",
       "thresholds": "Based on 20-day move: Calm <6% \u00b7 Watch 6\u201312% \u00b7 Alert >12%",
@@ -1730,7 +1740,7 @@
         },
         {
           "date": "2026-12-04",
-          "value": 3808.60009765625
+          "value": 3783.300048828125
         }
       ]
     }
@@ -1755,7 +1765,7 @@
       {
         "date": "2026-12-04",
         "name": "Employment Situation (Jobs Report)",
-        "is_past": false,
+        "is_past": true,
         "headline": {
           "text": "November Jobs Report Live Updates: U.S. Hiring Stalled as Labor Market Lost Steam",
           "source": "The New York Times",
@@ -1781,68 +1791,68 @@
         "headline": null
       }
     ],
-    "last_refreshed": "2026-12-04T21:22:37.970290+00:00"
+    "last_refreshed": "2026-12-05T21:09:15.452480+00:00"
   },
   "headlines": [
+    {
+      "headline": "Moderate drinkers live longer, study shows. But is it due to health or wealth?",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7033db23-62e4-4c31-bc4d-c981c0716c2a&mod=mw_rss_bulletins",
+      "published_at": "2026-12-05T20:59:29+00:00"
+    },
+    {
+      "headline": "Moderate drinkers live longer, new study shows. But is due to health or wealth?",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7ed55911-3251-4c04-9dd7-1c19c94b0c7c&mod=mw_rss_bulletins",
+      "published_at": "2026-12-05T20:57:18+00:00"
+    },
+    {
+      "headline": "Amazon stores CEO sells $254,520 in company stock",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/insider-trading-news/amazon-stores-ceo-sells-254520-in-company-stock-93CH-5069206",
+      "published_at": "2026-12-05T20:45:57+00:00"
+    },
+    {
+      "headline": "Arhaus CEO John P. Reed sells $1.37M in company stock",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/insider-trading-news/arhaus-ceo-john-p-reed-sells-137m-in-company-stock-93CH-5069205",
+      "published_at": "2026-12-05T20:45:56+00:00"
+    },
+    {
+      "headline": "Perella Weinberg Partners director sells $977k in stock",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/insider-trading-news/perella-weinberg-partners-director-sells-977k-in-stock-93CH-5069194",
+      "published_at": "2026-12-05T20:31:18+00:00"
+    },
+    {
+      "headline": "Major Arhaus shareholder sells $1.19 million in common stock",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/insider-trading-news/major-arhaus-shareholder-sells-119-million-in-common-stock-93CH-5069193",
+      "published_at": "2026-12-05T20:31:12+00:00"
+    },
+    {
+      "headline": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=9a82947e-6602-49a3-88a4-2354e4f8d739&mod=mw_rss_bulletins",
+      "published_at": "2026-12-05T19:19:17+00:00"
+    },
+    {
+      "headline": "Washington wants Jensen Huang out at Nvidia. Wall Street is betting he survives.",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=24c84720-e749-4982-98d6-4b3abd9a51ec&mod=mw_rss_bulletins",
+      "published_at": "2026-12-05T17:00:17+00:00"
+    },
+    {
+      "headline": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors ",
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
+      "published_at": "2026-12-04T21:42:58+00:00"
+    },
     {
       "headline": "Stocks end the week with sharp losses as tech selloff accelerates",
       "source": "MarketWatch",
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=81b65590-fee6-4f77-98f9-c36a493dadbc&mod=mw_rss_bulletins",
       "published_at": "2026-12-04T21:09:13+00:00"
-    },
-    {
-      "headline": "Crescent Biopharma closes $287.5M public offering of shares",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/company-news/crescent-biopharma-closes-2875m-public-offering-of-shares-93CH-5067990",
-      "published_at": "2026-12-04T21:04:32+00:00"
-    },
-    {
-      "headline": "L.B. Foster CEO John Kasel sells $196,850 in company stock",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/insider-trading-news/lb-foster-ceo-john-kasel-sells-196850-in-company-stock-93CH-5067983",
-      "published_at": "2026-12-04T21:01:00+00:00"
-    },
-    {
-      "headline": "Global Partners LP stock hits 52-week low at 39.56 USD",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/company-news/global-partners-lp-stock-hits-52week-low-at-3956-usd-93CH-5067975",
-      "published_at": "2026-12-04T20:59:00+00:00"
-    },
-    {
-      "headline": "S&P lowers Carter\u2019s rating to \u2019BB\u2019, cites demographic and competitive pressures",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/stock-market-news/sp-lowers-carters-rating-to-bb-cites-demographic-and-competitive-pressures-5067972",
-      "published_at": "2026-12-04T20:50:15+00:00"
-    },
-    {
-      "headline": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-      "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-      "published_at": "2026-12-04T20:45:30+00:00"
-    },
-    {
-      "headline": "Oracle shares sink toward their worst year since 2001 as debt fears mount",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5ac73694-59b7-43d9-bb0f-837fa4c3f1fe&mod=mw_rss_bulletins",
-      "published_at": "2026-12-04T20:40:00+00:00"
-    },
-    {
-      "headline": "Bitcoin sinks below $49,000, heads for worst 2-day slide in 4 years",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=146f3784-5414-45aa-8c47-275eb40d1fac&mod=mw_rss_bulletins",
-      "published_at": "2026-12-04T20:21:14+00:00"
-    },
-    {
-      "headline": "Options bulls flock to overlooked cybersecurity ETFs as tech stocks suffer",
-      "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/04/as-tech-stocks-tank-options-bulls-find-new-hero-in-overlooked-cyber-etfs.html",
-      "published_at": "2026-12-04T20:13:14+00:00"
-    },
-    {
-      "headline": "Read this before giving an AI agent access to your bank account",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=891d2933-7df1-4f0a-9d0a-63c1cf4a0af6&mod=mw_rss_bulletins",
-      "published_at": "2026-12-04T19:39:17+00:00"
     }
   ]
 }
