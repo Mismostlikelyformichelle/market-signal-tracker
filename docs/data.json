@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:09:16.683315+00:00",
+  "generated_at": "2026-12-06T21:05:42.579092+00:00",
   "composite": {
     "status": "Elevated",
     "watches": 1,
@@ -1791,9 +1791,51 @@
         "headline": null
       }
     ],
-    "last_refreshed": "2026-12-05T21:09:15.452480+00:00"
+    "last_refreshed": "2026-12-06T21:05:40.795606+00:00"
   },
   "headlines": [
+    {
+      "headline": "Riyadh\u2019s iconic Faisaliah Tower struck by drone in Houthi attack",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/stock-market-news/riyadhs-faisaliah-tower-struck-by-drone-in-houthi-attack-5069681",
+      "published_at": "2026-12-06T20:36:18+00:00"
+    },
+    {
+      "headline": "Round-the-clock trading looms, bringing headaches and opportunities",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/stock-market-news/roundtheclock-trading-looms-bringing-headaches-and-opportunities-5069738",
+      "published_at": "2026-12-06T20:18:20+00:00"
+    },
+    {
+      "headline": "Exclusive-US NSA weighing restrictions on AI-powered cryptography work",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/stock-market-news/exclusiveus-nsa-weighing-restrictions-on-aipowered-cryptography-work-5069735",
+      "published_at": "2026-12-06T20:12:21+00:00"
+    },
+    {
+      "headline": "Meta says Australia social media ban hit 1.5 million teen accounts in first year",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/economy-news/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year-5069471",
+      "published_at": "2026-12-06T20:06:46+00:00"
+    },
+    {
+      "headline": "Round-the-clock trading arrives Sunday for major U.S. stock exchanges",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=4309ffa2-790a-454c-814f-bb00448b6f40&mod=mw_rss_bulletins",
+      "published_at": "2026-12-06T17:33:22+00:00"
+    },
+    {
+      "headline": "He read it here first: When MarketWatch was Warren Buffett\u2019s home page",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=df518e6a-f994-442d-ad30-b464baedda1d&mod=mw_rss_bulletins",
+      "published_at": "2026-12-06T16:16:25+00:00"
+    },
+    {
+      "headline": "Jensen Huang is just one of the headaches the stock market is facing",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=fc06bcde-c2a0-4187-9cef-5e7cc7e8d77c&mod=mw_rss_bulletins",
+      "published_at": "2026-12-06T15:56:36+00:00"
+    },
     {
       "headline": "Moderate drinkers live longer, study shows. But is it due to health or wealth?",
       "source": "MarketWatch",
@@ -1811,48 +1853,6 @@
       "source": "Investing.com",
       "link": "https://www.investing.com/news/insider-trading-news/amazon-stores-ceo-sells-254520-in-company-stock-93CH-5069206",
       "published_at": "2026-12-05T20:45:57+00:00"
-    },
-    {
-      "headline": "Arhaus CEO John P. Reed sells $1.37M in company stock",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/insider-trading-news/arhaus-ceo-john-p-reed-sells-137m-in-company-stock-93CH-5069205",
-      "published_at": "2026-12-05T20:45:56+00:00"
-    },
-    {
-      "headline": "Perella Weinberg Partners director sells $977k in stock",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/insider-trading-news/perella-weinberg-partners-director-sells-977k-in-stock-93CH-5069194",
-      "published_at": "2026-12-05T20:31:18+00:00"
-    },
-    {
-      "headline": "Major Arhaus shareholder sells $1.19 million in common stock",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/insider-trading-news/major-arhaus-shareholder-sells-119-million-in-common-stock-93CH-5069193",
-      "published_at": "2026-12-05T20:31:12+00:00"
-    },
-    {
-      "headline": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=9a82947e-6602-49a3-88a4-2354e4f8d739&mod=mw_rss_bulletins",
-      "published_at": "2026-12-05T19:19:17+00:00"
-    },
-    {
-      "headline": "Washington wants Jensen Huang out at Nvidia. Wall Street is betting he survives.",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=24c84720-e749-4982-98d6-4b3abd9a51ec&mod=mw_rss_bulletins",
-      "published_at": "2026-12-05T17:00:17+00:00"
-    },
-    {
-      "headline": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors ",
-      "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
-      "published_at": "2026-12-04T21:42:58+00:00"
-    },
-    {
-      "headline": "Stocks end the week with sharp losses as tech selloff accelerates",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=81b65590-fee6-4f77-98f9-c36a493dadbc&mod=mw_rss_bulletins",
-      "published_at": "2026-12-04T21:09:13+00:00"
     }
   ]
 }
