@@ -1,29 +1,21 @@
 {
-  "generated_at": "2026-12-08T23:55:36.778795+00:00",
+  "generated_at": "2026-12-10T03:56:54.740206+00:00",
   "composite": {
-    "status": "Elevated",
-    "watches": 1,
-    "alerts": 1,
-    "vix_term_note": "VIX term structure is inverted (VIX9D > VIX3M), confirming acute stress \u2014 escalated the VIX flag from watch to alert in the composite.",
+    "status": "Mild Watch",
+    "watches": 2,
+    "alerts": 0,
+    "vix_term_note": null,
     "crisis_override_note": null
   },
   "indicators": {
     "t10y2y": {
       "label": "10Y-2Y Treasury Spread",
-      "latest_date": "2026-12-08",
-      "latest_value": 0.18,
+      "latest_date": "2026-12-09",
+      "latest_value": 0.14,
       "unit": "pp",
       "status": "Watch",
       "thresholds": "Calm >0.25 \u00b7 Watch 0\u20130.25 \u00b7 Alert <0",
       "history": [
-        {
-          "date": "2026-09-09",
-          "value": 0.4
-        },
-        {
-          "date": "2026-09-10",
-          "value": 0.39
-        },
         {
           "date": "2026-09-11",
           "value": 0.33
@@ -263,26 +255,22 @@
         {
           "date": "2026-12-08",
           "value": 0.18
+        },
+        {
+          "date": "2026-12-09",
+          "value": 0.14
         }
       ]
     },
     "hy": {
       "label": "ICE BofA High Yield Spread",
-      "latest_date": "2026-12-07",
-      "latest_value": 3.63,
-      "latest_value_bps": 363.0,
+      "latest_date": "2026-12-08",
+      "latest_value": 3.6,
+      "latest_value_bps": 360.0,
       "unit": "pp",
       "status": "Calm",
       "thresholds": "Calm <400bps \u00b7 Watch 400\u2013500bps \u00b7 Alert >500bps",
       "history": [
-        {
-          "date": "2026-09-09",
-          "value": 2.71
-        },
-        {
-          "date": "2026-09-10",
-          "value": 2.7
-        },
         {
           "date": "2026-09-11",
           "value": 2.65
@@ -530,25 +518,21 @@
         {
           "date": "2026-12-07",
           "value": 3.63
+        },
+        {
+          "date": "2026-12-08",
+          "value": 3.6
         }
       ]
     },
     "vix": {
       "label": "VIX (Close)",
-      "latest_date": "2026-12-08",
-      "latest_value": 21.829999923706055,
+      "latest_date": "2026-12-09",
+      "latest_value": 20.729999542236328,
       "unit": "",
       "status": "Elevated",
       "thresholds": "Calm <15 \u00b7 Normal 15\u201320 \u00b7 Elevated 20\u201325 \u00b7 High >25",
       "history": [
-        {
-          "date": "2026-09-09",
-          "value": 16.459999084472656
-        },
-        {
-          "date": "2026-09-10",
-          "value": 17.84000015258789
-        },
         {
           "date": "2026-09-11",
           "value": 15.84000015258789
@@ -800,32 +784,24 @@
         {
           "date": "2026-12-08",
           "value": 21.829999923706055
+        },
+        {
+          "date": "2026-12-09",
+          "value": 20.729999542236328
         }
       ]
     },
     "vix_term": {
       "label": "VIX Term Structure (VIX3M \u2212 VIX9D)",
-      "latest_date": "2026-12-08",
-      "vix9d": 23.37,
-      "vix": null,
-      "vix3m": 22.82,
-      "spread": -0.5500000000000007,
+      "latest_date": "2026-12-09",
+      "vix9d": 21.69,
+      "vix": 20.73,
+      "vix3m": 22.08,
+      "spread": 0.389999999999997,
       "unit": "",
-      "status": "Alert",
+      "status": "Watch",
       "thresholds": "Calm: spread \u22652 (contango) \u00b7 Watch 0\u20132 (flattening) \u00b7 Alert <0 (inverted)",
       "history": [
-        {
-          "date": "2026-09-09",
-          "vix9d": 15.59,
-          "vix": 16.46,
-          "vix3m": 18.87
-        },
-        {
-          "date": "2026-09-10",
-          "vix9d": 17.7,
-          "vix": 17.84,
-          "vix3m": 19.73
-        },
         {
           "date": "2026-09-11",
           "vix9d": 14.47,
@@ -1201,28 +1177,26 @@
         {
           "date": "2026-12-08",
           "vix9d": 23.37,
-          "vix": null,
+          "vix": 21.83,
           "vix3m": 22.82
+        },
+        {
+          "date": "2026-12-09",
+          "vix9d": 21.69,
+          "vix": 20.73,
+          "vix3m": 22.08
         }
       ]
     },
     "dxy": {
       "label": "US Dollar Index (DXY)",
-      "latest_date": "2026-12-08",
-      "latest_value": 104.75299835205078,
-      "pct_change_20d": 2.467959417264432,
+      "latest_date": "2026-12-09",
+      "latest_value": 104.65299987792969,
+      "pct_change_20d": 1.6937092156202784,
       "unit": "",
-      "status": "Watch",
+      "status": "Calm",
       "thresholds": "Based on 20-day move: Calm <2% \u00b7 Watch 2\u20134% \u00b7 Alert >4%",
       "history": [
-        {
-          "date": "2026-09-09",
-          "value": 98.7699966430664
-        },
-        {
-          "date": "2026-09-10",
-          "value": 99.08999633789062
-        },
         {
           "date": "2026-09-11",
           "value": 99.12000274658203
@@ -1473,27 +1447,23 @@
         },
         {
           "date": "2026-12-08",
-          "value": 104.75299835205078
+          "value": 104.73999786376953
+        },
+        {
+          "date": "2026-12-09",
+          "value": 104.65299987792969
         }
       ]
     },
     "gold": {
       "label": "Gold (GC=F)",
-      "latest_date": "2026-12-08",
-      "latest_value": 3781.199951171875,
-      "pct_change_20d": -6.178353506445689,
+      "latest_date": "2026-12-09",
+      "latest_value": 3809.300048828125,
+      "pct_change_20d": -4.779401354127609,
       "unit": "$",
-      "status": "Watch",
+      "status": "Calm",
       "thresholds": "Based on 20-day move: Calm <6% \u00b7 Watch 6\u201312% \u00b7 Alert >12%",
       "history": [
-        {
-          "date": "2026-09-09",
-          "value": 4416.0
-        },
-        {
-          "date": "2026-09-10",
-          "value": 4407.2998046875
-        },
         {
           "date": "2026-09-11",
           "value": 4408.89990234375
@@ -1744,7 +1714,11 @@
         },
         {
           "date": "2026-12-08",
-          "value": 3781.199951171875
+          "value": 3797.10009765625
+        },
+        {
+          "date": "2026-12-09",
+          "value": 3809.300048828125
         }
       ]
     }
@@ -1779,14 +1753,22 @@
       {
         "date": "2026-12-09",
         "name": "FOMC Rate Decision",
-        "is_past": false,
-        "headline": null
+        "is_past": true,
+        "headline": {
+          "text": "Trump Wrote to Fed Officials Pushing for Lower Interest Rates Before December Meeting",
+          "source": "The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaS1QZmo2dHVONTN1X2dCRVFWNzI5cDdIRkdzSFRrWGVqM3VnWE81OGZCeGltVlBQNk1ZWFFqbTVMYmhvd29ST095bl9LZU9pdHQ5QU9lZkoyT0FWWmo2SFVuSXd6ZEt4SllQQXNUVzJlNVVzX0hpejh0cWFTNFFoR2RDM01xS3lqeHRJMWdn?oc=5"
+        }
       },
       {
         "date": "2026-12-10",
         "name": "CPI Release",
         "is_past": false,
-        "headline": null
+        "headline": {
+          "text": "November CPI Preview: The Fed Just Hiked. A Hot Print Could Make It Worse",
+          "source": "Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdGRILWxqbEYxcmwycVVHVXo0M09iMUlibWdaaFpSdDduT2laMlVmTlNfblV1WTNkbzJkV3BEWkVPRjdqcG5LUS0zRFdQR09VMl9ZSzJuVDdaOFNFZEVYeXh6LWpLTC05V1hGdUFlWjhYelp3MV9UU0U3V0lWdFNxamNSZHpNRk5mZXJxcnBqSjM0VTBKR3hzOUlTeUhNZUhVVHBqaG96OGI?oc=5"
+        }
       },
       {
         "date": "2026-12-23",
@@ -1795,9 +1777,57 @@
         "headline": null
       }
     ],
-    "last_refreshed": "2026-12-08T23:55:35.083721+00:00"
+    "last_refreshed": "2026-12-10T03:56:52.194560+00:00"
   },
   "headlines": [
+    {
+      "headline": "Asia stocks rise as tech shares rebound; Fed\u2019s hawkish outlook in focus",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/stock-market-news/asia-stocks-rise-as-tech-shares-rebound-feds-hawkish-outlook-in-focus-5078099",
+      "published_at": "2026-12-10T03:51:27+00:00"
+    },
+    {
+      "headline": "IES Holdings director buys $468,474 in common stock",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/insider-trading-news/ies-holdings-director-buys-468474-in-common-stock-93CH-5078097",
+      "published_at": "2026-12-10T03:45:52+00:00"
+    },
+    {
+      "headline": "Hong Kong Monetary Authority raises base rate to 4.50% following U.S. Fed hike",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/economy-news/hong-kong-monetary-authority-raises-base-rate-to-450-following-us-fed-hike-5078089",
+      "published_at": "2026-12-10T03:36:08+00:00"
+    },
+    {
+      "headline": "Consensus Cloud Solutions officer sells $191,980 in stock",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/insider-trading-news/consensus-cloud-solutions-officer-sells-191980-in-stock-93CH-5078085",
+      "published_at": "2026-12-10T03:30:58+00:00"
+    },
+    {
+      "headline": "Your boss is buying lunch. Is it rude to order a $54 lobster salad?",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7c863cfd-9bb0-41b2-b6a6-d359c641b765&mod=mw_rss_bulletins",
+      "published_at": "2026-12-10T00:42:22+00:00"
+    },
+    {
+      "headline": "Coinbase CFO plays down encryption scare, says most of its bitcoins are safe",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=8742dd4f-16a1-4804-9543-8f0dcbc4cea5&mod=mw_rss_bulletins",
+      "published_at": "2026-12-09T23:36:07+00:00"
+    },
+    {
+      "headline": "This \u2018mega backdoor\u2019 Roth strategy lets high earners stash more in their 401(k)",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=72014214-a2a0-466f-96db-ce3f909091e3&mod=mw_rss_bulletins",
+      "published_at": "2026-12-09T23:32:05+00:00"
+    },
+    {
+      "headline": "Jensen Huang\u2019s Nvidia pay is now just $1, while his fellow execs get big bonuses",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d39ca6a7-5367-4bff-85fe-d412aa9276de&mod=mw_rss_bulletins",
+      "published_at": "2026-12-09T22:59:45+00:00"
+    },
     {
       "headline": "Has inflation peaked? This bond giant says yes.",
       "source": "MarketWatch",
@@ -1809,54 +1839,6 @@
       "source": "Investing.com",
       "link": "https://www.investing.com/news/stock-market-news/gamestop-exits-bitcoin-position-with-3287-mln-sale-in-q3-5075039",
       "published_at": "2026-12-08T23:34:52+00:00"
-    },
-    {
-      "headline": "Meta board ends Bosworth\u2019s officer status, CTO role unchanged",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/stock-market-news/meta-board-ends-bosworths-officer-status-retains-as-cto-5074895",
-      "published_at": "2026-12-08T23:24:18+00:00"
-    },
-    {
-      "headline": "Samsung to acquire Modexus Solutions in $14.5 billion cash deal for AI cooling",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/stock-market-news/samsung-to-acquire-modexus-solutions-in-145-billion-cash-deal-for-ai-cooling-5075025",
-      "published_at": "2026-12-08T23:23:10+00:00"
-    },
-    {
-      "headline": "Tesla\u2019s stock could fall another 26% after failed SpaceX merger, analyst says",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=647f7b12-f049-4a7b-a38a-7783db8b08aa&mod=mw_rss_bulletins",
-      "published_at": "2026-12-08T23:18:50+00:00"
-    },
-    {
-      "headline": "Park Dental Partners CFO sells $18,469 in common stock",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/insider-trading-news/park-dental-partners-cfo-sells-18469-in-common-stock-93CH-5075021",
-      "published_at": "2026-12-08T23:15:56+00:00"
-    },
-    {
-      "headline": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
-      "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
-      "published_at": "2026-12-08T22:56:25+00:00"
-    },
-    {
-      "headline": "Investors are anxious ahead of Fed\u2019s interest-rate decision. Here's why.",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=6b1977d3-5c00-4658-81e1-62913734aed0&mod=mw_rss_bulletins",
-      "published_at": "2026-12-08T22:30:48+00:00"
-    },
-    {
-      "headline": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
-      "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html",
-      "published_at": "2026-12-08T21:49:12+00:00"
-    },
-    {
-      "headline": "Dow closes 300 points higher, S&P 500 and Nasdaq rise as Fed meeting kicks off",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a0a90fc7-f2c9-46b3-985e-1d71e1207c42&mod=mw_rss_bulletins",
-      "published_at": "2026-12-08T21:04:43+00:00"
     }
   ]
 }
