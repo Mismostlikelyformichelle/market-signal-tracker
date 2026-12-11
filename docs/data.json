@@ -1,25 +1,21 @@
 {
-  "generated_at": "2026-12-10T03:56:54.740206+00:00",
+  "generated_at": "2026-12-11T06:24:56.883565+00:00",
   "composite": {
-    "status": "Mild Watch",
-    "watches": 2,
-    "alerts": 0,
-    "vix_term_note": null,
+    "status": "Elevated",
+    "watches": 1,
+    "alerts": 1,
+    "vix_term_note": "VIX term structure inversion confirms already-flagged stress; no further escalation (already at max severity).",
     "crisis_override_note": null
   },
   "indicators": {
     "t10y2y": {
       "label": "10Y-2Y Treasury Spread",
-      "latest_date": "2026-12-09",
-      "latest_value": 0.14,
+      "latest_date": "2026-12-10",
+      "latest_value": 0.15,
       "unit": "pp",
       "status": "Watch",
       "thresholds": "Calm >0.25 \u00b7 Watch 0\u20130.25 \u00b7 Alert <0",
       "history": [
-        {
-          "date": "2026-09-11",
-          "value": 0.33
-        },
         {
           "date": "2026-09-14",
           "value": 0.32
@@ -259,22 +255,22 @@
         {
           "date": "2026-12-09",
           "value": 0.14
+        },
+        {
+          "date": "2026-12-10",
+          "value": 0.15
         }
       ]
     },
     "hy": {
       "label": "ICE BofA High Yield Spread",
-      "latest_date": "2026-12-08",
-      "latest_value": 3.6,
-      "latest_value_bps": 360.0,
+      "latest_date": "2026-12-09",
+      "latest_value": 3.65,
+      "latest_value_bps": 365.0,
       "unit": "pp",
       "status": "Calm",
       "thresholds": "Calm <400bps \u00b7 Watch 400\u2013500bps \u00b7 Alert >500bps",
       "history": [
-        {
-          "date": "2026-09-11",
-          "value": 2.65
-        },
         {
           "date": "2026-09-14",
           "value": 2.71
@@ -522,21 +518,21 @@
         {
           "date": "2026-12-08",
           "value": 3.6
+        },
+        {
+          "date": "2026-12-09",
+          "value": 3.65
         }
       ]
     },
     "vix": {
       "label": "VIX (Close)",
-      "latest_date": "2026-12-09",
-      "latest_value": 20.729999542236328,
+      "latest_date": "2026-12-10",
+      "latest_value": 26.229999542236328,
       "unit": "",
-      "status": "Elevated",
+      "status": "High",
       "thresholds": "Calm <15 \u00b7 Normal 15\u201320 \u00b7 Elevated 20\u201325 \u00b7 High >25",
       "history": [
-        {
-          "date": "2026-09-11",
-          "value": 15.84000015258789
-        },
         {
           "date": "2026-09-14",
           "value": 17.100000381469727
@@ -788,26 +784,24 @@
         {
           "date": "2026-12-09",
           "value": 20.729999542236328
+        },
+        {
+          "date": "2026-12-10",
+          "value": 26.229999542236328
         }
       ]
     },
     "vix_term": {
       "label": "VIX Term Structure (VIX3M \u2212 VIX9D)",
-      "latest_date": "2026-12-09",
-      "vix9d": 21.69,
-      "vix": 20.73,
-      "vix3m": 22.08,
-      "spread": 0.389999999999997,
+      "latest_date": "2026-12-10",
+      "vix9d": 28.34,
+      "vix": 26.23,
+      "vix3m": 25.83,
+      "spread": -2.5100000000000016,
       "unit": "",
-      "status": "Watch",
+      "status": "Alert",
       "thresholds": "Calm: spread \u22652 (contango) \u00b7 Watch 0\u20132 (flattening) \u00b7 Alert <0 (inverted)",
       "history": [
-        {
-          "date": "2026-09-11",
-          "vix9d": 14.47,
-          "vix": 15.84,
-          "vix3m": 18.6
-        },
         {
           "date": "2026-09-14",
           "vix9d": 16.91,
@@ -1185,22 +1179,24 @@
           "vix9d": 21.69,
           "vix": 20.73,
           "vix3m": 22.08
+        },
+        {
+          "date": "2026-12-10",
+          "vix9d": 28.34,
+          "vix": 26.23,
+          "vix3m": 25.83
         }
       ]
     },
     "dxy": {
       "label": "US Dollar Index (DXY)",
-      "latest_date": "2026-12-09",
-      "latest_value": 104.65299987792969,
-      "pct_change_20d": 1.6937092156202784,
+      "latest_date": "2026-12-11",
+      "latest_value": 105.60600280761719,
+      "pct_change_20d": 2.1235848252004774,
       "unit": "",
-      "status": "Calm",
+      "status": "Watch",
       "thresholds": "Based on 20-day move: Calm <2% \u00b7 Watch 2\u20134% \u00b7 Alert >4%",
       "history": [
-        {
-          "date": "2026-09-11",
-          "value": 99.12000274658203
-        },
         {
           "date": "2026-09-14",
           "value": 99.45999908447266
@@ -1451,23 +1447,27 @@
         },
         {
           "date": "2026-12-09",
-          "value": 104.65299987792969
+          "value": 104.6500015258789
+        },
+        {
+          "date": "2026-12-10",
+          "value": 105.66999816894531
+        },
+        {
+          "date": "2026-12-11",
+          "value": 105.60600280761719
         }
       ]
     },
     "gold": {
       "label": "Gold (GC=F)",
-      "latest_date": "2026-12-09",
-      "latest_value": 3809.300048828125,
-      "pct_change_20d": -4.779401354127609,
+      "latest_date": "2026-12-11",
+      "latest_value": 3671.0,
+      "pct_change_20d": -5.539974940767803,
       "unit": "$",
       "status": "Calm",
       "thresholds": "Based on 20-day move: Calm <6% \u00b7 Watch 6\u201312% \u00b7 Alert >12%",
       "history": [
-        {
-          "date": "2026-09-11",
-          "value": 4408.89990234375
-        },
         {
           "date": "2026-09-14",
           "value": 4351.89990234375
@@ -1718,7 +1718,15 @@
         },
         {
           "date": "2026-12-09",
-          "value": 3809.300048828125
+          "value": 3801.800048828125
+        },
+        {
+          "date": "2026-12-10",
+          "value": 3745.800048828125
+        },
+        {
+          "date": "2026-12-11",
+          "value": 3671.0
         }
       ]
     }
@@ -1763,7 +1771,7 @@
       {
         "date": "2026-12-10",
         "name": "CPI Release",
-        "is_past": false,
+        "is_past": true,
         "headline": {
           "text": "November CPI Preview: The Fed Just Hiked. A Hot Print Could Make It Worse",
           "source": "Moomoo",
@@ -1777,9 +1785,57 @@
         "headline": null
       }
     ],
-    "last_refreshed": "2026-12-10T03:56:52.194560+00:00"
+    "last_refreshed": "2026-12-11T06:24:55.577998+00:00"
   },
   "headlines": [
+    {
+      "headline": "Riskified CEO sells over $2.6 million in company stock",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/insider-trading-news/riskified-ceo-sells-over-26-million-in-company-stock-93CH-5081108",
+      "published_at": "2026-12-11T06:16:08+00:00"
+    },
+    {
+      "headline": "Ooma CEO Eric Stang sells $1.48 million in stock",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/insider-trading-news/ooma-ceo-eric-stang-sells-148-million-in-stock-93CH-5081107",
+      "published_at": "2026-12-11T06:15:48+00:00"
+    },
+    {
+      "headline": "Asia stocks tumble as AI funding fears hammer chipmakers",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/stock-market-news/asia-stocks-tumble-as-ai-funding-fears-hammer-chipmakers-5080955",
+      "published_at": "2026-12-11T06:12:55+00:00"
+    },
+    {
+      "headline": "Australia PM to meet AI CEOs as cyberattack surge threatens economy",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/economy-news/australia-says-cyberattacks-threaten-to-deepen-economic-woes-5080506",
+      "published_at": "2026-12-11T06:12:39+00:00"
+    },
+    {
+      "headline": "Is tax-loss harvesting worth it as markets dip? Here's when it makes sense.",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e9be6ee7-d18b-488c-a789-3d970bf58b6a&mod=mw_rss_bulletins",
+      "published_at": "2026-12-11T01:00:48+00:00"
+    },
+    {
+      "headline": "Time magazine\u2019s person of the year Dario Amodei is now the face of AI",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d12bf4d4-5f92-4919-98e8-9a53cdaab8f1&mod=mw_rss_bulletins",
+      "published_at": "2026-12-11T00:10:11+00:00"
+    },
+    {
+      "headline": "Iran war is costing U.S. households $2,340 each. Rate hikes could make it worse.",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=329915fa-56b3-485f-8498-57d9fb3d327c&mod=mw_rss_bulletins",
+      "published_at": "2026-12-10T22:55:03+00:00"
+    },
+    {
+      "headline": "Did the Fed go too far in hiking rates? Cracks in AI debt, riskier credit say so",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=95793b10-bbf1-4d14-bd1e-c3cce43f38d2&mod=mw_rss_bulletins",
+      "published_at": "2026-12-10T21:50:24+00:00"
+    },
     {
       "headline": "Asia stocks rise as tech shares rebound; Fed\u2019s hawkish outlook in focus",
       "source": "Investing.com",
@@ -1791,54 +1847,6 @@
       "source": "Investing.com",
       "link": "https://www.investing.com/news/insider-trading-news/ies-holdings-director-buys-468474-in-common-stock-93CH-5078097",
       "published_at": "2026-12-10T03:45:52+00:00"
-    },
-    {
-      "headline": "Hong Kong Monetary Authority raises base rate to 4.50% following U.S. Fed hike",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/economy-news/hong-kong-monetary-authority-raises-base-rate-to-450-following-us-fed-hike-5078089",
-      "published_at": "2026-12-10T03:36:08+00:00"
-    },
-    {
-      "headline": "Consensus Cloud Solutions officer sells $191,980 in stock",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/insider-trading-news/consensus-cloud-solutions-officer-sells-191980-in-stock-93CH-5078085",
-      "published_at": "2026-12-10T03:30:58+00:00"
-    },
-    {
-      "headline": "Your boss is buying lunch. Is it rude to order a $54 lobster salad?",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7c863cfd-9bb0-41b2-b6a6-d359c641b765&mod=mw_rss_bulletins",
-      "published_at": "2026-12-10T00:42:22+00:00"
-    },
-    {
-      "headline": "Coinbase CFO plays down encryption scare, says most of its bitcoins are safe",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=8742dd4f-16a1-4804-9543-8f0dcbc4cea5&mod=mw_rss_bulletins",
-      "published_at": "2026-12-09T23:36:07+00:00"
-    },
-    {
-      "headline": "This \u2018mega backdoor\u2019 Roth strategy lets high earners stash more in their 401(k)",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=72014214-a2a0-466f-96db-ce3f909091e3&mod=mw_rss_bulletins",
-      "published_at": "2026-12-09T23:32:05+00:00"
-    },
-    {
-      "headline": "Jensen Huang\u2019s Nvidia pay is now just $1, while his fellow execs get big bonuses",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d39ca6a7-5367-4bff-85fe-d412aa9276de&mod=mw_rss_bulletins",
-      "published_at": "2026-12-09T22:59:45+00:00"
-    },
-    {
-      "headline": "Has inflation peaked? This bond giant says yes.",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d3731110-f2ba-475d-9221-edd9ed6b77ee&mod=mw_rss_bulletins",
-      "published_at": "2026-12-08T23:47:45+00:00"
-    },
-    {
-      "headline": "GameStop exits Bitcoin position with $328.7 mln sale in Q3",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/stock-market-news/gamestop-exits-bitcoin-position-with-3287-mln-sale-in-q3-5075039",
-      "published_at": "2026-12-08T23:34:52+00:00"
     }
   ]
 }
