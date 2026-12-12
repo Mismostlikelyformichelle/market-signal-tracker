@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-11T06:24:56.883565+00:00",
+  "generated_at": "2026-12-12T06:22:46.643820+00:00",
   "composite": {
-    "status": "Elevated",
-    "watches": 1,
-    "alerts": 1,
-    "vix_term_note": "VIX term structure inversion confirms already-flagged stress; no further escalation (already at max severity).",
+    "status": "Mild Watch",
+    "watches": 2,
+    "alerts": 0,
+    "vix_term_note": null,
     "crisis_override_note": null
   },
   "indicators": {
     "t10y2y": {
       "label": "10Y-2Y Treasury Spread",
-      "latest_date": "2026-12-10",
-      "latest_value": 0.15,
+      "latest_date": "2026-12-11",
+      "latest_value": 0.14,
       "unit": "pp",
       "status": "Watch",
       "thresholds": "Calm >0.25 \u00b7 Watch 0\u20130.25 \u00b7 Alert <0",
@@ -259,14 +259,18 @@
         {
           "date": "2026-12-10",
           "value": 0.15
+        },
+        {
+          "date": "2026-12-11",
+          "value": 0.14
         }
       ]
     },
     "hy": {
       "label": "ICE BofA High Yield Spread",
-      "latest_date": "2026-12-09",
-      "latest_value": 3.65,
-      "latest_value_bps": 365.0,
+      "latest_date": "2026-12-10",
+      "latest_value": 3.76,
+      "latest_value_bps": 376.0,
       "unit": "pp",
       "status": "Calm",
       "thresholds": "Calm <400bps \u00b7 Watch 400\u2013500bps \u00b7 Alert >500bps",
@@ -522,15 +526,19 @@
         {
           "date": "2026-12-09",
           "value": 3.65
+        },
+        {
+          "date": "2026-12-10",
+          "value": 3.76
         }
       ]
     },
     "vix": {
       "label": "VIX (Close)",
-      "latest_date": "2026-12-10",
-      "latest_value": 26.229999542236328,
+      "latest_date": "2026-12-11",
+      "latest_value": 23.25,
       "unit": "",
-      "status": "High",
+      "status": "Elevated",
       "thresholds": "Calm <15 \u00b7 Normal 15\u201320 \u00b7 Elevated 20\u201325 \u00b7 High >25",
       "history": [
         {
@@ -788,18 +796,22 @@
         {
           "date": "2026-12-10",
           "value": 26.229999542236328
+        },
+        {
+          "date": "2026-12-11",
+          "value": 23.25
         }
       ]
     },
     "vix_term": {
       "label": "VIX Term Structure (VIX3M \u2212 VIX9D)",
-      "latest_date": "2026-12-10",
-      "vix9d": 28.34,
-      "vix": 26.23,
-      "vix3m": 25.83,
-      "spread": -2.5100000000000016,
+      "latest_date": "2026-12-11",
+      "vix9d": 23.29,
+      "vix": 23.25,
+      "vix3m": 24.22,
+      "spread": 0.9299999999999997,
       "unit": "",
-      "status": "Alert",
+      "status": "Watch",
       "thresholds": "Calm: spread \u22652 (contango) \u00b7 Watch 0\u20132 (flattening) \u00b7 Alert <0 (inverted)",
       "history": [
         {
@@ -1185,14 +1197,20 @@
           "vix9d": 28.34,
           "vix": 26.23,
           "vix3m": 25.83
+        },
+        {
+          "date": "2026-12-11",
+          "vix9d": 23.29,
+          "vix": 23.25,
+          "vix3m": 24.22
         }
       ]
     },
     "dxy": {
       "label": "US Dollar Index (DXY)",
       "latest_date": "2026-12-11",
-      "latest_value": 105.60600280761719,
-      "pct_change_20d": 2.1235848252004774,
+      "latest_value": 105.51000213623047,
+      "pct_change_20d": 2.0307498305316836,
       "unit": "",
       "status": "Watch",
       "thresholds": "Based on 20-day move: Calm <2% \u00b7 Watch 2\u20134% \u00b7 Alert >4%",
@@ -1455,15 +1473,15 @@
         },
         {
           "date": "2026-12-11",
-          "value": 105.60600280761719
+          "value": 105.51000213623047
         }
       ]
     },
     "gold": {
       "label": "Gold (GC=F)",
       "latest_date": "2026-12-11",
-      "latest_value": 3671.0,
-      "pct_change_20d": -5.539974940767803,
+      "latest_value": 3743.699951171875,
+      "pct_change_20d": -3.6693023149164623,
       "unit": "$",
       "status": "Calm",
       "thresholds": "Based on 20-day move: Calm <6% \u00b7 Watch 6\u201312% \u00b7 Alert >12%",
@@ -1726,7 +1744,7 @@
         },
         {
           "date": "2026-12-11",
-          "value": 3671.0
+          "value": 3743.699951171875
         }
       ]
     }
@@ -1748,16 +1766,6 @@
   "econ_calendar": {
     "days_ahead": 30,
     "events": [
-      {
-        "date": "2026-12-04",
-        "name": "Employment Situation (Jobs Report)",
-        "is_past": true,
-        "headline": {
-          "text": "November Jobs Report Live Updates: U.S. Hiring Stalled as Labor Market Lost Steam",
-          "source": "The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9QdS02a01Uamk4bGs0dUxPSGxlQUNCd2Y0a0JrVVlwQU5ZWDk1dWJWN1ZZZ1J5NEl1NlVsV082dHdYN25VdlJIazNCNUNYT2hPTnJDclBjRzRDYnozZUpkemVsYjQ0Nnhxcl92a1d3MVNockEzbmc4?oc=5"
-        }
-      },
       {
         "date": "2026-12-09",
         "name": "FOMC Rate Decision",
@@ -1785,9 +1793,57 @@
         "headline": null
       }
     ],
-    "last_refreshed": "2026-12-11T06:24:55.577998+00:00"
+    "last_refreshed": "2026-12-12T06:22:45.496626+00:00"
   },
   "headlines": [
+    {
+      "headline": "Freedom Finance Europe Operates as Usual, Freedom Holding Corp. CEO Says",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/company-news/freedom-finance-europe-operates-as-usual-freedom-holding-corp-ceo-says-5083297",
+      "published_at": "2026-12-12T06:08:34+00:00"
+    },
+    {
+      "headline": "Oportun Financial controller sells $58,136 in common stock",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/insider-trading-news/oportun-financial-controller-sells-58136-in-common-stock-93CH-5083287",
+      "published_at": "2026-12-12T05:46:03+00:00"
+    },
+    {
+      "headline": "Tutor Perini executive chairman sells $4.33 million in stock",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/insider-trading-news/tutor-perini-executive-chairman-sells-433-million-in-stock-93CH-5083286",
+      "published_at": "2026-12-12T05:45:59+00:00"
+    },
+    {
+      "headline": "Bitcoin rebounds above $47k as miner distress and capital outflows weigh",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rebounds-above-47k-as-miner-distress-and-capital-outflows-weigh-5083282",
+      "published_at": "2026-12-12T05:45:07+00:00"
+    },
+    {
+      "headline": "World Cup deal shows Netflix is serious about sports. But is it worth the cost?",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=20fee33d-a1bc-493a-9e41-30291b40a1c4&mod=mw_rss_bulletins",
+      "published_at": "2026-12-11T23:32:48+00:00"
+    },
+    {
+      "headline": "Is the money in my 401(k) safe? What to know about Principal Financial lockdown.",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=83670c7f-2a90-4523-983e-ce0a2b36efc0&mod=mw_rss_bulletins",
+      "published_at": "2026-12-11T23:25:11+00:00"
+    },
+    {
+      "headline": "19 stocks that were up at least 5% as the S&P 500 sank this week",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=8239a841-5c96-4afc-ae45-5050bc6db869&mod=mw_rss_bulletins",
+      "published_at": "2026-12-11T22:36:26+00:00"
+    },
+    {
+      "headline": "10-year Treasury yield is falling fast as investors flip between relief and fear",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f16e096b-e957-4ea4-a4a6-71b5f109bacd&mod=mw_rss_bulletins",
+      "published_at": "2026-12-11T22:05:00+00:00"
+    },
     {
       "headline": "Riskified CEO sells over $2.6 million in company stock",
       "source": "Investing.com",
@@ -1799,54 +1855,6 @@
       "source": "Investing.com",
       "link": "https://www.investing.com/news/insider-trading-news/ooma-ceo-eric-stang-sells-148-million-in-stock-93CH-5081107",
       "published_at": "2026-12-11T06:15:48+00:00"
-    },
-    {
-      "headline": "Asia stocks tumble as AI funding fears hammer chipmakers",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/stock-market-news/asia-stocks-tumble-as-ai-funding-fears-hammer-chipmakers-5080955",
-      "published_at": "2026-12-11T06:12:55+00:00"
-    },
-    {
-      "headline": "Australia PM to meet AI CEOs as cyberattack surge threatens economy",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/economy-news/australia-says-cyberattacks-threaten-to-deepen-economic-woes-5080506",
-      "published_at": "2026-12-11T06:12:39+00:00"
-    },
-    {
-      "headline": "Is tax-loss harvesting worth it as markets dip? Here's when it makes sense.",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e9be6ee7-d18b-488c-a789-3d970bf58b6a&mod=mw_rss_bulletins",
-      "published_at": "2026-12-11T01:00:48+00:00"
-    },
-    {
-      "headline": "Time magazine\u2019s person of the year Dario Amodei is now the face of AI",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d12bf4d4-5f92-4919-98e8-9a53cdaab8f1&mod=mw_rss_bulletins",
-      "published_at": "2026-12-11T00:10:11+00:00"
-    },
-    {
-      "headline": "Iran war is costing U.S. households $2,340 each. Rate hikes could make it worse.",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=329915fa-56b3-485f-8498-57d9fb3d327c&mod=mw_rss_bulletins",
-      "published_at": "2026-12-10T22:55:03+00:00"
-    },
-    {
-      "headline": "Did the Fed go too far in hiking rates? Cracks in AI debt, riskier credit say so",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=95793b10-bbf1-4d14-bd1e-c3cce43f38d2&mod=mw_rss_bulletins",
-      "published_at": "2026-12-10T21:50:24+00:00"
-    },
-    {
-      "headline": "Asia stocks rise as tech shares rebound; Fed\u2019s hawkish outlook in focus",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/stock-market-news/asia-stocks-rise-as-tech-shares-rebound-feds-hawkish-outlook-in-focus-5078099",
-      "published_at": "2026-12-10T03:51:27+00:00"
-    },
-    {
-      "headline": "IES Holdings director buys $468,474 in common stock",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/insider-trading-news/ies-holdings-director-buys-468474-in-common-stock-93CH-5078097",
-      "published_at": "2026-12-10T03:45:52+00:00"
     }
   ]
 }
