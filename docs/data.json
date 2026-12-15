@@ -1,25 +1,21 @@
 {
-  "generated_at": "2026-12-14T04:08:23.482730+00:00",
+  "generated_at": "2026-12-15T10:34:56.620562+00:00",
   "composite": {
-    "status": "Mild Watch",
-    "watches": 2,
-    "alerts": 0,
-    "vix_term_note": null,
+    "status": "Elevated",
+    "watches": 1,
+    "alerts": 1,
+    "vix_term_note": "VIX term structure is inverted (VIX9D > VIX3M), confirming acute stress \u2014 escalated the VIX flag from watch to alert in the composite.",
     "crisis_override_note": null
   },
   "indicators": {
     "t10y2y": {
       "label": "10Y-2Y Treasury Spread",
-      "latest_date": "2026-12-11",
+      "latest_date": "2026-12-14",
       "latest_value": 0.14,
       "unit": "pp",
       "status": "Watch",
       "thresholds": "Calm >0.25 \u00b7 Watch 0\u20130.25 \u00b7 Alert <0",
       "history": [
-        {
-          "date": "2026-09-15",
-          "value": 0.33
-        },
         {
           "date": "2026-09-16",
           "value": 0.27
@@ -259,22 +255,22 @@
         {
           "date": "2026-12-11",
           "value": 0.14
+        },
+        {
+          "date": "2026-12-14",
+          "value": 0.14
         }
       ]
     },
     "hy": {
       "label": "ICE BofA High Yield Spread",
-      "latest_date": "2026-12-10",
-      "latest_value": 3.76,
-      "latest_value_bps": 376.0,
+      "latest_date": "2026-12-11",
+      "latest_value": 3.8,
+      "latest_value_bps": 380.0,
       "unit": "pp",
       "status": "Calm",
       "thresholds": "Calm <400bps \u00b7 Watch 400\u2013500bps \u00b7 Alert >500bps",
       "history": [
-        {
-          "date": "2026-09-15",
-          "value": 2.76
-        },
         {
           "date": "2026-09-16",
           "value": 2.7
@@ -522,21 +518,21 @@
         {
           "date": "2026-12-10",
           "value": 3.76
+        },
+        {
+          "date": "2026-12-11",
+          "value": 3.8
         }
       ]
     },
     "vix": {
       "label": "VIX (Close)",
-      "latest_date": "2026-12-11",
-      "latest_value": 23.25,
+      "latest_date": "2026-12-15",
+      "latest_value": 23.989999771118164,
       "unit": "",
       "status": "Elevated",
       "thresholds": "Calm <15 \u00b7 Normal 15\u201320 \u00b7 Elevated 20\u201325 \u00b7 High >25",
       "history": [
-        {
-          "date": "2026-09-15",
-          "value": 17.200000762939453
-        },
         {
           "date": "2026-09-16",
           "value": 17.709999084472656
@@ -788,26 +784,28 @@
         {
           "date": "2026-12-11",
           "value": 23.25
+        },
+        {
+          "date": "2026-12-14",
+          "value": 24.610000610351562
+        },
+        {
+          "date": "2026-12-15",
+          "value": 23.989999771118164
         }
       ]
     },
     "vix_term": {
       "label": "VIX Term Structure (VIX3M \u2212 VIX9D)",
-      "latest_date": "2026-12-11",
-      "vix9d": 23.29,
-      "vix": 23.25,
-      "vix3m": 24.22,
-      "spread": 0.9299999999999997,
+      "latest_date": "2026-12-14",
+      "vix9d": 25.27,
+      "vix": 24.61,
+      "vix3m": 25.06,
+      "spread": -0.21000000000000085,
       "unit": "",
-      "status": "Watch",
+      "status": "Alert",
       "thresholds": "Calm: spread \u22652 (contango) \u00b7 Watch 0\u20132 (flattening) \u00b7 Alert <0 (inverted)",
       "history": [
-        {
-          "date": "2026-09-15",
-          "vix9d": 17.21,
-          "vix": 17.2,
-          "vix3m": 19.36
-        },
         {
           "date": "2026-09-16",
           "vix9d": 17.4,
@@ -1185,22 +1183,24 @@
           "vix9d": 23.29,
           "vix": 23.25,
           "vix3m": 24.22
+        },
+        {
+          "date": "2026-12-14",
+          "vix9d": 25.27,
+          "vix": 24.61,
+          "vix3m": 25.06
         }
       ]
     },
     "dxy": {
       "label": "US Dollar Index (DXY)",
-      "latest_date": "2026-12-13",
-      "latest_value": 105.50299835205078,
-      "pct_change_20d": 1.8860407945297648,
+      "latest_date": "2026-12-15",
+      "latest_value": 105.95500183105469,
+      "pct_change_20d": 2.0171396190944364,
       "unit": "",
-      "status": "Calm",
+      "status": "Watch",
       "thresholds": "Based on 20-day move: Calm <2% \u00b7 Watch 2\u20134% \u00b7 Alert >4%",
       "history": [
-        {
-          "date": "2026-09-15",
-          "value": 99.6500015258789
-        },
         {
           "date": "2026-09-16",
           "value": 100.30999755859375
@@ -1456,22 +1456,26 @@
         {
           "date": "2026-12-13",
           "value": 105.50299835205078
+        },
+        {
+          "date": "2026-12-14",
+          "value": 105.91999816894531
+        },
+        {
+          "date": "2026-12-15",
+          "value": 105.95500183105469
         }
       ]
     },
     "gold": {
       "label": "Gold (GC=F)",
-      "latest_date": "2026-12-13",
-      "latest_value": 3724.0,
-      "pct_change_20d": -3.348040487931482,
+      "latest_date": "2026-12-15",
+      "latest_value": 3727.39990234375,
+      "pct_change_20d": -0.38750368471689695,
       "unit": "$",
       "status": "Calm",
       "thresholds": "Based on 20-day move: Calm <6% \u00b7 Watch 6\u201312% \u00b7 Alert >12%",
       "history": [
-        {
-          "date": "2026-09-15",
-          "value": 4332.7998046875
-        },
         {
           "date": "2026-09-16",
           "value": 4387.5
@@ -1727,6 +1731,14 @@
         {
           "date": "2026-12-13",
           "value": 3724.0
+        },
+        {
+          "date": "2026-12-14",
+          "value": 3689.60009765625
+        },
+        {
+          "date": "2026-12-15",
+          "value": 3727.39990234375
         }
       ]
     }
@@ -1775,9 +1787,57 @@
         "headline": null
       }
     ],
-    "last_refreshed": "2026-12-14T04:08:21.161587+00:00"
+    "last_refreshed": "2026-12-15T10:34:54.606628+00:00"
   },
   "headlines": [
+    {
+      "headline": "European shares slip as tech and banks drag\u00a0",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/stock-market-news/european-shares-open-lower-as-tech-banks-weigh-5086689",
+      "published_at": "2026-12-15T10:24:40+00:00"
+    },
+    {
+      "headline": "Citi sets 2027 Ibovespa target",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/stock-market-news/citi-sets-2027-ibovespa-target-93CH-5086898",
+      "published_at": "2026-12-15T10:23:23+00:00"
+    },
+    {
+      "headline": "Why is Partners Group stock sliding today?",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-partners-group-stock-sliding-today-93CH-5086897",
+      "published_at": "2026-12-15T10:20:12+00:00"
+    },
+    {
+      "headline": "Citi sees further yen strength against the Australian dollar",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/forex-news/citi-sees-further-yen-strength-against-the-australian-dollar-93CH-5086896",
+      "published_at": "2026-12-15T10:19:48+00:00"
+    },
+    {
+      "headline": "How Warren Buffett was as thoughtful in death as he was in life",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=4c031dac-3172-4642-8a51-ac8f57d73d7f&mod=mw_rss_bulletins",
+      "published_at": "2026-12-15T00:37:59+00:00"
+    },
+    {
+      "headline": "Why Oracle\u2019s earnings beat could bring good news for the AI trade",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e1ce535a-b749-4c39-8673-bb1f96e3eb03&mod=mw_rss_bulletins",
+      "published_at": "2026-12-15T00:13:18+00:00"
+    },
+    {
+      "headline": "A new Social Security proposal would raise taxes \u2014 but also benefits, for some",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=abbfd16b-abe9-4b2d-92ae-aa338e34a742&mod=mw_rss_bulletins",
+      "published_at": "2026-12-14T23:52:50+00:00"
+    },
+    {
+      "headline": "Why the stock-market selloff is nearing a critical breaking point",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1b904f52-0b38-4275-ba32-2da79949c2f6&mod=mw_rss_bulletins",
+      "published_at": "2026-12-14T22:15:11+00:00"
+    },
     {
       "headline": "Hershey Trust Co. sells $3.45M in Hershey shares",
       "source": "Investing.com",
@@ -1789,54 +1849,6 @@
       "source": "Investing.com",
       "link": "https://www.investing.com/news/insider-trading-news/chime-financial-accounting-chief-sells-642529-in-stock-93CH-5084255",
       "published_at": "2026-12-14T03:45:50+00:00"
-    },
-    {
-      "headline": "Playboy director Tracey Edmonds sells $30,043 in company stock",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/insider-trading-news/playboy-director-tracey-edmonds-sells-30043-in-company-stock-93CH-5084254",
-      "published_at": "2026-12-14T03:45:45+00:00"
-    },
-    {
-      "headline": "Australian prime minister urges human control of AI amid wave of cyberattacks",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/stock-market-news/australian-prime-minister-urges-human-control-of-ai-amid-wave-of-cyberattacks-5084136",
-      "published_at": "2026-12-14T03:42:42+00:00"
-    },
-    {
-      "headline": "The Fed has suddenly started talking tough on inflation. And here\u2019s why.",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a969390b-1844-4ac9-a703-3bd818cfcfde&mod=mw_rss_bulletins",
-      "published_at": "2026-12-13T15:58:38+00:00"
-    },
-    {
-      "headline": "The Iran war has cost the typical American family $2,337, says top economist",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=9cc08a64-54de-4f22-8887-482c2f057515&mod=mw_rss_bulletins",
-      "published_at": "2026-12-13T15:35:35+00:00"
-    },
-    {
-      "headline": "Indications that Fed interest-rate policy is already choking off economic growth",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=81cd7fc8-e714-4d91-a2d6-95f00de92919&mod=mw_rss_bulletins",
-      "published_at": "2026-12-13T15:23:37+00:00"
-    },
-    {
-      "headline": "Micron may be set to supplant Nvidia as top profit grower among S&P 500",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c3ea929b-429b-4cd1-9034-83a4dd176ac4&mod=mw_rss_bulletins",
-      "published_at": "2026-12-13T15:09:43+00:00"
-    },
-    {
-      "headline": "Hasbro CFO Gina Goetter sells $325,535 in company stock",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/insider-trading-news/hasbro-cfo-gina-goetter-sells-325535-in-company-stock-93CH-5083800",
-      "published_at": "2026-12-13T04:46:01+00:00"
-    },
-    {
-      "headline": "Donegal Mutual buys $355,817 in Donegal Group stock",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/insider-trading-news/donegal-mutual-buys-355817-in-donegal-group-stock-93CH-5083799",
-      "published_at": "2026-12-13T04:45:57+00:00"
     }
   ]
 }
