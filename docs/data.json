@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:20:17.069077+00:00",
+  "generated_at": "2026-12-16T21:31:50.744449+00:00",
   "composite": {
     "status": "Elevated",
     "watches": 1,
@@ -264,9 +264,9 @@
     },
     "hy": {
       "label": "ICE BofA High Yield Spread",
-      "latest_date": "2026-12-14",
-      "latest_value": 3.85,
-      "latest_value_bps": 385.0,
+      "latest_date": "2026-12-15",
+      "latest_value": 3.91,
+      "latest_value_bps": 391.0,
       "unit": "pp",
       "status": "Calm",
       "thresholds": "Calm <400bps \u00b7 Watch 400\u2013500bps \u00b7 Alert >500bps",
@@ -522,13 +522,17 @@
         {
           "date": "2026-12-14",
           "value": 3.85
+        },
+        {
+          "date": "2026-12-15",
+          "value": 3.91
         }
       ]
     },
     "vix": {
       "label": "VIX (Close)",
-      "latest_date": "2026-12-15",
-      "latest_value": 23.989999771118164,
+      "latest_date": "2026-12-16",
+      "latest_value": 23.770000457763672,
       "unit": "",
       "status": "Elevated",
       "thresholds": "Calm <15 \u00b7 Normal 15\u201320 \u00b7 Elevated 20\u201325 \u00b7 High >25",
@@ -787,7 +791,11 @@
         },
         {
           "date": "2026-12-15",
-          "value": 23.989999771118164
+          "value": 25.399999618530273
+        },
+        {
+          "date": "2026-12-16",
+          "value": 23.770000457763672
         }
       ]
     },
@@ -1191,8 +1199,8 @@
     "dxy": {
       "label": "US Dollar Index (DXY)",
       "latest_date": "2026-12-16",
-      "latest_value": 106.02400207519531,
-      "pct_change_20d": 2.0442738384247,
+      "latest_value": 106.58300018310547,
+      "pct_change_20d": 2.582289333805538,
       "unit": "",
       "status": "Watch",
       "thresholds": "Based on 20-day move: Calm <2% \u00b7 Watch 2\u20134% \u00b7 Alert >4%",
@@ -1455,19 +1463,19 @@
         },
         {
           "date": "2026-12-15",
-          "value": 105.95500183105469
+          "value": 105.72000122070312
         },
         {
           "date": "2026-12-16",
-          "value": 106.02400207519531
+          "value": 106.58300018310547
         }
       ]
     },
     "gold": {
       "label": "Gold (GC=F)",
       "latest_date": "2026-12-16",
-      "latest_value": 3704.0,
-      "pct_change_20d": 0.5019671686338353,
+      "latest_value": 3677.800048828125,
+      "pct_change_20d": -0.20892555072242575,
       "unit": "$",
       "status": "Calm",
       "thresholds": "Based on 20-day move: Calm <6% \u00b7 Watch 6\u201312% \u00b7 Alert >12%",
@@ -1734,7 +1742,7 @@
         },
         {
           "date": "2026-12-16",
-          "value": 3704.0
+          "value": 3677.800048828125
         }
       ]
     }
@@ -1783,68 +1791,68 @@
         "headline": null
       }
     ],
-    "last_refreshed": "2026-12-16T06:20:14.955678+00:00"
+    "last_refreshed": "2026-12-16T21:31:48.896053+00:00"
   },
   "headlines": [
+    {
+      "headline": "US health spending jumped to $5.7 trillion in 2025",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/economy-news/us-health-spending-jumped-to-57-trillion-in-2025-5090911",
+      "published_at": "2026-12-16T21:25:11+00:00"
+    },
+    {
+      "headline": "California police nab more than $200 million in stolen Nvidia chips",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/stock-market-news/california-police-nab-more-than-200-million-in-stolen-nvidia-chips-5090985",
+      "published_at": "2026-12-16T21:24:42+00:00"
+    },
+    {
+      "headline": "EOG Resources names Jeffrey W. Hibbard as next CFO, sets compensation terms",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/sec-filings/eog-resources-names-jeffrey-w-hibbard-as-next-cfo-sets-compensation-terms-93CH-5091018",
+      "published_at": "2026-12-16T21:24:42+00:00"
+    },
+    {
+      "headline": "Exclusive-SpaceX developing in-house AI chip with Broadcom, sources say",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/stock-market-news/exclusivespacex-developing-inhouse-ai-chip-with-broadcom-sources-say-5090932",
+      "published_at": "2026-12-16T21:24:24+00:00"
+    },
+    {
+      "headline": "S&P 500, Nasdaq close sharply higher as tech stocks bounce; Dow rises 200 points",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2e7a0087-2243-469b-9ae0-8808638a08a2&mod=mw_rss_bulletins",
+      "published_at": "2026-12-16T21:02:38+00:00"
+    },
+    {
+      "headline": "Dow up, S&P 500 and Nasdaq rising sharply in final hour as tech stocks bounce",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c532ffdb-d747-4977-90c1-9de29c497a05&mod=mw_rss_bulletins",
+      "published_at": "2026-12-16T20:02:39+00:00"
+    },
+    {
+      "headline": "Bond-market warnings about an economic slowdown are growing louder by the day",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=338416ba-baf6-4fee-882e-05f8d063c1f4&mod=mw_rss_bulletins",
+      "published_at": "2026-12-16T18:57:58+00:00"
+    },
+    {
+      "headline": "The 'Santa Claus' rally looks in doubt. Here's how to hedge",
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/16/santa-claus-rally-qqq-put-spread-hedge.html",
+      "published_at": "2026-12-16T18:19:10+00:00"
+    },
+    {
+      "headline": "Google built a powerful new AI \u2014 and you\u2019re not allowed to use it",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5850f721-5d3d-4447-8bc1-194554229268&mod=mw_rss_bulletins",
+      "published_at": "2026-12-16T16:09:34+00:00"
+    },
     {
       "headline": "Stanley Black & Decker director sells $3.11M in stock",
       "source": "Investing.com",
       "link": "https://www.investing.com/news/insider-trading-news/stanley-black--decker-director-sells-311m-in-stock-93CH-5088964",
       "published_at": "2026-12-16T06:01:20+00:00"
-    },
-    {
-      "headline": "Cartesian Therapeutics ten percent owner sells $18,405 in common stock",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/insider-trading-news/cartesian-therapeutics-ten-percent-owner-sells-18405-in-common-stock-93CH-5088962",
-      "published_at": "2026-12-16T06:00:57+00:00"
-    },
-    {
-      "headline": "Tigo Energy CFO buys $34,190 in stock",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/insider-trading-news/tigo-energy-cfo-buys-34190-in-stock-93CH-5088961",
-      "published_at": "2026-12-16T06:00:54+00:00"
-    },
-    {
-      "headline": "BlackRock MuniYield director sells $419,188 in fund shares",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/insider-trading-news/blackrock-muniyield-director-sells-419188-in-fund-shares-93CH-5088960",
-      "published_at": "2026-12-16T06:00:45+00:00"
-    },
-    {
-      "headline": "Nasdaq-100 forms a \u2018death cross\u2019 \u2014 the latest worrying sign for tech stocks",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=fba14b4c-66db-4a08-bc94-cecdfb4b1e2c&mod=mw_rss_bulletins",
-      "published_at": "2026-12-15T23:54:13+00:00"
-    },
-    {
-      "headline": "Nvidia\u2019s stock has officially shed half its value in less than 50 trading days",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a0e246ec-78dc-4455-a0a6-3f9a6c829848&mod=mw_rss_bulletins",
-      "published_at": "2026-12-15T22:22:09+00:00"
-    },
-    {
-      "headline": "Dow, Nasdaq turn negative for 2026 as sellers seize control of the stock market",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=63d7f6ca-b8f3-4958-9ef9-6a11b12d9618&mod=mw_rss_bulletins",
-      "published_at": "2026-12-15T21:28:38+00:00"
-    },
-    {
-      "headline": "Dow ends nearly 800 points down, erases 2026 gains as U.S. stocks keep sliding",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0b96a2c1-ce6b-491d-83df-c031be9262f3&mod=mw_rss_bulletins",
-      "published_at": "2026-12-15T21:02:56+00:00"
-    },
-    {
-      "headline": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
-      "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
-      "published_at": "2026-12-15T20:25:57+00:00"
-    },
-    {
-      "headline": "As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
-      "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/15/as-the-ai-trade-cracks-apples-options-are-doing-something-unusual-heres-one-way-to-play-it.html",
-      "published_at": "2026-12-15T20:10:10+00:00"
     }
   ]
 }
