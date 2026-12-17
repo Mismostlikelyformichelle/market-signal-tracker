@@ -1,25 +1,21 @@
 {
-  "generated_at": "2026-12-16T21:31:50.744449+00:00",
+  "generated_at": "2026-12-17T18:13:26.440328+00:00",
   "composite": {
-    "status": "Elevated",
-    "watches": 1,
-    "alerts": 1,
-    "vix_term_note": "VIX term structure is inverted (VIX9D > VIX3M), confirming acute stress \u2014 escalated the VIX flag from watch to alert in the composite.",
+    "status": "Mild Watch",
+    "watches": 2,
+    "alerts": 0,
+    "vix_term_note": null,
     "crisis_override_note": null
   },
   "indicators": {
     "t10y2y": {
       "label": "10Y-2Y Treasury Spread",
-      "latest_date": "2026-12-15",
-      "latest_value": 0.17,
+      "latest_date": "2026-12-16",
+      "latest_value": 0.19,
       "unit": "pp",
       "status": "Watch",
       "thresholds": "Calm >0.25 \u00b7 Watch 0\u20130.25 \u00b7 Alert <0",
       "history": [
-        {
-          "date": "2026-09-17",
-          "value": 0.27
-        },
         {
           "date": "2026-09-18",
           "value": 0.25
@@ -259,22 +255,22 @@
         {
           "date": "2026-12-15",
           "value": 0.17
+        },
+        {
+          "date": "2026-12-16",
+          "value": 0.19
         }
       ]
     },
     "hy": {
       "label": "ICE BofA High Yield Spread",
-      "latest_date": "2026-12-15",
-      "latest_value": 3.91,
-      "latest_value_bps": 391.0,
+      "latest_date": "2026-12-16",
+      "latest_value": 3.89,
+      "latest_value_bps": 389.0,
       "unit": "pp",
       "status": "Calm",
       "thresholds": "Calm <400bps \u00b7 Watch 400\u2013500bps \u00b7 Alert >500bps",
       "history": [
-        {
-          "date": "2026-09-17",
-          "value": 2.7
-        },
         {
           "date": "2026-09-18",
           "value": 2.68
@@ -526,21 +522,21 @@
         {
           "date": "2026-12-15",
           "value": 3.91
+        },
+        {
+          "date": "2026-12-16",
+          "value": 3.89
         }
       ]
     },
     "vix": {
       "label": "VIX (Close)",
-      "latest_date": "2026-12-16",
-      "latest_value": 23.770000457763672,
+      "latest_date": "2026-12-17",
+      "latest_value": 20.6299991607666,
       "unit": "",
       "status": "Elevated",
       "thresholds": "Calm <15 \u00b7 Normal 15\u201320 \u00b7 Elevated 20\u201325 \u00b7 High >25",
       "history": [
-        {
-          "date": "2026-09-17",
-          "value": 15.4399995803833
-        },
         {
           "date": "2026-09-18",
           "value": 14.8100004196167
@@ -796,26 +792,24 @@
         {
           "date": "2026-12-16",
           "value": 23.770000457763672
+        },
+        {
+          "date": "2026-12-17",
+          "value": 20.6299991607666
         }
       ]
     },
     "vix_term": {
       "label": "VIX Term Structure (VIX3M \u2212 VIX9D)",
-      "latest_date": "2026-12-15",
-      "vix9d": 26.04,
-      "vix": 25.4,
-      "vix3m": 25.83,
-      "spread": -0.21000000000000085,
+      "latest_date": "2026-12-16",
+      "vix9d": 23.25,
+      "vix": 23.77,
+      "vix3m": 24.51,
+      "spread": 1.2600000000000016,
       "unit": "",
-      "status": "Alert",
+      "status": "Watch",
       "thresholds": "Calm: spread \u22652 (contango) \u00b7 Watch 0\u20132 (flattening) \u00b7 Alert <0 (inverted)",
       "history": [
-        {
-          "date": "2026-09-17",
-          "vix9d": 13.39,
-          "vix": 15.44,
-          "vix3m": 18.55
-        },
         {
           "date": "2026-09-18",
           "vix9d": 12.27,
@@ -1193,22 +1187,24 @@
           "vix9d": 26.04,
           "vix": 25.4,
           "vix3m": 25.83
+        },
+        {
+          "date": "2026-12-16",
+          "vix9d": 23.25,
+          "vix": 23.77,
+          "vix3m": 24.51
         }
       ]
     },
     "dxy": {
       "label": "US Dollar Index (DXY)",
-      "latest_date": "2026-12-16",
-      "latest_value": 106.58300018310547,
-      "pct_change_20d": 2.582289333805538,
+      "latest_date": "2026-12-17",
+      "latest_value": 106.17400360107422,
+      "pct_change_20d": 2.277243134647168,
       "unit": "",
       "status": "Watch",
       "thresholds": "Based on 20-day move: Calm <2% \u00b7 Watch 2\u20134% \u00b7 Alert >4%",
       "history": [
-        {
-          "date": "2026-09-17",
-          "value": 100.22000122070312
-        },
         {
           "date": "2026-09-18",
           "value": 100.22000122070312
@@ -1467,23 +1463,23 @@
         },
         {
           "date": "2026-12-16",
-          "value": 106.58300018310547
+          "value": 106.62000274658203
+        },
+        {
+          "date": "2026-12-17",
+          "value": 106.17400360107422
         }
       ]
     },
     "gold": {
       "label": "Gold (GC=F)",
-      "latest_date": "2026-12-16",
-      "latest_value": 3677.800048828125,
-      "pct_change_20d": -0.20892555072242575,
+      "latest_date": "2026-12-17",
+      "latest_value": 3730.60009765625,
+      "pct_change_20d": 6.121641955130738,
       "unit": "$",
-      "status": "Calm",
+      "status": "Watch",
       "thresholds": "Based on 20-day move: Calm <6% \u00b7 Watch 6\u201312% \u00b7 Alert >12%",
       "history": [
-        {
-          "date": "2026-09-17",
-          "value": 4399.7001953125
-        },
         {
           "date": "2026-09-18",
           "value": 4424.89990234375
@@ -1742,7 +1738,11 @@
         },
         {
           "date": "2026-12-16",
-          "value": 3677.800048828125
+          "value": 3638.800048828125
+        },
+        {
+          "date": "2026-12-17",
+          "value": 3730.60009765625
         }
       ]
     }
@@ -1765,16 +1765,6 @@
     "days_ahead": 30,
     "events": [
       {
-        "date": "2026-12-09",
-        "name": "FOMC Rate Decision",
-        "is_past": true,
-        "headline": {
-          "text": "Trump Wrote to Fed Officials Pushing for Lower Interest Rates Before December Meeting",
-          "source": "The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaS1QZmo2dHVONTN1X2dCRVFWNzI5cDdIRkdzSFRrWGVqM3VnWE81OGZCeGltVlBQNk1ZWFFqbTVMYmhvd29ST095bl9LZU9pdHQ5QU9lZkoyT0FWWmo2SFVuSXd6ZEt4SllQQXNUVzJlNVVzX0hpejh0cWFTNFFoR2RDM01xS3lqeHRJMWdn?oc=5"
-        }
-      },
-      {
         "date": "2026-12-10",
         "name": "CPI Release",
         "is_past": true,
@@ -1791,9 +1781,57 @@
         "headline": null
       }
     ],
-    "last_refreshed": "2026-12-16T21:31:48.896053+00:00"
+    "last_refreshed": "2026-12-17T18:13:24.517439+00:00"
   },
   "headlines": [
+    {
+      "headline": "Prequel skincare to launch at Ulta Beauty stores Dec. 26",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/company-news/prequel-skincare-to-launch-at-ulta-beauty-stores-dec-26-93CH-5093258",
+      "published_at": "2026-12-17T18:04:28+00:00"
+    },
+    {
+      "headline": "United Airlines to launch Coastliner A321 for coast-to-coast routes",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/company-news/united-airlines-to-launch-coastliner-a321-for-coasttocoast-routes-93CH-5093259",
+      "published_at": "2026-12-17T18:04:28+00:00"
+    },
+    {
+      "headline": "Lutnick grilled at Senate hearing, defends his handling of Nvidia AI chips",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=253a522c-e31c-44f5-88de-24bc242d878a&mod=mw_rss_bulletins",
+      "published_at": "2026-12-17T18:03:37+00:00"
+    },
+    {
+      "headline": "Fed officials united on inflation fight, but keeping rate view cards close",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/economy-news/feds-hammack-says-a-few-more-rate-hikes-needed-5092442",
+      "published_at": "2026-12-17T18:01:11+00:00"
+    },
+    {
+      "headline": "Bausch Health stock price target raised to $9 by Raymond James on FCF strength",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/analyst-ratings/bausch-health-stock-price-target-raised-to-9-by-raymond-james-on-fcf-strength-93CH-5093253",
+      "published_at": "2026-12-17T18:01:00+00:00"
+    },
+    {
+      "headline": "Lutnick incurs bipartisan backlash over Commerce Department export controls",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b23a5d46-c50d-41c6-9fb5-5083227320de&mod=mw_rss_bulletins",
+      "published_at": "2026-12-17T16:03:41+00:00"
+    },
+    {
+      "headline": "Nvidia\u2019s stock is having its best day since Jensen Huang\u2019s reinstatement as CEO",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=830ab5be-f345-46d8-b3ef-f4349ef78bf3&mod=mw_rss_bulletins",
+      "published_at": "2026-12-17T15:34:50+00:00"
+    },
+    {
+      "headline": "U.S. stocks trade higher as tech-led rebound continues \u2014 follow for live updates",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3c387027-3d8b-4bb9-a0aa-9c636927611a&mod=mw_rss_bulletins",
+      "published_at": "2026-12-17T14:42:17+00:00"
+    },
     {
       "headline": "US health spending jumped to $5.7 trillion in 2025",
       "source": "Investing.com",
@@ -1805,54 +1843,6 @@
       "source": "Investing.com",
       "link": "https://www.investing.com/news/stock-market-news/california-police-nab-more-than-200-million-in-stolen-nvidia-chips-5090985",
       "published_at": "2026-12-16T21:24:42+00:00"
-    },
-    {
-      "headline": "EOG Resources names Jeffrey W. Hibbard as next CFO, sets compensation terms",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/sec-filings/eog-resources-names-jeffrey-w-hibbard-as-next-cfo-sets-compensation-terms-93CH-5091018",
-      "published_at": "2026-12-16T21:24:42+00:00"
-    },
-    {
-      "headline": "Exclusive-SpaceX developing in-house AI chip with Broadcom, sources say",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/stock-market-news/exclusivespacex-developing-inhouse-ai-chip-with-broadcom-sources-say-5090932",
-      "published_at": "2026-12-16T21:24:24+00:00"
-    },
-    {
-      "headline": "S&P 500, Nasdaq close sharply higher as tech stocks bounce; Dow rises 200 points",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2e7a0087-2243-469b-9ae0-8808638a08a2&mod=mw_rss_bulletins",
-      "published_at": "2026-12-16T21:02:38+00:00"
-    },
-    {
-      "headline": "Dow up, S&P 500 and Nasdaq rising sharply in final hour as tech stocks bounce",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c532ffdb-d747-4977-90c1-9de29c497a05&mod=mw_rss_bulletins",
-      "published_at": "2026-12-16T20:02:39+00:00"
-    },
-    {
-      "headline": "Bond-market warnings about an economic slowdown are growing louder by the day",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=338416ba-baf6-4fee-882e-05f8d063c1f4&mod=mw_rss_bulletins",
-      "published_at": "2026-12-16T18:57:58+00:00"
-    },
-    {
-      "headline": "The 'Santa Claus' rally looks in doubt. Here's how to hedge",
-      "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/16/santa-claus-rally-qqq-put-spread-hedge.html",
-      "published_at": "2026-12-16T18:19:10+00:00"
-    },
-    {
-      "headline": "Google built a powerful new AI \u2014 and you\u2019re not allowed to use it",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5850f721-5d3d-4447-8bc1-194554229268&mod=mw_rss_bulletins",
-      "published_at": "2026-12-16T16:09:34+00:00"
-    },
-    {
-      "headline": "Stanley Black & Decker director sells $3.11M in stock",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/insider-trading-news/stanley-black--decker-director-sells-311m-in-stock-93CH-5088964",
-      "published_at": "2026-12-16T06:01:20+00:00"
     }
   ]
 }
