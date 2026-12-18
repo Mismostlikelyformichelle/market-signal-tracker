@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T18:34:56.980040+00:00",
+  "generated_at": "2026-12-18T17:59:07.028564+00:00",
   "composite": {
     "status": "Mild Watch",
-    "watches": 2,
+    "watches": 1,
     "alerts": 0,
     "vix_term_note": null,
     "crisis_override_note": null
@@ -10,16 +10,12 @@
   "indicators": {
     "t10y2y": {
       "label": "10Y-2Y Treasury Spread",
-      "latest_date": "2026-12-16",
-      "latest_value": 0.19,
+      "latest_date": "2026-12-17",
+      "latest_value": 0.18,
       "unit": "pp",
       "status": "Watch",
       "thresholds": "Calm >0.25 \u00b7 Watch 0\u20130.25 \u00b7 Alert <0",
       "history": [
-        {
-          "date": "2026-09-18",
-          "value": 0.25
-        },
         {
           "date": "2026-09-21",
           "value": 0.2
@@ -259,22 +255,22 @@
         {
           "date": "2026-12-16",
           "value": 0.19
+        },
+        {
+          "date": "2026-12-17",
+          "value": 0.18
         }
       ]
     },
     "hy": {
       "label": "ICE BofA High Yield Spread",
-      "latest_date": "2026-12-16",
-      "latest_value": 3.89,
-      "latest_value_bps": 389.0,
+      "latest_date": "2026-12-17",
+      "latest_value": 3.71,
+      "latest_value_bps": 371.0,
       "unit": "pp",
       "status": "Calm",
       "thresholds": "Calm <400bps \u00b7 Watch 400\u2013500bps \u00b7 Alert >500bps",
       "history": [
-        {
-          "date": "2026-09-18",
-          "value": 2.68
-        },
         {
           "date": "2026-09-21",
           "value": 2.66
@@ -526,21 +522,21 @@
         {
           "date": "2026-12-16",
           "value": 3.89
+        },
+        {
+          "date": "2026-12-17",
+          "value": 3.71
         }
       ]
     },
     "vix": {
       "label": "VIX (Close)",
-      "latest_date": "2026-12-17",
-      "latest_value": 20.6299991607666,
+      "latest_date": "2026-12-18",
+      "latest_value": 18.270000457763672,
       "unit": "",
-      "status": "Elevated",
+      "status": "Normal",
       "thresholds": "Calm <15 \u00b7 Normal 15\u201320 \u00b7 Elevated 20\u201325 \u00b7 High >25",
       "history": [
-        {
-          "date": "2026-09-18",
-          "value": 14.8100004196167
-        },
         {
           "date": "2026-09-21",
           "value": 14.869999885559082
@@ -795,27 +791,25 @@
         },
         {
           "date": "2026-12-17",
-          "value": 20.6299991607666
+          "value": 20.3799991607666
+        },
+        {
+          "date": "2026-12-18",
+          "value": 18.270000457763672
         }
       ]
     },
     "vix_term": {
       "label": "VIX Term Structure (VIX3M \u2212 VIX9D)",
-      "latest_date": "2026-12-16",
-      "vix9d": 23.25,
-      "vix": 23.77,
-      "vix3m": 24.51,
-      "spread": 1.2600000000000016,
+      "latest_date": "2026-12-17",
+      "vix9d": 19.48,
+      "vix": 20.38,
+      "vix3m": 22.01,
+      "spread": 2.530000000000001,
       "unit": "",
-      "status": "Watch",
+      "status": "Calm",
       "thresholds": "Calm: spread \u22652 (contango) \u00b7 Watch 0\u20132 (flattening) \u00b7 Alert <0 (inverted)",
       "history": [
-        {
-          "date": "2026-09-18",
-          "vix9d": 12.27,
-          "vix": 14.81,
-          "vix3m": 18.24
-        },
         {
           "date": "2026-09-21",
           "vix9d": 13.14,
@@ -1193,22 +1187,24 @@
           "vix9d": 23.25,
           "vix": 23.77,
           "vix3m": 24.51
+        },
+        {
+          "date": "2026-12-17",
+          "vix9d": 19.48,
+          "vix": 20.38,
+          "vix3m": 22.01
         }
       ]
     },
     "dxy": {
       "label": "US Dollar Index (DXY)",
-      "latest_date": "2026-12-17",
-      "latest_value": 106.17400360107422,
-      "pct_change_20d": 2.277243134647168,
+      "latest_date": "2026-12-18",
+      "latest_value": 106.29499816894531,
+      "pct_change_20d": 1.893211733031746,
       "unit": "",
-      "status": "Watch",
+      "status": "Calm",
       "thresholds": "Based on 20-day move: Calm <2% \u00b7 Watch 2\u20134% \u00b7 Alert >4%",
       "history": [
-        {
-          "date": "2026-09-18",
-          "value": 100.22000122070312
-        },
         {
           "date": "2026-09-21",
           "value": 100.43000030517578
@@ -1467,23 +1463,23 @@
         },
         {
           "date": "2026-12-17",
-          "value": 106.17400360107422
+          "value": 106.05000305175781
+        },
+        {
+          "date": "2026-12-18",
+          "value": 106.29499816894531
         }
       ]
     },
     "gold": {
       "label": "Gold (GC=F)",
-      "latest_date": "2026-12-17",
-      "latest_value": 3730.60009765625,
-      "pct_change_20d": 6.121641955130738,
+      "latest_date": "2026-12-18",
+      "latest_value": 3672.39990234375,
+      "pct_change_20d": 0.5751218864447188,
       "unit": "$",
-      "status": "Watch",
+      "status": "Calm",
       "thresholds": "Based on 20-day move: Calm <6% \u00b7 Watch 6\u201312% \u00b7 Alert >12%",
       "history": [
-        {
-          "date": "2026-09-18",
-          "value": 4424.89990234375
-        },
         {
           "date": "2026-09-21",
           "value": 4383.89990234375
@@ -1742,7 +1738,11 @@
         },
         {
           "date": "2026-12-17",
-          "value": 3730.60009765625
+          "value": 3734.60009765625
+        },
+        {
+          "date": "2026-12-18",
+          "value": 3672.39990234375
         }
       ]
     }
@@ -1759,21 +1759,11 @@
       }
     ],
     "session_date": "2026-12-17",
-    "is_stale": false
+    "is_stale": true
   },
   "econ_calendar": {
     "days_ahead": 30,
     "events": [
-      {
-        "date": "2026-12-10",
-        "name": "CPI Release",
-        "is_past": true,
-        "headline": {
-          "text": "November CPI Preview: The Fed Just Hiked. A Hot Print Could Make It Worse",
-          "source": "Moomoo",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdGRILWxqbEYxcmwycVVHVXo0M09iMUlibWdaaFpSdDduT2laMlVmTlNfblV1WTNkbzJkV3BEWkVPRjdqcG5LUS0zRFdQR09VMl9ZSzJuVDdaOFNFZEVYeXh6LWpLTC05V1hGdUFlWjhYelp3MV9UU0U3V0lWdFNxamNSZHpNRk5mZXJxcnBqSjM0VTBKR3hzOUlTeUhNZUhVVHBqaG96OGI?oc=5"
-        }
-      },
       {
         "date": "2026-12-23",
         "name": "GDP Release",
@@ -1781,68 +1771,68 @@
         "headline": null
       }
     ],
-    "last_refreshed": "2026-12-17T18:13:24.517439+00:00"
+    "last_refreshed": "2026-12-18T17:59:05.210371+00:00"
   },
   "headlines": [
+    {
+      "headline": "Luigi Mangione deserves life in prison, Brian Thompson\u2019s wife tells court",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/stock-market-news/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case-5094741",
+      "published_at": "2026-12-18T17:48:46+00:00"
+    },
+    {
+      "headline": "US labor board overturns ban on mandatory anti-union meetings in UPS case",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/stock-market-news/us-labor-board-overturns-ban-on-mandatory-antiunion-meetings-in-ups-case-5095440",
+      "published_at": "2026-12-18T17:48:26+00:00"
+    },
+    {
+      "headline": "Ralliant Corp stock hits all-time high at 77.26 USD",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/company-news/ralliant-corp-stock-hits-alltime-high-at-7726-usd-93CH-5095437",
+      "published_at": "2026-12-18T17:47:17+00:00"
+    },
+    {
+      "headline": "Canadian stocks trade higher amid hopes for year-end rally",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/economy-news/canadian-stocks-extend-gains-amid-hopes-for-yearend-rally-5094907",
+      "published_at": "2026-12-18T17:36:09+00:00"
+    },
+    {
+      "headline": "Why Micron\u2019s stock is sliding after earnings \u2014 and weighing down the AI trade",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=39e8d35c-3515-45a9-add9-2c017c4fc714&mod=mw_rss_bulletins",
+      "published_at": "2026-12-18T17:32:43+00:00"
+    },
+    {
+      "headline": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
+      "published_at": "2026-12-18T15:00:53+00:00"
+    },
+    {
+      "headline": "Dow opens higher; Micron slumps; \u2018triple witching\u2019 looms",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2e202e2e-a4dd-4109-86b2-dc150bddfe9d&mod=mw_rss_bulletins",
+      "published_at": "2026-12-18T14:32:44+00:00"
+    },
+    {
+      "headline": "Economic calendar: Focus on consumer mood and leading indicators",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cd9bcd7d-74cb-4b9a-adf6-117e6c263797&mod=mw_rss_bulletins",
+      "published_at": "2026-12-18T12:31:19+00:00"
+    },
+    {
+      "headline": "Chip stocks just entered a new bull market. What history says could happen next.",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d19a91bc-665c-4a5b-84d7-aa1849e38212&mod=mw_rss_bulletins",
+      "published_at": "2026-12-18T01:00:30+00:00"
+    },
     {
       "headline": "Prequel skincare to launch at Ulta Beauty stores Dec. 26",
       "source": "Investing.com",
       "link": "https://www.investing.com/news/company-news/prequel-skincare-to-launch-at-ulta-beauty-stores-dec-26-93CH-5093258",
       "published_at": "2026-12-17T18:04:28+00:00"
-    },
-    {
-      "headline": "United Airlines to launch Coastliner A321 for coast-to-coast routes",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/company-news/united-airlines-to-launch-coastliner-a321-for-coasttocoast-routes-93CH-5093259",
-      "published_at": "2026-12-17T18:04:28+00:00"
-    },
-    {
-      "headline": "Lutnick grilled at Senate hearing, defends his handling of Nvidia AI chips",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=253a522c-e31c-44f5-88de-24bc242d878a&mod=mw_rss_bulletins",
-      "published_at": "2026-12-17T18:03:37+00:00"
-    },
-    {
-      "headline": "Fed officials united on inflation fight, but keeping rate view cards close",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/economy-news/feds-hammack-says-a-few-more-rate-hikes-needed-5092442",
-      "published_at": "2026-12-17T18:01:11+00:00"
-    },
-    {
-      "headline": "Bausch Health stock price target raised to $9 by Raymond James on FCF strength",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/analyst-ratings/bausch-health-stock-price-target-raised-to-9-by-raymond-james-on-fcf-strength-93CH-5093253",
-      "published_at": "2026-12-17T18:01:00+00:00"
-    },
-    {
-      "headline": "Lutnick incurs bipartisan backlash over Commerce Department export controls",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b23a5d46-c50d-41c6-9fb5-5083227320de&mod=mw_rss_bulletins",
-      "published_at": "2026-12-17T16:03:41+00:00"
-    },
-    {
-      "headline": "Nvidia\u2019s stock is having its best day since Jensen Huang\u2019s reinstatement as CEO",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=830ab5be-f345-46d8-b3ef-f4349ef78bf3&mod=mw_rss_bulletins",
-      "published_at": "2026-12-17T15:34:50+00:00"
-    },
-    {
-      "headline": "U.S. stocks trade higher as tech-led rebound continues \u2014 follow for live updates",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3c387027-3d8b-4bb9-a0aa-9c636927611a&mod=mw_rss_bulletins",
-      "published_at": "2026-12-17T14:42:17+00:00"
-    },
-    {
-      "headline": "US health spending jumped to $5.7 trillion in 2025",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/economy-news/us-health-spending-jumped-to-57-trillion-in-2025-5090911",
-      "published_at": "2026-12-16T21:25:11+00:00"
-    },
-    {
-      "headline": "California police nab more than $200 million in stolen Nvidia chips",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/stock-market-news/california-police-nab-more-than-200-million-in-stolen-nvidia-chips-5090985",
-      "published_at": "2026-12-16T21:24:42+00:00"
     }
   ]
 }
