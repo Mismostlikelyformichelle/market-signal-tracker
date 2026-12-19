@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:17:51.288890+00:00",
+  "generated_at": "2026-12-19T17:28:23.168441+00:00",
   "composite": {
     "status": "Mild Watch",
     "watches": 1,
@@ -10,8 +10,8 @@
   "indicators": {
     "t10y2y": {
       "label": "10Y-2Y Treasury Spread",
-      "latest_date": "2026-12-17",
-      "latest_value": 0.18,
+      "latest_date": "2026-12-18",
+      "latest_value": 0.17,
       "unit": "pp",
       "status": "Watch",
       "thresholds": "Calm >0.25 \u00b7 Watch 0\u20130.25 \u00b7 Alert <0",
@@ -259,6 +259,10 @@
         {
           "date": "2026-12-17",
           "value": 0.18
+        },
+        {
+          "date": "2026-12-18",
+          "value": 0.17
         }
       ]
     },
@@ -532,7 +536,7 @@
     "vix": {
       "label": "VIX (Close)",
       "latest_date": "2026-12-18",
-      "latest_value": 18.270000457763672,
+      "latest_value": 17.389999389648438,
       "unit": "",
       "status": "Normal",
       "thresholds": "Calm <15 \u00b7 Normal 15\u201320 \u00b7 Elevated 20\u201325 \u00b7 High >25",
@@ -795,17 +799,17 @@
         },
         {
           "date": "2026-12-18",
-          "value": 18.270000457763672
+          "value": 17.389999389648438
         }
       ]
     },
     "vix_term": {
       "label": "VIX Term Structure (VIX3M \u2212 VIX9D)",
-      "latest_date": "2026-12-17",
-      "vix9d": 19.48,
-      "vix": 20.38,
-      "vix3m": 22.01,
-      "spread": 2.530000000000001,
+      "latest_date": "2026-12-18",
+      "vix9d": 14.29,
+      "vix": 17.39,
+      "vix3m": 20.29,
+      "spread": 6.0,
       "unit": "",
       "status": "Calm",
       "thresholds": "Calm: spread \u22652 (contango) \u00b7 Watch 0\u20132 (flattening) \u00b7 Alert <0 (inverted)",
@@ -1193,14 +1197,20 @@
           "vix9d": 19.48,
           "vix": 20.38,
           "vix3m": 22.01
+        },
+        {
+          "date": "2026-12-18",
+          "vix9d": 14.29,
+          "vix": 17.39,
+          "vix3m": 20.29
         }
       ]
     },
     "dxy": {
       "label": "US Dollar Index (DXY)",
       "latest_date": "2026-12-18",
-      "latest_value": 106.29499816894531,
-      "pct_change_20d": 1.893211733031746,
+      "latest_value": 106.29000091552734,
+      "pct_change_20d": 1.8884214210756614,
       "unit": "",
       "status": "Calm",
       "thresholds": "Based on 20-day move: Calm <2% \u00b7 Watch 2\u20134% \u00b7 Alert >4%",
@@ -1467,15 +1477,15 @@
         },
         {
           "date": "2026-12-18",
-          "value": 106.29499816894531
+          "value": 106.29000091552734
         }
       ]
     },
     "gold": {
       "label": "Gold (GC=F)",
       "latest_date": "2026-12-18",
-      "latest_value": 3672.39990234375,
-      "pct_change_20d": 0.5751218864447188,
+      "latest_value": 3677.89990234375,
+      "pct_change_20d": 0.7257490471802406,
       "unit": "$",
       "status": "Calm",
       "thresholds": "Based on 20-day move: Calm <6% \u00b7 Watch 6\u201312% \u00b7 Alert >12%",
@@ -1742,7 +1752,7 @@
         },
         {
           "date": "2026-12-18",
-          "value": 3672.39990234375
+          "value": 3677.89990234375
         }
       ]
     }
@@ -1759,7 +1769,7 @@
       }
     ],
     "session_date": "2026-12-18",
-    "is_stale": false
+    "is_stale": true
   },
   "econ_calendar": {
     "days_ahead": 30,
@@ -1771,9 +1781,57 @@
         "headline": null
       }
     ],
-    "last_refreshed": "2026-12-18T17:59:05.210371+00:00"
+    "last_refreshed": "2026-12-19T17:28:21.091908+00:00"
   },
   "headlines": [
+    {
+      "headline": "Grace Meng reports Alphabet purchases and L3Harris sale",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-and-l3harris-sale-93CH-5096541",
+      "published_at": "2026-12-19T17:01:49+00:00"
+    },
+    {
+      "headline": "French cities ramp up\u00a0defences on concern new unrest could disrupt Christmas shopping",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/stock-market-news/french-cities-ramp-updefences-on-concern-new-unrest-could-disrupt-christmas-shopping-5096454",
+      "published_at": "2026-12-19T16:54:21+00:00"
+    },
+    {
+      "headline": "Westinghouse Air Brake executive sells $1.67 million in stock",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/insider-trading-news/westinghouse-air-brake-executive-sells-167-million-in-stock-93CH-5096532",
+      "published_at": "2026-12-19T16:30:53+00:00"
+    },
+    {
+      "headline": "Viavi Solutions EVP sells $104,061 in company stock",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/insider-trading-news/viavi-solutions-evp-sells-104061-in-company-stock-93CH-5096530",
+      "published_at": "2026-12-19T16:16:03+00:00"
+    },
+    {
+      "headline": "The economy is beset by high inflation and an AI backlash. Will 2027 be better?",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=4773e98e-1ec6-4a28-a948-25dda568cfa9&mod=mw_rss_bulletins",
+      "published_at": "2026-12-19T16:03:10+00:00"
+    },
+    {
+      "headline": "Wall Street\u2019s new theory \u2014 that AI is fueling the dollar \u2014 has one fatal flaw",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a9771f9d-f243-449f-8750-a809c14de979&mod=mw_rss_bulletins",
+      "published_at": "2026-12-19T15:09:28+00:00"
+    },
+    {
+      "headline": "How Nvidia\u2019s stock faded from the hottest AI trade to a market laggard",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=72fc7027-772a-4c5a-8084-9d776d64f11a&mod=mw_rss_bulletins",
+      "published_at": "2026-12-19T00:28:08+00:00"
+    },
+    {
+      "headline": "Anthropic is in rarefied air as stock surge pushes valuation above $2 trillion",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a8e6b6ad-ca70-439d-87c1-e837aa998afe&mod=mw_rss_bulletins",
+      "published_at": "2026-12-18T23:19:18+00:00"
+    },
     {
       "headline": "Luigi Mangione deserves life in prison, Brian Thompson\u2019s wife tells court",
       "source": "Investing.com",
@@ -1785,54 +1843,6 @@
       "source": "Investing.com",
       "link": "https://www.investing.com/news/stock-market-news/us-labor-board-overturns-ban-on-mandatory-antiunion-meetings-in-ups-case-5095440",
       "published_at": "2026-12-18T17:48:26+00:00"
-    },
-    {
-      "headline": "Ralliant Corp stock hits all-time high at 77.26 USD",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/company-news/ralliant-corp-stock-hits-alltime-high-at-7726-usd-93CH-5095437",
-      "published_at": "2026-12-18T17:47:17+00:00"
-    },
-    {
-      "headline": "Canadian stocks trade higher amid hopes for year-end rally",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/economy-news/canadian-stocks-extend-gains-amid-hopes-for-yearend-rally-5094907",
-      "published_at": "2026-12-18T17:36:09+00:00"
-    },
-    {
-      "headline": "Why Micron\u2019s stock is sliding after earnings \u2014 and weighing down the AI trade",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=39e8d35c-3515-45a9-add9-2c017c4fc714&mod=mw_rss_bulletins",
-      "published_at": "2026-12-18T17:32:43+00:00"
-    },
-    {
-      "headline": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
-      "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
-      "published_at": "2026-12-18T15:00:53+00:00"
-    },
-    {
-      "headline": "Dow opens higher; Micron slumps; \u2018triple witching\u2019 looms",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2e202e2e-a4dd-4109-86b2-dc150bddfe9d&mod=mw_rss_bulletins",
-      "published_at": "2026-12-18T14:32:44+00:00"
-    },
-    {
-      "headline": "Economic calendar: Focus on consumer mood and leading indicators",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cd9bcd7d-74cb-4b9a-adf6-117e6c263797&mod=mw_rss_bulletins",
-      "published_at": "2026-12-18T12:31:19+00:00"
-    },
-    {
-      "headline": "Chip stocks just entered a new bull market. What history says could happen next.",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d19a91bc-665c-4a5b-84d7-aa1849e38212&mod=mw_rss_bulletins",
-      "published_at": "2026-12-18T01:00:30+00:00"
-    },
-    {
-      "headline": "Prequel skincare to launch at Ulta Beauty stores Dec. 26",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/company-news/prequel-skincare-to-launch-at-ulta-beauty-stores-dec-26-93CH-5093258",
-      "published_at": "2026-12-17T18:04:28+00:00"
     }
   ]
 }
