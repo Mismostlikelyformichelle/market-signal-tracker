@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:37:37.511023+00:00",
+  "generated_at": "2026-12-21T21:28:45.946593+00:00",
   "composite": {
     "status": "Mild Watch",
     "watches": 1,
@@ -16,10 +16,6 @@
       "status": "Watch",
       "thresholds": "Calm >0.25 \u00b7 Watch 0\u20130.25 \u00b7 Alert <0",
       "history": [
-        {
-          "date": "2026-09-21",
-          "value": 0.2
-        },
         {
           "date": "2026-09-22",
           "value": 0.25
@@ -268,17 +264,13 @@
     },
     "hy": {
       "label": "ICE BofA High Yield Spread",
-      "latest_date": "2026-12-17",
-      "latest_value": 3.71,
-      "latest_value_bps": 371.0,
+      "latest_date": "2026-12-18",
+      "latest_value": 3.65,
+      "latest_value_bps": 365.0,
       "unit": "pp",
       "status": "Calm",
       "thresholds": "Calm <400bps \u00b7 Watch 400\u2013500bps \u00b7 Alert >500bps",
       "history": [
-        {
-          "date": "2026-09-21",
-          "value": 2.66
-        },
         {
           "date": "2026-09-22",
           "value": 2.68
@@ -530,21 +522,21 @@
         {
           "date": "2026-12-17",
           "value": 3.71
+        },
+        {
+          "date": "2026-12-18",
+          "value": 3.65
         }
       ]
     },
     "vix": {
       "label": "VIX (Close)",
-      "latest_date": "2026-12-18",
-      "latest_value": 17.389999389648438,
+      "latest_date": "2026-12-21",
+      "latest_value": 17.010000228881836,
       "unit": "",
       "status": "Normal",
       "thresholds": "Calm <15 \u00b7 Normal 15\u201320 \u00b7 Elevated 20\u201325 \u00b7 High >25",
       "history": [
-        {
-          "date": "2026-09-21",
-          "value": 14.869999885559082
-        },
         {
           "date": "2026-09-22",
           "value": 14.210000038146973
@@ -800,6 +792,10 @@
         {
           "date": "2026-12-18",
           "value": 17.389999389648438
+        },
+        {
+          "date": "2026-12-21",
+          "value": 17.010000228881836
         }
       ]
     },
@@ -814,12 +810,6 @@
       "status": "Calm",
       "thresholds": "Calm: spread \u22652 (contango) \u00b7 Watch 0\u20132 (flattening) \u00b7 Alert <0 (inverted)",
       "history": [
-        {
-          "date": "2026-09-21",
-          "vix9d": 13.14,
-          "vix": 14.87,
-          "vix3m": 18.08
-        },
         {
           "date": "2026-09-22",
           "vix9d": 12.13,
@@ -1208,17 +1198,13 @@
     },
     "dxy": {
       "label": "US Dollar Index (DXY)",
-      "latest_date": "2026-12-18",
-      "latest_value": 106.29000091552734,
-      "pct_change_20d": 1.8884214210756614,
+      "latest_date": "2026-12-21",
+      "latest_value": 106.19599914550781,
+      "pct_change_20d": 2.2984314064426457,
       "unit": "",
-      "status": "Calm",
+      "status": "Watch",
       "thresholds": "Based on 20-day move: Calm <2% \u00b7 Watch 2\u20134% \u00b7 Alert >4%",
       "history": [
-        {
-          "date": "2026-09-21",
-          "value": 100.43000030517578
-        },
         {
           "date": "2026-09-22",
           "value": 100.5999984741211
@@ -1478,22 +1464,22 @@
         {
           "date": "2026-12-18",
           "value": 106.29000091552734
+        },
+        {
+          "date": "2026-12-21",
+          "value": 106.19599914550781
         }
       ]
     },
     "gold": {
       "label": "Gold (GC=F)",
-      "latest_date": "2026-12-18",
-      "latest_value": 3677.89990234375,
-      "pct_change_20d": 0.7257490471802406,
+      "latest_date": "2026-12-21",
+      "latest_value": 3636.199951171875,
+      "pct_change_20d": 2.0859667836043103,
       "unit": "$",
       "status": "Calm",
       "thresholds": "Based on 20-day move: Calm <6% \u00b7 Watch 6\u201312% \u00b7 Alert >12%",
       "history": [
-        {
-          "date": "2026-09-21",
-          "value": 4383.89990234375
-        },
         {
           "date": "2026-09-22",
           "value": 4376.39990234375
@@ -1753,6 +1739,10 @@
         {
           "date": "2026-12-18",
           "value": 3677.89990234375
+        },
+        {
+          "date": "2026-12-21",
+          "value": 3636.199951171875
         }
       ]
     }
@@ -1781,68 +1771,68 @@
         "headline": null
       }
     ],
-    "last_refreshed": "2026-12-20T17:37:35.726347+00:00"
+    "last_refreshed": "2026-12-21T21:28:44.491998+00:00"
   },
   "headlines": [
     {
-      "headline": "Alphabet purchases by Grace Meng reported in custodial accounts",
+      "headline": "Mizuho reiterates Costco stock Outperform after investor meetings",
       "source": "Investing.com",
-      "link": "https://www.investing.com/news/company-news/alphabet-purchases-by-grace-meng-reported-in-custodial-accounts-93CH-5097188",
-      "published_at": "2026-12-20T17:06:11+00:00"
+      "link": "https://www.investing.com/news/analyst-ratings/mizuho-reiterates-costco-stock-outperform-after-investor-meetings-93CH-5098932",
+      "published_at": "2026-12-21T21:24:48+00:00"
     },
     {
-      "headline": "Old Republic CEO Craig Smiddy sells $300,925 in stock",
+      "headline": "Senate Democrat Cantwell raises concerns about proposed US railroad merger",
       "source": "Investing.com",
-      "link": "https://www.investing.com/news/insider-trading-news/old-republic-ceo-craig-smiddy-sells-300925-in-stock-93CH-5097185",
-      "published_at": "2026-12-20T17:01:18+00:00"
+      "link": "https://www.investing.com/news/stock-market-news/senate-democrat-cantwell-raises-concerns-about-proposed-us-railroad-merger-5098931",
+      "published_at": "2026-12-21T21:24:36+00:00"
     },
     {
-      "headline": "Atmos Energy director sells $74,023 in common stock",
+      "headline": "Gold dips to kick off the week as traders eye upcoming inflation data for Fed cues",
       "source": "Investing.com",
-      "link": "https://www.investing.com/news/insider-trading-news/atmos-energy-director-sells-74023-in-common-stock-93CH-5097184",
-      "published_at": "2026-12-20T17:00:59+00:00"
+      "link": "https://www.investing.com/news/commodities-news/gold-edges-higher-as-traders-await-us-inflation-data-assess-dollar-strength-5097375",
+      "published_at": "2026-12-21T21:24:32+00:00"
     },
     {
-      "headline": "Lula confirms Audo Faleiro as Brazil\u2019s next foreign minister",
+      "headline": "SpaceX launches 16th Starship, aiming for first \u2019tower-catch\u2019 of entire vehicle",
       "source": "Investing.com",
-      "link": "https://www.investing.com/news/stock-market-news/lula-confirms-audo-faleiro-as-brazils-next-foreign-minister-5097182",
-      "published_at": "2026-12-20T16:54:20+00:00"
+      "link": "https://www.investing.com/news/stock-market-news/spacex-launches-16th-starship-aiming-for-first-towercatch-of-entire-vehicle-5098905",
+      "published_at": "2026-12-21T21:24:20+00:00"
     },
     {
-      "headline": "Three charts that depict Micron\u2019s money-making metamorphosis",
+      "headline": "Medicare Advantage to cut back on drugstore freebies. What's next?",
       "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=4df28666-4c67-4eb2-84f9-1450ac7fbfb1&mod=mw_rss_bulletins",
-      "published_at": "2026-12-20T15:23:04+00:00"
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d9e6b649-22d0-4120-960d-7c3b7da6b1dd&mod=mw_rss_bulletins",
+      "published_at": "2026-12-21T21:14:31+00:00"
     },
     {
-      "headline": "It\u2019s rare for stocks to fall 5% in December and then turn positive. Stay tuned.",
+      "headline": "Dow ends up 220 points, S&P 500 and Nasdaq log fourth straight day of gains",
       "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a87f211c-aaf3-4359-b97f-539796b06a3c&mod=mw_rss_bulletins",
-      "published_at": "2026-12-20T15:13:20+00:00"
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e87d3993-f1b5-461a-9625-0a39818ed042&mod=mw_rss_bulletins",
+      "published_at": "2026-12-21T21:04:53+00:00"
     },
     {
-      "headline": "U.S. stocks have surged out of correction territory \u2014 and that might be bad news",
+      "headline": "How to take Buffett\u2019s advice and provide a child with a valuable financial gift",
       "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b524529e-1c05-45ad-a0f3-54fe842cc274&mod=mw_rss_bulletins",
-      "published_at": "2026-12-20T13:54:45+00:00"
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cd8b9d5b-80f2-4a30-bf4f-faaa448a30e1&mod=mw_rss_bulletins",
+      "published_at": "2026-12-21T19:14:45+00:00"
     },
     {
-      "headline": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+      "headline": "More Epstein files may be released in days. Here\u2019s how it could hit stocks.",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=36801744-8297-47c5-87fa-d5d7c2cc20f2&mod=mw_rss_bulletins",
+      "published_at": "2026-12-21T18:31:49+00:00"
+    },
+    {
+      "headline": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
       "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
-      "published_at": "2026-12-20T12:45:45+00:00"
+      "link": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
+      "published_at": "2026-12-21T18:27:13+00:00"
     },
     {
-      "headline": "New Berkshire buys push its Delta stake above 10%",
+      "headline": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
       "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
-      "published_at": "2026-12-20T12:30:21+00:00"
-    },
-    {
-      "headline": "Ready to retire? Answer these 5 questions to make sure life after work is good.",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=6a6d4f82-1bef-4606-87c1-c04be2d9477e&mod=mw_rss_bulletins",
-      "published_at": "2026-12-20T01:52:07+00:00"
+      "link": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
+      "published_at": "2026-12-21T15:09:00+00:00"
     }
   ]
 }
