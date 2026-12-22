@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T21:28:45.946593+00:00",
+  "generated_at": "2026-12-22T19:49:28.238192+00:00",
   "composite": {
     "status": "Mild Watch",
     "watches": 1,
@@ -10,16 +10,12 @@
   "indicators": {
     "t10y2y": {
       "label": "10Y-2Y Treasury Spread",
-      "latest_date": "2026-12-18",
-      "latest_value": 0.17,
+      "latest_date": "2026-12-21",
+      "latest_value": 0.16,
       "unit": "pp",
       "status": "Watch",
       "thresholds": "Calm >0.25 \u00b7 Watch 0\u20130.25 \u00b7 Alert <0",
       "history": [
-        {
-          "date": "2026-09-22",
-          "value": 0.25
-        },
         {
           "date": "2026-09-23",
           "value": 0.26
@@ -259,22 +255,22 @@
         {
           "date": "2026-12-18",
           "value": 0.17
+        },
+        {
+          "date": "2026-12-21",
+          "value": 0.16
         }
       ]
     },
     "hy": {
       "label": "ICE BofA High Yield Spread",
-      "latest_date": "2026-12-18",
-      "latest_value": 3.65,
-      "latest_value_bps": 365.0,
+      "latest_date": "2026-12-21",
+      "latest_value": 3.57,
+      "latest_value_bps": 357.0,
       "unit": "pp",
       "status": "Calm",
       "thresholds": "Calm <400bps \u00b7 Watch 400\u2013500bps \u00b7 Alert >500bps",
       "history": [
-        {
-          "date": "2026-09-22",
-          "value": 2.68
-        },
         {
           "date": "2026-09-23",
           "value": 2.73
@@ -526,21 +522,21 @@
         {
           "date": "2026-12-18",
           "value": 3.65
+        },
+        {
+          "date": "2026-12-21",
+          "value": 3.57
         }
       ]
     },
     "vix": {
       "label": "VIX (Close)",
-      "latest_date": "2026-12-21",
-      "latest_value": 17.010000228881836,
+      "latest_date": "2026-12-22",
+      "latest_value": 17.459999084472656,
       "unit": "",
       "status": "Normal",
       "thresholds": "Calm <15 \u00b7 Normal 15\u201320 \u00b7 Elevated 20\u201325 \u00b7 High >25",
       "history": [
-        {
-          "date": "2026-09-22",
-          "value": 14.210000038146973
-        },
         {
           "date": "2026-09-23",
           "value": 15.180000305175781
@@ -795,27 +791,25 @@
         },
         {
           "date": "2026-12-21",
-          "value": 17.010000228881836
+          "value": 17.0
+        },
+        {
+          "date": "2026-12-22",
+          "value": 17.459999084472656
         }
       ]
     },
     "vix_term": {
       "label": "VIX Term Structure (VIX3M \u2212 VIX9D)",
-      "latest_date": "2026-12-18",
-      "vix9d": 14.29,
-      "vix": 17.39,
-      "vix3m": 20.29,
-      "spread": 6.0,
+      "latest_date": "2026-12-21",
+      "vix9d": 14.83,
+      "vix": 17.0,
+      "vix3m": 19.89,
+      "spread": 5.0600000000000005,
       "unit": "",
       "status": "Calm",
       "thresholds": "Calm: spread \u22652 (contango) \u00b7 Watch 0\u20132 (flattening) \u00b7 Alert <0 (inverted)",
       "history": [
-        {
-          "date": "2026-09-22",
-          "vix9d": 12.13,
-          "vix": 14.21,
-          "vix3m": 17.61
-        },
         {
           "date": "2026-09-23",
           "vix9d": 13.45,
@@ -1193,22 +1187,24 @@
           "vix9d": 14.29,
           "vix": 17.39,
           "vix3m": 20.29
+        },
+        {
+          "date": "2026-12-21",
+          "vix9d": 14.83,
+          "vix": 17.0,
+          "vix3m": 19.89
         }
       ]
     },
     "dxy": {
       "label": "US Dollar Index (DXY)",
-      "latest_date": "2026-12-21",
-      "latest_value": 106.19599914550781,
-      "pct_change_20d": 2.2984314064426457,
+      "latest_date": "2026-12-22",
+      "latest_value": 106.12300109863281,
+      "pct_change_20d": 2.366164727513524,
       "unit": "",
       "status": "Watch",
       "thresholds": "Based on 20-day move: Calm <2% \u00b7 Watch 2\u20134% \u00b7 Alert >4%",
       "history": [
-        {
-          "date": "2026-09-22",
-          "value": 100.5999984741211
-        },
         {
           "date": "2026-09-23",
           "value": 101.0999984741211
@@ -1467,23 +1463,23 @@
         },
         {
           "date": "2026-12-21",
-          "value": 106.19599914550781
+          "value": 106.16000366210938
+        },
+        {
+          "date": "2026-12-22",
+          "value": 106.12300109863281
         }
       ]
     },
     "gold": {
       "label": "Gold (GC=F)",
-      "latest_date": "2026-12-21",
-      "latest_value": 3636.199951171875,
-      "pct_change_20d": 2.0859667836043103,
+      "latest_date": "2026-12-22",
+      "latest_value": 3613.800048828125,
+      "pct_change_20d": 2.206007096635785,
       "unit": "$",
       "status": "Calm",
       "thresholds": "Based on 20-day move: Calm <6% \u00b7 Watch 6\u201312% \u00b7 Alert >12%",
       "history": [
-        {
-          "date": "2026-09-22",
-          "value": 4376.39990234375
-        },
         {
           "date": "2026-09-23",
           "value": 4318.39990234375
@@ -1742,7 +1738,11 @@
         },
         {
           "date": "2026-12-21",
-          "value": 3636.199951171875
+          "value": 3635.89990234375
+        },
+        {
+          "date": "2026-12-22",
+          "value": 3613.800048828125
         }
       ]
     }
@@ -1771,9 +1771,57 @@
         "headline": null
       }
     ],
-    "last_refreshed": "2026-12-21T21:28:44.491998+00:00"
+    "last_refreshed": "2026-12-22T19:49:26.582063+00:00"
   },
   "headlines": [
+    {
+      "headline": "XAI floating rate VP buys $14,330 in trust shares",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/insider-trading-news/xai-floating-rate-vp-buys-14330-in-trust-shares-93CH-5100887",
+      "published_at": "2026-12-22T19:45:47+00:00"
+    },
+    {
+      "headline": "IMF approves $1.6 billion for Ukraine as Russian attacks strain economy",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/economy-news/imf-approves-16-billion-for-ukraine-as-russian-attacks-strain-economy-5100875",
+      "published_at": "2026-12-22T19:37:05+00:00"
+    },
+    {
+      "headline": "Exclusive-States must act \u2019right now\u2019 to protect ICC from US sanctions, top court official says",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/stock-market-news/exclusivestates-must-act-right-now-to-protect-icc-from-us-sanctions-top-court-official-says-5100608",
+      "published_at": "2026-12-22T19:36:52+00:00"
+    },
+    {
+      "headline": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/stock-market-news/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says-5100849",
+      "published_at": "2026-12-22T19:36:37+00:00"
+    },
+    {
+      "headline": "Cybersecurity is the next big AI trade after an \u2018unprecedented\u2019 wave of attacks",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d80422f0-12a3-4b26-83c8-6f1d787df766&mod=mw_rss_bulletins",
+      "published_at": "2026-12-22T18:32:54+00:00"
+    },
+    {
+      "headline": "Nvidia, other chip stocks slide after Congress passes export-control legislation",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0b0657ae-ad59-45a8-afd7-7025d6f3bda0&mod=mw_rss_bulletins",
+      "published_at": "2026-12-22T17:54:30+00:00"
+    },
+    {
+      "headline": "Jensen Huang details Nvidia's plan in case he's 'hit by a bus'",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=fd5f701d-254e-4757-94f1-69d0d2c14322&mod=mw_rss_bulletins",
+      "published_at": "2026-12-22T16:47:24+00:00"
+    },
+    {
+      "headline": "Surging AI debt is driving up mortgage rates \u2014 and 2027 looks rough",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=9b85d7eb-9e70-4639-9d33-85fa54f2c364&mod=mw_rss_bulletins",
+      "published_at": "2026-12-22T16:16:59+00:00"
+    },
     {
       "headline": "Mizuho reiterates Costco stock Outperform after investor meetings",
       "source": "Investing.com",
@@ -1785,54 +1833,6 @@
       "source": "Investing.com",
       "link": "https://www.investing.com/news/stock-market-news/senate-democrat-cantwell-raises-concerns-about-proposed-us-railroad-merger-5098931",
       "published_at": "2026-12-21T21:24:36+00:00"
-    },
-    {
-      "headline": "Gold dips to kick off the week as traders eye upcoming inflation data for Fed cues",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/commodities-news/gold-edges-higher-as-traders-await-us-inflation-data-assess-dollar-strength-5097375",
-      "published_at": "2026-12-21T21:24:32+00:00"
-    },
-    {
-      "headline": "SpaceX launches 16th Starship, aiming for first \u2019tower-catch\u2019 of entire vehicle",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/stock-market-news/spacex-launches-16th-starship-aiming-for-first-towercatch-of-entire-vehicle-5098905",
-      "published_at": "2026-12-21T21:24:20+00:00"
-    },
-    {
-      "headline": "Medicare Advantage to cut back on drugstore freebies. What's next?",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d9e6b649-22d0-4120-960d-7c3b7da6b1dd&mod=mw_rss_bulletins",
-      "published_at": "2026-12-21T21:14:31+00:00"
-    },
-    {
-      "headline": "Dow ends up 220 points, S&P 500 and Nasdaq log fourth straight day of gains",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e87d3993-f1b5-461a-9625-0a39818ed042&mod=mw_rss_bulletins",
-      "published_at": "2026-12-21T21:04:53+00:00"
-    },
-    {
-      "headline": "How to take Buffett\u2019s advice and provide a child with a valuable financial gift",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cd8b9d5b-80f2-4a30-bf4f-faaa448a30e1&mod=mw_rss_bulletins",
-      "published_at": "2026-12-21T19:14:45+00:00"
-    },
-    {
-      "headline": "More Epstein files may be released in days. Here\u2019s how it could hit stocks.",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=36801744-8297-47c5-87fa-d5d7c2cc20f2&mod=mw_rss_bulletins",
-      "published_at": "2026-12-21T18:31:49+00:00"
-    },
-    {
-      "headline": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
-      "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
-      "published_at": "2026-12-21T18:27:13+00:00"
-    },
-    {
-      "headline": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
-      "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
-      "published_at": "2026-12-21T15:09:00+00:00"
     }
   ]
 }
