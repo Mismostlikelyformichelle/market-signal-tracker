@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T19:40:20.174418+00:00",
+  "generated_at": "2026-12-24T19:25:11.703764+00:00",
   "composite": {
     "status": "Mild Watch",
     "watches": 1,
@@ -10,16 +10,12 @@
   "indicators": {
     "t10y2y": {
       "label": "10Y-2Y Treasury Spread",
-      "latest_date": "2026-12-22",
+      "latest_date": "2026-12-23",
       "latest_value": 0.17,
       "unit": "pp",
       "status": "Watch",
       "thresholds": "Calm >0.25 \u00b7 Watch 0\u20130.25 \u00b7 Alert <0",
       "history": [
-        {
-          "date": "2026-09-24",
-          "value": 0.31
-        },
         {
           "date": "2026-09-25",
           "value": 0.36
@@ -259,22 +255,22 @@
         {
           "date": "2026-12-22",
           "value": 0.17
+        },
+        {
+          "date": "2026-12-23",
+          "value": 0.17
         }
       ]
     },
     "hy": {
       "label": "ICE BofA High Yield Spread",
-      "latest_date": "2026-12-22",
-      "latest_value": 3.58,
-      "latest_value_bps": 358.0,
+      "latest_date": "2026-12-23",
+      "latest_value": 3.55,
+      "latest_value_bps": 355.0,
       "unit": "pp",
       "status": "Calm",
       "thresholds": "Calm <400bps \u00b7 Watch 400\u2013500bps \u00b7 Alert >500bps",
       "history": [
-        {
-          "date": "2026-09-24",
-          "value": 2.8
-        },
         {
           "date": "2026-09-25",
           "value": 2.93
@@ -526,21 +522,21 @@
         {
           "date": "2026-12-22",
           "value": 3.58
+        },
+        {
+          "date": "2026-12-23",
+          "value": 3.55
         }
       ]
     },
     "vix": {
       "label": "VIX (Close)",
-      "latest_date": "2026-12-23",
-      "latest_value": 15.819999694824219,
+      "latest_date": "2026-12-24",
+      "latest_value": 14.819999694824219,
       "unit": "",
-      "status": "Normal",
+      "status": "Calm",
       "thresholds": "Calm <15 \u00b7 Normal 15\u201320 \u00b7 Elevated 20\u201325 \u00b7 High >25",
       "history": [
-        {
-          "date": "2026-09-24",
-          "value": 15.670000076293945
-        },
         {
           "date": "2026-09-25",
           "value": 14.869999885559082
@@ -791,31 +787,29 @@
         },
         {
           "date": "2026-12-22",
-          "value": 17.459999084472656
+          "value": 17.350000381469727
         },
         {
           "date": "2026-12-23",
-          "value": 15.819999694824219
+          "value": 15.680000305175781
+        },
+        {
+          "date": "2026-12-24",
+          "value": 14.819999694824219
         }
       ]
     },
     "vix_term": {
       "label": "VIX Term Structure (VIX3M \u2212 VIX9D)",
-      "latest_date": "2026-12-22",
-      "vix9d": 15.0,
-      "vix": 17.35,
-      "vix3m": 20.13,
-      "spread": 5.129999999999999,
+      "latest_date": "2026-12-23",
+      "vix9d": 12.75,
+      "vix": 15.68,
+      "vix3m": 19.16,
+      "spread": 6.41,
       "unit": "",
       "status": "Calm",
       "thresholds": "Calm: spread \u22652 (contango) \u00b7 Watch 0\u20132 (flattening) \u00b7 Alert <0 (inverted)",
       "history": [
-        {
-          "date": "2026-09-24",
-          "vix9d": 14.11,
-          "vix": 15.67,
-          "vix3m": 18.43
-        },
         {
           "date": "2026-09-25",
           "vix9d": 12.76,
@@ -1193,22 +1187,24 @@
           "vix9d": 15.0,
           "vix": 17.35,
           "vix3m": 20.13
+        },
+        {
+          "date": "2026-12-23",
+          "vix9d": 12.75,
+          "vix": 15.68,
+          "vix3m": 19.16
         }
       ]
     },
     "dxy": {
       "label": "US Dollar Index (DXY)",
-      "latest_date": "2026-12-23",
-      "latest_value": 106.3489990234375,
-      "pct_change_20d": 2.4724684804027333,
+      "latest_date": "2026-12-24",
+      "latest_value": 106.06400299072266,
+      "pct_change_20d": 1.9748108954001302,
       "unit": "",
-      "status": "Watch",
+      "status": "Calm",
       "thresholds": "Based on 20-day move: Calm <2% \u00b7 Watch 2\u20134% \u00b7 Alert >4%",
       "history": [
-        {
-          "date": "2026-09-24",
-          "value": 101.29000091552734
-        },
         {
           "date": "2026-09-25",
           "value": 100.97000122070312
@@ -1463,27 +1459,27 @@
         },
         {
           "date": "2026-12-22",
-          "value": 106.12300109863281
+          "value": 106.11000061035156
         },
         {
           "date": "2026-12-23",
-          "value": 106.3489990234375
+          "value": 106.37000274658203
+        },
+        {
+          "date": "2026-12-24",
+          "value": 106.06400299072266
         }
       ]
     },
     "gold": {
       "label": "Gold (GC=F)",
-      "latest_date": "2026-12-23",
-      "latest_value": 3620.5,
-      "pct_change_20d": 0.7541631433388281,
+      "latest_date": "2026-12-24",
+      "latest_value": 3646.699951171875,
+      "pct_change_20d": 0.19507235204760567,
       "unit": "$",
       "status": "Calm",
       "thresholds": "Based on 20-day move: Calm <6% \u00b7 Watch 6\u201312% \u00b7 Alert >12%",
       "history": [
-        {
-          "date": "2026-09-24",
-          "value": 4298.0
-        },
         {
           "date": "2026-09-25",
           "value": 4321.2001953125
@@ -1742,7 +1738,11 @@
         },
         {
           "date": "2026-12-23",
-          "value": 3620.5
+          "value": 3618.60009765625
+        },
+        {
+          "date": "2026-12-24",
+          "value": 3646.699951171875
         }
       ]
     }
@@ -1759,7 +1759,7 @@
       }
     ],
     "session_date": "2026-12-23",
-    "is_stale": false
+    "is_stale": true
   },
   "econ_calendar": {
     "days_ahead": 30,
@@ -1767,7 +1767,7 @@
       {
         "date": "2026-12-23",
         "name": "GDP Release",
-        "is_past": false,
+        "is_past": true,
         "headline": {
           "text": "US third-quarter GDP growth unrevised at 4.3%",
           "source": "Reuters",
@@ -1779,6 +1779,54 @@
   },
   "headlines": [
     {
+      "headline": "Anthropic stock soars past $2 trillion as its AI agents put each other to work",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/stock-market-news/anthropic-stock-soars-past-2-trillion-as-its-ai-agents-put-each-other-to-work-5103968",
+      "published_at": "2026-12-24T19:01:28+00:00"
+    },
+    {
+      "headline": "CFTC speculative positions data due Friday as markets observe Christmas",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/stock-market-news/cftc-speculative-positions-data-due-friday-as-markets-observe-christmas-93CH-5104020",
+      "published_at": "2026-12-24T19:00:53+00:00"
+    },
+    {
+      "headline": "Sable Offshore raises $101.9M in private placement at premium",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/company-news/sable-offshore-raises-1019m-in-private-placement-at-premium-93CH-5104019",
+      "published_at": "2026-12-24T19:00:35+00:00"
+    },
+    {
+      "headline": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/economy-news/dollar-eyes-best-year-since-2022-yuan-rises-on-trade-truce-5103904",
+      "published_at": "2026-12-24T19:00:25+00:00"
+    },
+    {
+      "headline": "Dow ends holiday-shortened session up 430 points as 'Santa rally' period begins",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ccd5535b-fa0a-4ffd-8d93-88a018b783f5&mod=mw_rss_bulletins",
+      "published_at": "2026-12-24T18:06:36+00:00"
+    },
+    {
+      "headline": "An inside look at OpenAI\u2019s viral wedding of AI agents: \u2018These are alien minds\u2019",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e608f1d9-2a42-4605-9bbe-68f6a15c702c&mod=mw_rss_bulletins",
+      "published_at": "2026-12-24T17:42:15+00:00"
+    },
+    {
+      "headline": "Stocks up in final hour of holiday-shortened trade as 'Santa rally' window opens",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=986612f1-1ff2-4508-afea-cb6f0dac8440&mod=mw_rss_bulletins",
+      "published_at": "2026-12-24T17:07:17+00:00"
+    },
+    {
+      "headline": "The year\u2019s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=dab27fd4-4add-492a-9154-914b04b3e275&mod=mw_rss_bulletins",
+      "published_at": "2026-12-24T15:40:24+00:00"
+    },
+    {
       "headline": "US weekly jobless claims unchanged at historically low levels",
       "source": "Investing.com",
       "link": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-unchanged-at-historically-low-levels-5102428",
@@ -1789,54 +1837,6 @@
       "source": "MarketWatch",
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c7440fb1-4bcc-404d-8089-f5db465537aa&mod=mw_rss_bulletins",
       "published_at": "2026-12-23T19:12:21+00:00"
-    },
-    {
-      "headline": "Canada\u2019s economy rebounds in October as oil and manufacturing offset trade lull",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/economy-news/canadas-economy-rebounds-in-october-as-oil-and-manufacturing-offset-trade-lull-5102764",
-      "published_at": "2026-12-23T19:08:09+00:00"
-    },
-    {
-      "headline": "Chile\u2019s mining regulator extends Anglo American\u2019s copper mine shutdown",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/stock-market-news/chiles-mining-regulator-extends-anglo-americans-copper-mine-shutdown-5102763",
-      "published_at": "2026-12-23T19:08:03+00:00"
-    },
-    {
-      "headline": "NVIDIA stock trades reported by Lucia McBath",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/company-news/nvidia-stock-trades-reported-by-lucia-mcbath-93CH-5102762",
-      "published_at": "2026-12-23T19:06:21+00:00"
-    },
-    {
-      "headline": "Software engineers face an AI identity crisis: \u2018No one\u2019s writing code anymore\u2019",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=61fc0e4a-0a12-4be3-bc10-dcd027ffcec7&mod=mw_rss_bulletins",
-      "published_at": "2026-12-23T18:14:35+00:00"
-    },
-    {
-      "headline": "Old-school stocks Kodak and Xerox are back in fashion. Here\u2019s why.",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1e1ce532-eac1-426a-a1b3-c943ef49f2b9&mod=mw_rss_bulletins",
-      "published_at": "2026-12-23T17:22:39+00:00"
-    },
-    {
-      "headline": "Rare-earth stocks surge as China weighs mineral-export ban",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=76ca830a-a479-4f97-a823-a83dea94e141&mod=mw_rss_bulletins",
-      "published_at": "2026-12-23T17:10:12+00:00"
-    },
-    {
-      "headline": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
-      "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/23/this-consumer-stocks-just-went-through-a-dramatic-momentum-shift-how-to-trade-it-from-here.html",
-      "published_at": "2026-12-23T16:22:33+00:00"
-    },
-    {
-      "headline": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
-      "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
-      "published_at": "2026-12-22T23:24:32+00:00"
     }
   ]
 }
