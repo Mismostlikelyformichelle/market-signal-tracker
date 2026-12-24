@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T19:25:11.703764+00:00",
+  "generated_at": "2026-12-24T19:38:05.010273+00:00",
   "composite": {
     "status": "Mild Watch",
     "watches": 1,
@@ -1749,17 +1749,17 @@
   },
   "vix_intraday": {
     "latest": {
-      "timestamp": "2026-12-23T19:25:00+00:00",
-      "value": 15.850000381469727
+      "timestamp": "2026-12-24T18:15:00+00:00",
+      "value": 14.819999694824219
     },
     "series": [
       {
-        "timestamp": "2026-12-23T19:25:00+00:00",
-        "value": 15.850000381469727
+        "timestamp": "2026-12-24T18:15:00+00:00",
+        "value": 14.819999694824219
       }
     ],
-    "session_date": "2026-12-23",
-    "is_stale": true
+    "session_date": "2026-12-24",
+    "is_stale": false
   },
   "econ_calendar": {
     "days_ahead": 30,
