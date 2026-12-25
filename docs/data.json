@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T19:38:05.010273+00:00",
+  "generated_at": "2026-12-25T19:12:32.908120+00:00",
   "composite": {
     "status": "Mild Watch",
     "watches": 1,
@@ -10,16 +10,12 @@
   "indicators": {
     "t10y2y": {
       "label": "10Y-2Y Treasury Spread",
-      "latest_date": "2026-12-23",
-      "latest_value": 0.17,
+      "latest_date": "2026-12-24",
+      "latest_value": 0.19,
       "unit": "pp",
       "status": "Watch",
       "thresholds": "Calm >0.25 \u00b7 Watch 0\u20130.25 \u00b7 Alert <0",
       "history": [
-        {
-          "date": "2026-09-25",
-          "value": 0.36
-        },
         {
           "date": "2026-09-28",
           "value": 0.32
@@ -259,6 +255,10 @@
         {
           "date": "2026-12-23",
           "value": 0.17
+        },
+        {
+          "date": "2026-12-24",
+          "value": 0.19
         }
       ]
     },
@@ -271,10 +271,6 @@
       "status": "Calm",
       "thresholds": "Calm <400bps \u00b7 Watch 400\u2013500bps \u00b7 Alert >500bps",
       "history": [
-        {
-          "date": "2026-09-25",
-          "value": 2.93
-        },
         {
           "date": "2026-09-28",
           "value": 3.02
@@ -538,10 +534,6 @@
       "thresholds": "Calm <15 \u00b7 Normal 15\u201320 \u00b7 Elevated 20\u201325 \u00b7 High >25",
       "history": [
         {
-          "date": "2026-09-25",
-          "value": 14.869999885559082
-        },
-        {
           "date": "2026-09-28",
           "value": 16.06999969482422
         },
@@ -801,21 +793,15 @@
     },
     "vix_term": {
       "label": "VIX Term Structure (VIX3M \u2212 VIX9D)",
-      "latest_date": "2026-12-23",
-      "vix9d": 12.75,
-      "vix": 15.68,
-      "vix3m": 19.16,
-      "spread": 6.41,
+      "latest_date": "2026-12-24",
+      "vix9d": 11.71,
+      "vix": 14.82,
+      "vix3m": 18.71,
+      "spread": 7.0,
       "unit": "",
       "status": "Calm",
       "thresholds": "Calm: spread \u22652 (contango) \u00b7 Watch 0\u20132 (flattening) \u00b7 Alert <0 (inverted)",
       "history": [
-        {
-          "date": "2026-09-25",
-          "vix9d": 12.76,
-          "vix": 14.87,
-          "vix3m": 17.93
-        },
         {
           "date": "2026-09-28",
           "vix9d": 14.39,
@@ -1193,22 +1179,24 @@
           "vix9d": 12.75,
           "vix": 15.68,
           "vix3m": 19.16
+        },
+        {
+          "date": "2026-12-24",
+          "vix9d": 11.71,
+          "vix": 14.82,
+          "vix3m": 18.71
         }
       ]
     },
     "dxy": {
       "label": "US Dollar Index (DXY)",
       "latest_date": "2026-12-24",
-      "latest_value": 106.06400299072266,
-      "pct_change_20d": 1.9748108954001302,
+      "latest_value": 106.05999755859375,
+      "pct_change_20d": 1.9709598887213111,
       "unit": "",
       "status": "Calm",
       "thresholds": "Based on 20-day move: Calm <2% \u00b7 Watch 2\u20134% \u00b7 Alert >4%",
       "history": [
-        {
-          "date": "2026-09-25",
-          "value": 100.97000122070312
-        },
         {
           "date": "2026-09-28",
           "value": 101.19999694824219
@@ -1467,7 +1455,7 @@
         },
         {
           "date": "2026-12-24",
-          "value": 106.06400299072266
+          "value": 106.05999755859375
         }
       ]
     },
@@ -1480,10 +1468,6 @@
       "status": "Calm",
       "thresholds": "Based on 20-day move: Calm <6% \u00b7 Watch 6\u201312% \u00b7 Alert >12%",
       "history": [
-        {
-          "date": "2026-09-25",
-          "value": 4321.2001953125
-        },
         {
           "date": "2026-09-28",
           "value": 4168.39990234375
@@ -1759,7 +1743,7 @@
       }
     ],
     "session_date": "2026-12-24",
-    "is_stale": false
+    "is_stale": true
   },
   "econ_calendar": {
     "days_ahead": 30,
@@ -1779,6 +1763,48 @@
   },
   "headlines": [
     {
+      "headline": "US military says no major long-range attacks reported during Ukraine ceasefire",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/commodities-news/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say-5104074",
+      "published_at": "2026-12-25T17:18:43+00:00"
+    },
+    {
+      "headline": "Bo International Strengthens Essential Oil Production Portfolio For International Businesses",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/press-releases/bo-international-strengthens-essential-oil-production-portfolio-for-international-businesses-5104108",
+      "published_at": "2026-12-25T17:06:19+00:00"
+    },
+    {
+      "headline": "Hackers stole payment data in cyber incident at Italy\u2019s Nexi, company blog says",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/stock-market-news/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says-5104107",
+      "published_at": "2026-12-25T16:36:23+00:00"
+    },
+    {
+      "headline": "Projectile strikes tanker off Saudi Arabia\u2019s Al Jubail, UKMTO says",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/economy-news/projectile-strikes-tanker-off-saudi-arabias-al-jubail-ukmto-says-5104104",
+      "published_at": "2026-12-25T16:34:02+00:00"
+    },
+    {
+      "headline": "Sound smart at your holiday table with these MarketWatch conversation starters",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=dceb2301-a661-4fbb-9871-9f290b3fa3b4&mod=mw_rss_bulletins",
+      "published_at": "2026-12-24T22:44:07+00:00"
+    },
+    {
+      "headline": "Mortgage rates inch higher above 7%, offering no help for home buyers in 2027",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0084c92b-4024-4dd4-b256-7d8ef7415832&mod=mw_rss_bulletins",
+      "published_at": "2026-12-24T20:41:16+00:00"
+    },
+    {
+      "headline": "Diesel drops below $5 a gallon for first time since July, easing inflation fears",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a5471530-acf3-4136-92e7-2f9fa6e6135c&mod=mw_rss_bulletins",
+      "published_at": "2026-12-24T19:37:59+00:00"
+    },
+    {
       "headline": "Anthropic stock soars past $2 trillion as its AI agents put each other to work",
       "source": "Investing.com",
       "link": "https://www.investing.com/news/stock-market-news/anthropic-stock-soars-past-2-trillion-as-its-ai-agents-put-each-other-to-work-5103968",
@@ -1795,48 +1821,6 @@
       "source": "Investing.com",
       "link": "https://www.investing.com/news/company-news/sable-offshore-raises-1019m-in-private-placement-at-premium-93CH-5104019",
       "published_at": "2026-12-24T19:00:35+00:00"
-    },
-    {
-      "headline": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/economy-news/dollar-eyes-best-year-since-2022-yuan-rises-on-trade-truce-5103904",
-      "published_at": "2026-12-24T19:00:25+00:00"
-    },
-    {
-      "headline": "Dow ends holiday-shortened session up 430 points as 'Santa rally' period begins",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ccd5535b-fa0a-4ffd-8d93-88a018b783f5&mod=mw_rss_bulletins",
-      "published_at": "2026-12-24T18:06:36+00:00"
-    },
-    {
-      "headline": "An inside look at OpenAI\u2019s viral wedding of AI agents: \u2018These are alien minds\u2019",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e608f1d9-2a42-4605-9bbe-68f6a15c702c&mod=mw_rss_bulletins",
-      "published_at": "2026-12-24T17:42:15+00:00"
-    },
-    {
-      "headline": "Stocks up in final hour of holiday-shortened trade as 'Santa rally' window opens",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=986612f1-1ff2-4508-afea-cb6f0dac8440&mod=mw_rss_bulletins",
-      "published_at": "2026-12-24T17:07:17+00:00"
-    },
-    {
-      "headline": "The year\u2019s most popular Moneyist letter came from a Walmart worker in his 70s",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=dab27fd4-4add-492a-9154-914b04b3e275&mod=mw_rss_bulletins",
-      "published_at": "2026-12-24T15:40:24+00:00"
-    },
-    {
-      "headline": "US weekly jobless claims unchanged at historically low levels",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-unchanged-at-historically-low-levels-5102428",
-      "published_at": "2026-12-23T19:24:20+00:00"
-    },
-    {
-      "headline": "AI is hungry for energy and debt. Individual investors may help feed it in 2027.",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c7440fb1-4bcc-404d-8089-f5db465537aa&mod=mw_rss_bulletins",
-      "published_at": "2026-12-23T19:12:21+00:00"
     }
   ]
 }
