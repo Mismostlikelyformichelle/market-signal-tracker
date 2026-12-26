@@ -38,6 +38,8 @@ ACCEL_LOOKBACK = 10       # compare today's score with two weeks ago
 BREADTH_COMPARE_DAYS = 21 # "a month ago" for the breadth headline
 CHART_DAYS = 90           # matches build_dashboard.HISTORY_DAYS
 BREADTH_CHART_DAYS = 180
+WATCH_SHARE = 0.3         # breadth panel: Watch when 30% of signals are deteriorating
+ALERT_SHARE = 0.5         # ...and Alert at 50%
 
 
 # ---------------------------------------------------------------------------
@@ -507,6 +509,15 @@ def classify(z):
     return "steady"
 
 
+# The original dashboard signals sit in the trend-of-trends groups like this,
+# so the group toggles cover all 17 signals.
+EXISTING_TREND_GROUP = {"t10y2y": "recession", "hy": "recession", "vix": "margin", "dxy": "funding"}
+
+
+def trend_group(sig):
+    return EXISTING_TREND_GROUP.get(sig["key"], sig["group"])
+
+
 def build_trend_of_trends(index, signals):
     scores = {}
     rows = []
@@ -515,7 +526,7 @@ def build_trend_of_trends(index, signals):
         scores[sig["key"]] = z
         valid = z.dropna()
         if valid.empty:
-            rows.append({"key": sig["key"], "label": sig["label"], "state": None})
+            rows.append({"key": sig["key"], "label": sig["label"], "group": trend_group(sig), "state": None})
             continue
         z_now = float(valid.iloc[-1])
         z_before = float(valid.iloc[-1 - ACCEL_LOOKBACK]) if len(valid) > ACCEL_LOOKBACK else None
@@ -534,6 +545,7 @@ def build_trend_of_trends(index, signals):
         rows.append({
             "key": sig["key"],
             "label": sig["label"],
+            "group": trend_group(sig),
             "state": classify(z_now),
             "score": _num(z_now, 2),
             "score_2w_ago": _num(z_before, 2),
@@ -566,9 +578,9 @@ def build_trend_of_trends(index, signals):
             headline += ", same as a month ago"
 
     share = n_now / total_now if total_now else 0
-    if share >= 0.5:
+    if share >= ALERT_SHARE:
         status = "Alert"
-    elif share >= 0.3:
+    elif share >= WATCH_SHARE:
         status = "Watch"
     else:
         status = "Calm"
@@ -577,6 +589,15 @@ def build_trend_of_trends(index, signals):
     rows.sort(key=lambda r: (order[r["state"]], -(r.get("score") or 0)))
 
     hist = breadth.iloc[-BREADTH_CHART_DAYS:]
+    # 1 = deteriorating, -1 = improving, 0 = steady, null = not enough history.
+    hist_frame = frame.reindex(hist.index)
+    state_history = {}
+    for key in frame.columns:
+        col = hist_frame[key]
+        state_history[key] = [
+            None if pd.isna(v) else (1 if v > Z_THRESHOLD else (-1 if v < -Z_THRESHOLD else 0))
+            for v in col
+        ]
     return {
         "available": True,
         "headline": headline,
@@ -592,6 +613,11 @@ def build_trend_of_trends(index, signals):
                    f"improving. Pace compares today's score with {ACCEL_LOOKBACK} trading days ago. "
                    f"Watch when 30% of signals are deteriorating, Alert at 50%."),
         "signals": rows,
+        "groups": [{"key": k, "title": t} for k, t in GROUPS],
+        "compare_days": BREADTH_COMPARE_DAYS,
+        "watch_share": WATCH_SHARE,
+        "alert_share": ALERT_SHARE,
+        "state_history": state_history,
         "history": [
             {"date": d.strftime("%Y-%m-%d"), "deteriorating": int(r["deteriorating"]),
              "improving": int(r["improving"]), "total": int(r["total"])}
