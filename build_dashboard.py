@@ -6,6 +6,8 @@ import os
 import sqlite3
 from datetime import datetime, timedelta, timezone
 
+from signals import build_v2
+
 DB_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "spreads.db")
 DOCS_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "docs")
 
@@ -402,6 +404,9 @@ def build_data(conn):
             "last_refreshed": calendar_last_refreshed,
         },
         "headlines": top_headlines,
+        # v2: extra signals by theme plus the trend-of-trends roll-up. Kept
+        # separate from "composite" on purpose -- see signals.py.
+        "v2": build_v2(conn),
     }
     return data
 
@@ -549,6 +554,27 @@ HTML_TEMPLATE = """<!doctype html>
   .headline-row a { color: var(--text); text-decoration: none; font-size: 0.9rem; }
   .headline-row a:hover { text-decoration: underline; }
   .headline-meta { color: var(--muted); font-size: 0.75rem; margin-top: 3px; }
+  .card .about { color: var(--muted); font-size: 0.75rem; margin-top: 8px; line-height: 1.4; display: none; }
+  .card:hover .about, .card.expanded .about { display: block; }
+  .card .detail { color: var(--muted); font-size: 0.8rem; margin: 6px 0 0; }
+  .group-title { font-size: 1rem; font-weight: 600; margin: 36px 0 12px; }
+  .trend-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px;
+    margin-bottom: 28px;
+  }
+  .trend-headline { font-size: 1.15rem; font-weight: 600; margin: 8px 0 4px; }
+  .trend-method { color: var(--muted); font-size: 0.78rem; line-height: 1.4; max-width: 720px; margin-bottom: 12px; }
+  .trend-layout { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 20px; }
+  .trend-table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+  .trend-table th { text-align: left; color: var(--muted); font-weight: 500; padding: 6px 8px; border-bottom: 1px solid var(--border); }
+  .trend-table td { padding: 6px 8px; border-bottom: 1px solid var(--border); }
+  .trend-table tr:last-child td { border-bottom: none; }
+  .state-deteriorating { background: rgba(248,81,73,0.15); color: var(--alert); }
+  .state-steady { background: rgba(139,148,158,0.15); color: var(--muted); }
+  .state-improving { background: rgba(46,160,67,0.15); color: var(--calm); }
 </style>
 </head>
 <body>
@@ -563,6 +589,9 @@ HTML_TEMPLATE = """<!doctype html>
 
   <div class="composite" id="composite" style="margin-top: 28px;"></div>
 
+  <div class="section-title" style="margin-top: 0;">Trend of Trends<span class="section-as-of" id="trend-as-of"></span></div>
+  <div class="trend-card" id="trend"></div>
+
   <div class="grid" id="cards"></div>
 
   <div class="charts">
@@ -574,6 +603,8 @@ HTML_TEMPLATE = """<!doctype html>
     <div class="chart-card"><h3>US Dollar Index (DXY)</h3><canvas id="chart-dxy" height="180"></canvas></div>
     <div class="chart-card"><h3>Gold (GC=F)</h3><canvas id="chart-gold" height="180"></canvas></div>
   </div>
+
+  <div id="v2-groups"></div>
 
 <script>
 const DATA = __DATA_JSON__;
@@ -782,6 +813,137 @@ renderMultiLineChart("chart-vixterm", DATA.indicators.vix_term.history, "date", 
 ]);
 renderLineChart("chart-dxy", DATA.indicators.dxy.history, "date", "value", "#58a6ff");
 renderLineChart("chart-gold", DATA.indicators.gold.history, "date", "value", "#e3b341");
+
+// ---------------------------------------------------------------------------
+// v2: trend of trends + themed signal groups
+// ---------------------------------------------------------------------------
+const PALETTE = ["#58a6ff", "#ffa657", "#7ee787", "#d2a8ff", "#e3b341", "#f85149"];
+const STATE_LABEL = { deteriorating: "Deteriorating", steady: "Steady", improving: "Improving" };
+
+function renderTrend() {
+  const t = DATA.v2 && DATA.v2.trend_of_trends;
+  const el = document.getElementById("trend");
+  if (!t || !t.available) {
+    el.innerHTML = '<div class="no-data">Not enough history yet — needs about six months of readings per signal.</div>';
+    return;
+  }
+  document.getElementById("trend-as-of").textContent = `As of ${formatAsOfDate(t.as_of)}`;
+  const rows = t.signals.map(r => {
+    if (!r.state) {
+      return `<tr><td>${r.label}</td><td colspan="4" class="no-data">Not enough history yet</td></tr>`;
+    }
+    const pace = r.pace ? (r.pace === "same pace" ? "Same pace" : (r.pace === "faster" ? "Faster" : "Slower")) : "";
+    return `<tr>
+      <td>${r.label}</td>
+      <td><span class="pill state-${r.state}">${STATE_LABEL[r.state]}</span></td>
+      <td>${r.score > 0 ? "+" : ""}${r.score.toFixed(1)}</td>
+      <td>${pace}</td>
+      <td>${r.stress_percentile !== null ? r.stress_percentile.toFixed(0) : ""}</td>
+    </tr>`;
+  }).join("");
+  el.innerHTML = `
+    <span class="pill status-${t.status}">${t.status}</span>
+    <div class="trend-headline">${t.headline}</div>
+    <div class="trend-method">${t.method} Score: + means worsening, in standard deviations.
+      Stress percentile: where today's level sits in the past year (100 = most stressed).</div>
+    <div class="trend-layout">
+      <div><canvas id="chart-breadth" height="200"></canvas></div>
+      <div style="overflow-x: auto;">
+        <table class="trend-table">
+          <thead><tr><th>Signal</th><th>Direction</th><th>Score</th><th>Pace</th><th>Stress pctl</th></tr></thead>
+          <tbody>${rows}</tbody>
+        </table>
+      </div>
+    </div>`;
+  renderMultiLineChart("chart-breadth", t.history, "date", [
+    { name: "Deteriorating", key: "deteriorating", color: "#f85149" },
+    { name: "Improving", key: "improving", color: "#2ea043" },
+  ]);
+}
+
+function renderV2Card(c) {
+  if (!c.status && !c.value_text) {
+    return `<div class="card"><h3>${c.label}</h3><div class="no-data">No data available</div></div>`;
+  }
+  const asOf = c.latest_date || (c.latest && c.latest.date);
+  const pill = c.status ? `<span class="pill status-${c.status}">${c.status}</span>` : "";
+  const detail = c.detail ? `<div class="detail">${c.detail}</div>` : "";
+  const nextTurn = c.next_turn
+    ? `<div class="detail">Next ${c.next_is_quarter_end ? "quarter-end" : "month-end"}: ${formatAsOfDate(c.next_turn)}</div>` : "";
+  return `<div class="card">
+    <span class="info-hint">ⓘ</span>
+    <h3>${c.label}</h3>
+    <div class="value">${c.value_text}</div>
+    <div class="as-of">As of ${formatAsOfDate(asOf)}</div>
+    ${pill}${detail}${nextTurn}
+    <div class="thresholds">${c.thresholds || ""}</div>
+    <div class="about">${c.about || ""}</div>
+  </div>`;
+}
+
+function renderBarChart(canvasId, rows, labelKey, valueKey) {
+  const canvas = document.getElementById(canvasId);
+  if (!rows || rows.length === 0) {
+    canvas.parentElement.innerHTML += '<div class="no-data">No data available</div>';
+    return;
+  }
+  new Chart(canvas, {
+    type: "bar",
+    data: {
+      labels: rows.map(r => new Date(r[labelKey] + "T00:00:00").toLocaleDateString(undefined, { month: "short", year: "2-digit" })),
+      datasets: [{
+        data: rows.map(r => r[valueKey]),
+        backgroundColor: rows.map(r => r.quarter_end ? "#ffa657" : "#58a6ff"),
+      }],
+    },
+    options: {
+      responsive: true,
+      plugins: { legend: { display: false } },
+      scales: {
+        x: { ticks: { color: "#8b949e" }, grid: { color: "#2a313c" } },
+        y: { ticks: { color: "#8b949e" }, grid: { color: "#2a313c" } },
+      },
+    },
+  });
+}
+
+function renderGroups() {
+  const container = document.getElementById("v2-groups");
+  if (!DATA.v2) return;
+  const pending = [];
+  container.innerHTML = DATA.v2.groups.map(g => {
+    if (!g.cards.length) return "";
+    const cards = g.cards.map(renderV2Card).join("");
+    const charts = g.cards.map(c => {
+      const id = `chart-v2-${c.key}`;
+      pending.push({ id, card: c });
+      const title = c.key === "sofr_turn" ? `${c.label} (orange = quarter-end)` : c.label;
+      return `<div class="chart-card"><h3>${title}</h3><canvas id="${id}" height="180"></canvas></div>`;
+    }).join("");
+    return `<div class="group-title">${g.title}</div>
+      <div class="grid v2-cards">${cards}</div>
+      <div class="charts">${charts}</div>`;
+  }).join("");
+
+  pending.forEach(({ id, card }, i) => {
+    if (card.key === "sofr_turn") {
+      renderBarChart(id, card.turns, "date", "spike_bps");
+    } else if (card.chart && card.chart.type === "multi") {
+      renderMultiLineChart(id, card.chart.history, "date",
+        card.chart.series.map((s, j) => ({ ...s, color: PALETTE[j % PALETTE.length] })));
+    } else if (card.chart) {
+      renderLineChart(id, card.chart.history, "date", "value", PALETTE[i % PALETTE.length]);
+    }
+  });
+
+  container.addEventListener("click", (e) => {
+    const c = e.target.closest(".card");
+    if (c) c.classList.toggle("expanded");
+  });
+}
+
+renderTrend();
+renderGroups();
 
 const headlinesEl = document.getElementById("headlines-list");
 if (!DATA.headlines || DATA.headlines.length === 0) {
