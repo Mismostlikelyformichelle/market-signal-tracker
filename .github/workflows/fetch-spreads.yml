@@ -38,6 +38,14 @@ jobs:
       - name: Fetch Gold
         run: python fetch_gold.py
 
+      - name: Fetch FRED signals (curve, credit, claims, funding)
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+        run: python fetch_fred_signals.py
+
+      - name: Fetch market prices (S&P, breadth, MOVE, vol, volume)
+        run: python fetch_market_prices.py
+
       - name: Fetch economic calendar
         env:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
