@@ -282,12 +282,14 @@ def define_signals(index, raw):
              about="Where the index sits against its long-run trend line. Trading below it "
                    "has marked most drawn-out sell-offs."),
         dict(key="breadth", group="equity", label="Equal-weight vs S&P 500 (RSP/SPY)", polarity=-1,
+             subtitle="Equal-weight vs regular S&P; falling means a few giant stocks are carrying the market.",
              series=a(ew_ratio), raw=ew_ratio, unit="ratio",
              card="breadth"),
         dict(key="vix", group="existing", label="VIX", polarity=1, series=a(raw["vix"])),
         dict(key="dxy", group="existing", label="US Dollar Index", polarity=1, series=a(raw["dxy"])),
         # --- Funding & repo -----------------------------------------------
         dict(key="sofr_effr", group="funding", label="SOFR minus Fed Funds", polarity=1,
+             subtitle="Secured vs unsecured overnight cash; above zero means cash is tight relative to collateral.",
              series=a(sofr_effr), raw=sofr_effr, unit="bps",
              card="sofr_effr",
              status=lambda v: band(v, 5, 15),
@@ -296,18 +298,21 @@ def define_signals(index, raw):
                    "unsecured bank lending. When secured cash costs more than unsecured, collateral is "
                    "plentiful and cash is scarce, which pushes up repo and margin funding costs."),
         dict(key="sofr_tbill", group="funding", label="SOFR minus 3-month T-bill", polarity=1,
+             subtitle="Overnight repo vs the 3-month bill; a wider gap points to funding strain.",
              series=a(sofr_tbill), raw=sofr_tbill, unit="bps",
              card="sofr_tbill",
              about="Overnight repo vs. the 3-month bill. A widening gap means overnight cash is "
                    "getting pricier than term money, a sign of balance-sheet or reserve strain."),
         # --- Margin drivers -----------------------------------------------
         dict(key="move", group="margin", label="MOVE Index", polarity=1,
+             subtitle="Options-implied Treasury volatility, the bond market's VIX.",
              series=a(raw["move"]), raw=raw["move"], unit="",
              status=lambda v: band(v, 100, 130),
              fmt=lambda v: f"{v:.1f}",
              thresholds="Calm <100 · Watch 100–130 · Alert >130",
              about="Options-implied Treasury volatility, the bond market's VIX."),
         dict(key="rv_spx", group="margin", label="S&P 500 Realized Vol (20d)", polarity=1,
+             subtitle="How much the S&P actually moved over 20 days, annualized, vs what VIX priced in.",
              series=a(rv_spx), raw=rv_spx, unit="%", card="rv_vs_implied",
              implied=raw["vix"], implied_label="VIX",
              status=lambda v: band(v, 15, 25),
@@ -318,6 +323,7 @@ def define_signals(index, raw):
                    "before higher initial margin. Realized above VIX means the market is moving more "
                    "than options priced in."),
         dict(key="rv_ust", group="margin", label="Treasury Realized Vol (10Y, 20d)", polarity=1,
+             subtitle="Actual swings in the 10-year yield, in bps a year, the same units as MOVE.",
              series=a(rv_ust), raw=rv_ust, unit="bps", card="rv_vs_implied",
              implied=raw["move"], implied_label="MOVE",
              status=lambda v: band(v, 90, 120),
@@ -326,6 +332,7 @@ def define_signals(index, raw):
              about="Realized volatility of the 10-year yield in basis points a year, the same units "
                    "as MOVE. Drives margin on Treasury futures and rates swaps."),
         dict(key="rv_dxy", group="margin", label="Dollar Realized Vol (20d)", polarity=1,
+             subtitle="How much the dollar index actually moved over 20 days, annualized.",
              series=a(rv_dxy), raw=rv_dxy, unit="%",
              status=lambda v: band(v, 8, 11),
              fmt=lambda v: f"{v:.1f}%",
@@ -334,12 +341,14 @@ def define_signals(index, raw):
                    "FX margin and for the value of non-dollar collateral."),
         # --- Trading activity ---------------------------------------------
         dict(key="spy_volume", group="activity", label="SPY Volume vs Normal", polarity=1,
+             subtitle="This week's average daily volume vs a normal week over the past year.",
              series=a(spy_vr), raw=spy_vr, unit="x", volume=raw["spy_volume"],
              status=lambda v: band(v, 1.25, 1.75),
              fmt=lambda v: f"{v:.2f}x",
              thresholds="5-day avg vs 1-year median · Calm <1.25x · Watch 1.25–1.75x · Alert >1.75x",
              about="Heavy equity trading means more trades to clear and settle, and more margin moving."),
         dict(key="zn_volume", group="activity", label="10Y Treasury Futures Volume vs Normal", polarity=1,
+             subtitle="This week's average daily volume vs a normal week over the past year.",
              series=a(zn_vr), raw=zn_vr, unit="x", volume=raw["zn_volume"],
              status=lambda v: band(v, 1.25, 1.75),
              fmt=lambda v: f"{v:.2f}x",
@@ -498,6 +507,7 @@ def month_end_turns(sofr, count=12):
     q_spikes = [t["spike_bps"] for t in turns if t["quarter_end"] and t["spike_bps"] is not None]
     return {
         "label": "Month-end Repo Spike (SOFR)",
+        "subtitle": "How much SOFR jumps on the last day of the month, when dealers trim balance sheets.",
         "group": "funding",
         "key": "sofr_turn",
         "latest": latest,

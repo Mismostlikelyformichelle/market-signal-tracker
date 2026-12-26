@@ -361,6 +361,7 @@ def build_data(conn):
             },
             "vix_term": {
                 "label": "VIX Term Structure (VIX3M − VIX9D)",
+                "subtitle": "Longer-dated minus near-term VIX; below zero means fear is concentrated in the next few days.",
                 "latest_date": vixterm_date,
                 "vix9d": vixterm_vals.get("vix9d"),
                 "vix": vixterm_vals.get("vix"),
@@ -687,6 +688,7 @@ cardsEl.innerHTML =
     return `<div class="card">
       <span class="info-hint">ⓘ</span>
       <h3>${vt.label}</h3>
+      ${vt.subtitle ? `<div class="subtitle">${vt.subtitle}</div>` : ""}
       <div class="value">${vt.spread.toFixed(2)}</div>
       <div class="as-of">As of ${formatAsOfDate(vt.latest_date)}</div>
       <span class="pill status-${vt.status}">${vt.status}</span>
