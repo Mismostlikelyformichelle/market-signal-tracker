@@ -38,6 +38,8 @@ ACCEL_LOOKBACK = 10       # compare today's score with two weeks ago
 BREADTH_COMPARE_DAYS = 21 # "a month ago" for the breadth headline
 CHART_DAYS = 90           # matches build_dashboard.HISTORY_DAYS
 BREADTH_CHART_DAYS = 180
+WATCH_SHARE = 0.3         # breadth panel: Watch when 30% of signals are deteriorating
+ALERT_SHARE = 0.5         # ...and Alert at 50%
 
 
 # ---------------------------------------------------------------------------
@@ -207,6 +209,7 @@ def build_signal_series(conn):
         "t10y3m": load_fred(conn, "T10Y3M"),
         "hy_bps": load_fred(conn, "BAMLH0A0HYM2") * 100,
         "ccc_bps": load_fred(conn, "BAMLH0A3HYC") * 100,
+        "claims_weekly_k": load_fred(conn, "ICSA") / 1000,
         "claims_4wk_k": load_fred(conn, "ICSA").rolling(4).mean() / 1000,
         "sofr": load_fred(conn, "SOFR"),
         "effr": load_fred(conn, "EFFR"),
@@ -258,10 +261,13 @@ def define_signals(index, raw):
              status=lambda v: band(v, 1000, 1300),
              fmt=lambda v: f"{v:.0f} bps",
              thresholds="Calm <1000bps · Watch 1000–1300bps · Alert >1300bps",
+             subtitle="Extra yield investors demand to hold the riskiest junk bonds.",
              about="Extra yield on the weakest junk bonds. These borrowers feel tighter money "
                    "first, so this spread usually widens before the broad high-yield one."),
         dict(key="claims", group="recession", label="Jobless Claims (4-week avg)", polarity=1,
              series=a(raw["claims_4wk_k"], limit=8), raw=raw["claims_4wk_k"], unit="k",
+             card="claims", weekly=raw["claims_weekly_k"],
+             subtitle="New unemployment filings each week, a fast read on layoffs.",
              status=lambda v: band(v, 250, 300),
              fmt=lambda v: f"{v:.0f}k",
              thresholds="Calm <250k · Watch 250–300k · Alert >300k",
@@ -276,12 +282,14 @@ def define_signals(index, raw):
              about="Where the index sits against its long-run trend line. Trading below it "
                    "has marked most drawn-out sell-offs."),
         dict(key="breadth", group="equity", label="Equal-weight vs S&P 500 (RSP/SPY)", polarity=-1,
+             subtitle="Equal-weight vs regular S&P; falling means a few giant stocks are carrying the market.",
              series=a(ew_ratio), raw=ew_ratio, unit="ratio",
              card="breadth"),
         dict(key="vix", group="existing", label="VIX", polarity=1, series=a(raw["vix"])),
         dict(key="dxy", group="existing", label="US Dollar Index", polarity=1, series=a(raw["dxy"])),
         # --- Funding & repo -----------------------------------------------
         dict(key="sofr_effr", group="funding", label="SOFR minus Fed Funds", polarity=1,
+             subtitle="Secured vs unsecured overnight cash; above zero means cash is tight relative to collateral.",
              series=a(sofr_effr), raw=sofr_effr, unit="bps",
              card="sofr_effr",
              status=lambda v: band(v, 5, 15),
@@ -290,18 +298,21 @@ def define_signals(index, raw):
                    "unsecured bank lending. When secured cash costs more than unsecured, collateral is "
                    "plentiful and cash is scarce, which pushes up repo and margin funding costs."),
         dict(key="sofr_tbill", group="funding", label="SOFR minus 3-month T-bill", polarity=1,
+             subtitle="Overnight repo vs the 3-month bill; a wider gap points to funding strain.",
              series=a(sofr_tbill), raw=sofr_tbill, unit="bps",
              card="sofr_tbill",
              about="Overnight repo vs. the 3-month bill. A widening gap means overnight cash is "
                    "getting pricier than term money, a sign of balance-sheet or reserve strain."),
         # --- Margin drivers -----------------------------------------------
         dict(key="move", group="margin", label="MOVE Index", polarity=1,
+             subtitle="Options-implied Treasury volatility, the bond market's VIX.",
              series=a(raw["move"]), raw=raw["move"], unit="",
              status=lambda v: band(v, 100, 130),
              fmt=lambda v: f"{v:.1f}",
              thresholds="Calm <100 · Watch 100–130 · Alert >130",
              about="Options-implied Treasury volatility, the bond market's VIX."),
         dict(key="rv_spx", group="margin", label="S&P 500 Realized Vol (20d)", polarity=1,
+             subtitle="How much the S&P actually moved over 20 days, annualized, vs what VIX priced in.",
              series=a(rv_spx), raw=rv_spx, unit="%", card="rv_vs_implied",
              implied=raw["vix"], implied_label="VIX",
              status=lambda v: band(v, 15, 25),
@@ -312,6 +323,7 @@ def define_signals(index, raw):
                    "before higher initial margin. Realized above VIX means the market is moving more "
                    "than options priced in."),
         dict(key="rv_ust", group="margin", label="Treasury Realized Vol (10Y, 20d)", polarity=1,
+             subtitle="Actual swings in the 10-year yield, in bps a year, the same units as MOVE.",
              series=a(rv_ust), raw=rv_ust, unit="bps", card="rv_vs_implied",
              implied=raw["move"], implied_label="MOVE",
              status=lambda v: band(v, 90, 120),
@@ -320,6 +332,7 @@ def define_signals(index, raw):
              about="Realized volatility of the 10-year yield in basis points a year, the same units "
                    "as MOVE. Drives margin on Treasury futures and rates swaps."),
         dict(key="rv_dxy", group="margin", label="Dollar Realized Vol (20d)", polarity=1,
+             subtitle="How much the dollar index actually moved over 20 days, annualized.",
              series=a(rv_dxy), raw=rv_dxy, unit="%",
              status=lambda v: band(v, 8, 11),
              fmt=lambda v: f"{v:.1f}%",
@@ -328,12 +341,14 @@ def define_signals(index, raw):
                    "FX margin and for the value of non-dollar collateral."),
         # --- Trading activity ---------------------------------------------
         dict(key="spy_volume", group="activity", label="SPY Volume vs Normal", polarity=1,
+             subtitle="This week's average daily volume vs a normal week over the past year.",
              series=a(spy_vr), raw=spy_vr, unit="x", volume=raw["spy_volume"],
              status=lambda v: band(v, 1.25, 1.75),
              fmt=lambda v: f"{v:.2f}x",
              thresholds="5-day avg vs 1-year median · Calm <1.25x · Watch 1.25–1.75x · Alert >1.75x",
              about="Heavy equity trading means more trades to clear and settle, and more margin moving."),
         dict(key="zn_volume", group="activity", label="10Y Treasury Futures Volume vs Normal", polarity=1,
+             subtitle="This week's average daily volume vs a normal week over the past year.",
              series=a(zn_vr), raw=zn_vr, unit="x", volume=raw["zn_volume"],
              status=lambda v: band(v, 1.25, 1.75),
              fmt=lambda v: f"{v:.2f}x",
@@ -360,6 +375,7 @@ def build_card(sig, raw):
         "latest_value": _num(latest_value),
         "unit": sig.get("unit", ""),
         "about": sig.get("about"),
+        "subtitle": sig.get("subtitle"),
         "status": None,
         "value_text": None,
         "detail": None,
@@ -410,7 +426,32 @@ def build_card(sig, raw):
     card["status"] = sig["status"](latest_value)
     card["value_text"] = sig["fmt"](latest_value)
 
-    if kind == "rv_vs_implied":
+    if kind == "claims":
+        # Trend, not just the latest print: the 4-week average now vs 3 months
+        # (13 weeks) ago, plus a year of weekly prints with the average on top.
+        weekly = sig["weekly"].dropna()
+        avg = series.dropna()
+        trend = ""
+        if len(avg) > 13:
+            change = latest_value - float(avg.iloc[-14])
+            pct = change / float(avg.iloc[-14]) * 100
+            if abs(pct) < 3:
+                word, arrow = "Flat", "→"
+            elif change > 0:
+                word, arrow = "Up", "↑"
+            else:
+                word, arrow = "Down", "↓"
+            card["value_text"] = f"{latest_value:.0f}k {arrow}"
+            card["trend_3m"] = {"change_k": _num(change, 1), "pct": _num(pct, 1)}
+            trend = f"{word} {abs(change):.0f}k ({pct:+.0f}%) over 3 months"
+        latest_week = f"latest week {float(weekly.iloc[-1]):.0f}k" if not weekly.empty else ""
+        card["detail"] = " · ".join(x for x in (trend, latest_week) if x)
+        card["chart"] = {
+            "type": "multi",
+            "series": [{"name": "Weekly", "key": "weekly"}, {"name": "4-week avg", "key": "avg"}],
+            "history": _history_multi(pd.DataFrame({"weekly": weekly, "avg": avg}), days=52),
+        }
+    elif kind == "rv_vs_implied":
         _, implied = _latest(sig["implied"])
         if implied is not None:
             gap = latest_value - implied
@@ -466,6 +507,7 @@ def month_end_turns(sofr, count=12):
     q_spikes = [t["spike_bps"] for t in turns if t["quarter_end"] and t["spike_bps"] is not None]
     return {
         "label": "Month-end Repo Spike (SOFR)",
+        "subtitle": "How much SOFR jumps on the last day of the month, when dealers trim balance sheets.",
         "group": "funding",
         "key": "sofr_turn",
         "latest": latest,
@@ -507,6 +549,15 @@ def classify(z):
     return "steady"
 
 
+# The original dashboard signals sit in the trend-of-trends groups like this,
+# so the group toggles cover all 17 signals.
+EXISTING_TREND_GROUP = {"t10y2y": "recession", "hy": "recession", "vix": "margin", "dxy": "funding"}
+
+
+def trend_group(sig):
+    return EXISTING_TREND_GROUP.get(sig["key"], sig["group"])
+
+
 def build_trend_of_trends(index, signals):
     scores = {}
     rows = []
@@ -515,7 +566,7 @@ def build_trend_of_trends(index, signals):
         scores[sig["key"]] = z
         valid = z.dropna()
         if valid.empty:
-            rows.append({"key": sig["key"], "label": sig["label"], "state": None})
+            rows.append({"key": sig["key"], "label": sig["label"], "group": trend_group(sig), "state": None})
             continue
         z_now = float(valid.iloc[-1])
         z_before = float(valid.iloc[-1 - ACCEL_LOOKBACK]) if len(valid) > ACCEL_LOOKBACK else None
@@ -534,6 +585,7 @@ def build_trend_of_trends(index, signals):
         rows.append({
             "key": sig["key"],
             "label": sig["label"],
+            "group": trend_group(sig),
             "state": classify(z_now),
             "score": _num(z_now, 2),
             "score_2w_ago": _num(z_before, 2),
@@ -566,9 +618,9 @@ def build_trend_of_trends(index, signals):
             headline += ", same as a month ago"
 
     share = n_now / total_now if total_now else 0
-    if share >= 0.5:
+    if share >= ALERT_SHARE:
         status = "Alert"
-    elif share >= 0.3:
+    elif share >= WATCH_SHARE:
         status = "Watch"
     else:
         status = "Calm"
@@ -577,6 +629,15 @@ def build_trend_of_trends(index, signals):
     rows.sort(key=lambda r: (order[r["state"]], -(r.get("score") or 0)))
 
     hist = breadth.iloc[-BREADTH_CHART_DAYS:]
+    # 1 = deteriorating, -1 = improving, 0 = steady, null = not enough history.
+    hist_frame = frame.reindex(hist.index)
+    state_history = {}
+    for key in frame.columns:
+        col = hist_frame[key]
+        state_history[key] = [
+            None if pd.isna(v) else (1 if v > Z_THRESHOLD else (-1 if v < -Z_THRESHOLD else 0))
+            for v in col
+        ]
     return {
         "available": True,
         "headline": headline,
@@ -592,6 +653,11 @@ def build_trend_of_trends(index, signals):
                    f"improving. Pace compares today's score with {ACCEL_LOOKBACK} trading days ago. "
                    f"Watch when 30% of signals are deteriorating, Alert at 50%."),
         "signals": rows,
+        "groups": [{"key": k, "title": t} for k, t in GROUPS],
+        "compare_days": BREADTH_COMPARE_DAYS,
+        "watch_share": WATCH_SHARE,
+        "alert_share": ALERT_SHARE,
+        "state_history": state_history,
         "history": [
             {"date": d.strftime("%Y-%m-%d"), "deteriorating": int(r["deteriorating"]),
              "improving": int(r["improving"]), "total": int(r["total"])}

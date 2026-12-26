@@ -361,6 +361,7 @@ def build_data(conn):
             },
             "vix_term": {
                 "label": "VIX Term Structure (VIX3M − VIX9D)",
+                "subtitle": "Longer-dated minus near-term VIX; below zero means fear is concentrated in the next few days.",
                 "latest_date": vixterm_date,
                 "vix9d": vixterm_vals.get("vix9d"),
                 "vix": vixterm_vals.get("vix"),
@@ -556,6 +557,7 @@ HTML_TEMPLATE = """<!doctype html>
   .headline-meta { color: var(--muted); font-size: 0.75rem; margin-top: 3px; }
   .card .about { color: var(--muted); font-size: 0.75rem; margin-top: 8px; line-height: 1.4; display: none; }
   .card:hover .about, .card.expanded .about { display: block; }
+  .card .subtitle { color: var(--muted); font-size: 0.78rem; margin: -2px 0 8px; line-height: 1.35; }
   .card .detail { color: var(--muted); font-size: 0.8rem; margin: 6px 0 0; }
   .group-title { font-size: 1rem; font-weight: 600; margin: 36px 0 12px; }
   .trend-card {
@@ -572,6 +574,20 @@ HTML_TEMPLATE = """<!doctype html>
   .trend-table th { text-align: left; color: var(--muted); font-weight: 500; padding: 6px 8px; border-bottom: 1px solid var(--border); }
   .trend-table td { padding: 6px 8px; border-bottom: 1px solid var(--border); }
   .trend-table tr:last-child td { border-bottom: none; }
+  .trend-toggles { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+  .trend-toggle {
+    background: transparent;
+    color: var(--muted);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 5px 12px;
+    font-size: 0.8rem;
+    cursor: pointer;
+    font-family: inherit;
+  }
+  .trend-toggle.on { background: rgba(88,166,255,0.15); color: var(--text); border-color: #58a6ff; }
+  .trend-toggle-count { color: var(--muted); margin-left: 4px; font-variant-numeric: tabular-nums; }
+  .trend-toggle-all { border-style: dashed; }
   .state-deteriorating { background: rgba(248,81,73,0.15); color: var(--alert); }
   .state-steady { background: rgba(139,148,158,0.15); color: var(--muted); }
   .state-improving { background: rgba(46,160,67,0.15); color: var(--calm); }
@@ -672,6 +688,7 @@ cardsEl.innerHTML =
     return `<div class="card">
       <span class="info-hint">ⓘ</span>
       <h3>${vt.label}</h3>
+      ${vt.subtitle ? `<div class="subtitle">${vt.subtitle}</div>` : ""}
       <div class="value">${vt.spread.toFixed(2)}</div>
       <div class="as-of">As of ${formatAsOfDate(vt.latest_date)}</div>
       <span class="pill status-${vt.status}">${vt.status}</span>
@@ -820,6 +837,50 @@ renderLineChart("chart-gold", DATA.indicators.gold.history, "date", "value", "#e
 const PALETTE = ["#58a6ff", "#ffa657", "#7ee787", "#d2a8ff", "#e3b341", "#f85149"];
 const STATE_LABEL = { deteriorating: "Deteriorating", steady: "Steady", improving: "Improving" };
 
+let trendChart = null;
+let trendSelected = null;
+
+function trendSummary(t, keys) {
+  // Recount deteriorating / improving for just the selected signals, from the
+  // per-signal daily states the build step exported.
+  const n = t.history.length;
+  const counts = t.history.map((h, i) => {
+    let det = 0, imp = 0, total = 0;
+    for (const k of keys) {
+      const v = (t.state_history[k] || [])[i];
+      if (v === null || v === undefined) continue;
+      total++;
+      if (v === 1) det++;
+      else if (v === -1) imp++;
+    }
+    return { date: h.date, deteriorating: det, improving: imp, total };
+  });
+  const now = counts[n - 1];
+  const before = n > t.compare_days ? counts[n - 1 - t.compare_days] : null;
+  return { counts, now, before };
+}
+
+function trendHeadline(now, before, scope) {
+  // scope: { noun: "signals" | "selected signals", group: title-or-null }
+  let text = scope.group
+    ? `${now.deteriorating} of ${now.total} deteriorating in ${scope.group}`
+    : `${now.deteriorating} of ${now.total} ${scope.noun} deteriorating`;
+  if (before) {
+    if (now.deteriorating > before.deteriorating) text += `, up from ${before.deteriorating} a month ago`;
+    else if (now.deteriorating < before.deteriorating) text += `, down from ${before.deteriorating} a month ago`;
+    else text += ", same as a month ago";
+  }
+  return text;
+}
+
+function trendStatus(t, now) {
+  if (!now.total) return null;
+  const share = now.deteriorating / now.total;
+  if (share >= t.alert_share) return "Alert";
+  if (share >= t.watch_share) return "Watch";
+  return "Calm";
+}
+
 function renderTrend() {
   const t = DATA.v2 && DATA.v2.trend_of_trends;
   const el = document.getElementById("trend");
@@ -828,38 +889,102 @@ function renderTrend() {
     return;
   }
   document.getElementById("trend-as-of").textContent = `As of ${formatAsOfDate(t.as_of)}`;
-  const rows = t.signals.map(r => {
-    if (!r.state) {
-      return `<tr><td>${r.label}</td><td colspan="4" class="no-data">Not enough history yet</td></tr>`;
-    }
-    const pace = r.pace ? (r.pace === "same pace" ? "Same pace" : (r.pace === "faster" ? "Faster" : "Slower")) : "";
-    return `<tr>
-      <td>${r.label}</td>
-      <td><span class="pill state-${r.state}">${STATE_LABEL[r.state]}</span></td>
-      <td>${r.score > 0 ? "+" : ""}${r.score.toFixed(1)}</td>
-      <td>${pace}</td>
-      <td>${r.stress_percentile !== null ? r.stress_percentile.toFixed(0) : ""}</td>
-    </tr>`;
+  if (!trendSelected) trendSelected = new Set(t.groups.map(g => g.key));
+
+  const keysFor = groups => t.signals.filter(r => groups.has(r.group)).map(r => r.key);
+  const toggles = t.groups.map(g => {
+    const { now } = trendSummary(t, keysFor(new Set([g.key])));
+    const on = trendSelected.has(g.key);
+    return `<button class="trend-toggle${on ? " on" : ""}" data-group="${g.key}" aria-pressed="${on}">
+      ${g.title} <span class="trend-toggle-count">${now.deteriorating}/${now.total}</span></button>`;
   }).join("");
+  const allOn = trendSelected.size === t.groups.length;
+
+  let body;
+  if (trendSelected.size === 0) {
+    body = '<div class="no-data">Pick at least one group above.</div>';
+  } else {
+    const { counts, now, before } = trendSummary(t, keysFor(trendSelected));
+    const scope = allOn ? { noun: "signals" } : (trendSelected.size === 1
+      ? { group: t.groups.find(g => trendSelected.has(g.key)).title } : { noun: "selected signals" });
+    const status = trendStatus(t, now);
+    const rows = t.signals.filter(r => trendSelected.has(r.group)).map(r => {
+      if (!r.state) {
+        return `<tr><td>${r.label}</td><td colspan="4" class="no-data">Not enough history yet</td></tr>`;
+      }
+      const pace = r.pace ? (r.pace === "same pace" ? "Same pace" : (r.pace === "faster" ? "Faster" : "Slower")) : "";
+      return `<tr>
+        <td>${r.label}</td>
+        <td><span class="pill state-${r.state}">${STATE_LABEL[r.state]}</span></td>
+        <td>${r.score > 0 ? "+" : ""}${r.score.toFixed(1)}</td>
+        <td>${pace}</td>
+        <td>${r.stress_percentile !== null ? r.stress_percentile.toFixed(0) : ""}</td>
+      </tr>`;
+    }).join("");
+    body = `
+      ${status ? `<span class="pill status-${status}">${status}</span>` : ""}
+      <div class="trend-headline">${trendHeadline(now, before, scope)}</div>
+      <div class="trend-layout">
+        <div><canvas id="chart-breadth" height="200"></canvas></div>
+        <div style="overflow-x: auto;">
+          <table class="trend-table">
+            <thead><tr><th>Signal</th><th>Direction</th><th>Score</th><th>Pace</th><th>Stress pctl</th></tr></thead>
+            <tbody>${rows}</tbody>
+          </table>
+        </div>
+      </div>`;
+    body = { html: body, counts };
+  }
+
   el.innerHTML = `
-    <span class="pill status-${t.status}">${t.status}</span>
-    <div class="trend-headline">${t.headline}</div>
-    <div class="trend-method">${t.method} Score: + means worsening, in standard deviations.
-      Stress percentile: where today's level sits in the past year (100 = most stressed).</div>
-    <div class="trend-layout">
-      <div><canvas id="chart-breadth" height="200"></canvas></div>
-      <div style="overflow-x: auto;">
-        <table class="trend-table">
-          <thead><tr><th>Signal</th><th>Direction</th><th>Score</th><th>Pace</th><th>Stress pctl</th></tr></thead>
-          <tbody>${rows}</tbody>
-        </table>
-      </div>
-    </div>`;
-  renderMultiLineChart("chart-breadth", t.history, "date", [
-    { name: "Deteriorating", key: "deteriorating", color: "#f85149" },
-    { name: "Improving", key: "improving", color: "#2ea043" },
-  ]);
+    <div class="trend-toggles">${toggles}
+      <button class="trend-toggle trend-toggle-all" data-group="__all">${allOn ? "Clear all" : "Select all"}</button>
+    </div>
+    ${typeof body === "string" ? body : body.html}
+    <div class="trend-method" style="margin-top: 14px;">${t.method} Score: + means worsening, in standard deviations.
+      Stress percentile: where today's level sits in the past year (100 = most stressed).
+      Counts on each group button show deteriorating out of scored signals in that group.</div>`;
+
+  if (trendChart) { trendChart.destroy(); trendChart = null; }
+  if (typeof body !== "string") {
+    const canvas = document.getElementById("chart-breadth");
+    trendChart = new Chart(canvas, {
+      type: "line",
+      data: {
+        labels: body.counts.map(r => r.date),
+        datasets: [
+          { label: "Deteriorating", data: body.counts.map(r => r.deteriorating), borderColor: "#f85149", backgroundColor: "#f85149", pointRadius: 0, borderWidth: 2, tension: 0.15 },
+          { label: "Improving", data: body.counts.map(r => r.improving), borderColor: "#2ea043", backgroundColor: "#2ea043", pointRadius: 0, borderWidth: 2, tension: 0.15 },
+        ],
+      },
+      options: {
+        responsive: true,
+        animation: false,
+        plugins: { legend: { display: true, labels: { color: "#e6edf3" } } },
+        scales: {
+          x: { ticks: { color: "#8b949e", callback: axisTickCallback }, grid: { color: "#2a313c" } },
+          y: { beginAtZero: true, ticks: { color: "#8b949e", precision: 0 }, grid: { color: "#2a313c" } },
+        },
+      },
+    });
+  }
 }
+
+document.getElementById("trend").addEventListener("click", (e) => {
+  const btn = e.target.closest(".trend-toggle");
+  if (!btn) return;
+  const t = DATA.v2 && DATA.v2.trend_of_trends;
+  if (!t || !t.available) return;
+  const g = btn.dataset.group;
+  if (g === "__all") {
+    trendSelected = trendSelected.size === t.groups.length ? new Set() : new Set(t.groups.map(x => x.key));
+  } else if (trendSelected.has(g)) {
+    trendSelected.delete(g);
+  } else {
+    trendSelected.add(g);
+  }
+  renderTrend();
+});
 
 function renderV2Card(c) {
   if (!c.status && !c.value_text) {
@@ -873,6 +998,7 @@ function renderV2Card(c) {
   return `<div class="card">
     <span class="info-hint">ⓘ</span>
     <h3>${c.label}</h3>
+    ${c.subtitle ? `<div class="subtitle">${c.subtitle}</div>` : ""}
     <div class="value">${c.value_text}</div>
     <div class="as-of">As of ${formatAsOfDate(asOf)}</div>
     ${pill}${detail}${nextTurn}
@@ -917,7 +1043,8 @@ function renderGroups() {
     const charts = g.cards.map(c => {
       const id = `chart-v2-${c.key}`;
       pending.push({ id, card: c });
-      const title = c.key === "sofr_turn" ? `${c.label} (orange = quarter-end)` : c.label;
+      const title = c.key === "sofr_turn" ? `${c.label} (orange = quarter-end)`
+        : (c.key === "claims" ? "Jobless Claims, past year (thousands)" : c.label);
       return `<div class="chart-card"><h3>${title}</h3><canvas id="${id}" height="180"></canvas></div>`;
     }).join("");
     return `<div class="group-title">${g.title}</div>
