@@ -556,6 +556,7 @@ HTML_TEMPLATE = """<!doctype html>
   .headline-meta { color: var(--muted); font-size: 0.75rem; margin-top: 3px; }
   .card .about { color: var(--muted); font-size: 0.75rem; margin-top: 8px; line-height: 1.4; display: none; }
   .card:hover .about, .card.expanded .about { display: block; }
+  .card .subtitle { color: var(--muted); font-size: 0.78rem; margin: -2px 0 8px; line-height: 1.35; }
   .card .detail { color: var(--muted); font-size: 0.8rem; margin: 6px 0 0; }
   .group-title { font-size: 1rem; font-weight: 600; margin: 36px 0 12px; }
   .trend-card {
@@ -995,6 +996,7 @@ function renderV2Card(c) {
   return `<div class="card">
     <span class="info-hint">ⓘ</span>
     <h3>${c.label}</h3>
+    ${c.subtitle ? `<div class="subtitle">${c.subtitle}</div>` : ""}
     <div class="value">${c.value_text}</div>
     <div class="as-of">As of ${formatAsOfDate(asOf)}</div>
     ${pill}${detail}${nextTurn}
@@ -1039,7 +1041,8 @@ function renderGroups() {
     const charts = g.cards.map(c => {
       const id = `chart-v2-${c.key}`;
       pending.push({ id, card: c });
-      const title = c.key === "sofr_turn" ? `${c.label} (orange = quarter-end)` : c.label;
+      const title = c.key === "sofr_turn" ? `${c.label} (orange = quarter-end)`
+        : (c.key === "claims" ? "Jobless Claims, past year (thousands)" : c.label);
       return `<div class="chart-card"><h3>${title}</h3><canvas id="${id}" height="180"></canvas></div>`;
     }).join("");
     return `<div class="group-title">${g.title}</div>

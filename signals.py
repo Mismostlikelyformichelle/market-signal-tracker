@@ -209,6 +209,7 @@ def build_signal_series(conn):
         "t10y3m": load_fred(conn, "T10Y3M"),
         "hy_bps": load_fred(conn, "BAMLH0A0HYM2") * 100,
         "ccc_bps": load_fred(conn, "BAMLH0A3HYC") * 100,
+        "claims_weekly_k": load_fred(conn, "ICSA") / 1000,
         "claims_4wk_k": load_fred(conn, "ICSA").rolling(4).mean() / 1000,
         "sofr": load_fred(conn, "SOFR"),
         "effr": load_fred(conn, "EFFR"),
@@ -260,10 +261,13 @@ def define_signals(index, raw):
              status=lambda v: band(v, 1000, 1300),
              fmt=lambda v: f"{v:.0f} bps",
              thresholds="Calm <1000bps · Watch 1000–1300bps · Alert >1300bps",
+             subtitle="Extra yield investors demand to hold the riskiest junk bonds.",
              about="Extra yield on the weakest junk bonds. These borrowers feel tighter money "
                    "first, so this spread usually widens before the broad high-yield one."),
         dict(key="claims", group="recession", label="Jobless Claims (4-week avg)", polarity=1,
              series=a(raw["claims_4wk_k"], limit=8), raw=raw["claims_4wk_k"], unit="k",
+             card="claims", weekly=raw["claims_weekly_k"],
+             subtitle="New unemployment filings each week, a fast read on layoffs.",
              status=lambda v: band(v, 250, 300),
              fmt=lambda v: f"{v:.0f}k",
              thresholds="Calm <250k · Watch 250–300k · Alert >300k",
@@ -362,6 +366,7 @@ def build_card(sig, raw):
         "latest_value": _num(latest_value),
         "unit": sig.get("unit", ""),
         "about": sig.get("about"),
+        "subtitle": sig.get("subtitle"),
         "status": None,
         "value_text": None,
         "detail": None,
@@ -412,7 +417,32 @@ def build_card(sig, raw):
     card["status"] = sig["status"](latest_value)
     card["value_text"] = sig["fmt"](latest_value)
 
-    if kind == "rv_vs_implied":
+    if kind == "claims":
+        # Trend, not just the latest print: the 4-week average now vs 3 months
+        # (13 weeks) ago, plus a year of weekly prints with the average on top.
+        weekly = sig["weekly"].dropna()
+        avg = series.dropna()
+        trend = ""
+        if len(avg) > 13:
+            change = latest_value - float(avg.iloc[-14])
+            pct = change / float(avg.iloc[-14]) * 100
+            if abs(pct) < 3:
+                word, arrow = "Flat", "→"
+            elif change > 0:
+                word, arrow = "Up", "↑"
+            else:
+                word, arrow = "Down", "↓"
+            card["value_text"] = f"{latest_value:.0f}k {arrow}"
+            card["trend_3m"] = {"change_k": _num(change, 1), "pct": _num(pct, 1)}
+            trend = f"{word} {abs(change):.0f}k ({pct:+.0f}%) over 3 months"
+        latest_week = f"latest week {float(weekly.iloc[-1]):.0f}k" if not weekly.empty else ""
+        card["detail"] = " · ".join(x for x in (trend, latest_week) if x)
+        card["chart"] = {
+            "type": "multi",
+            "series": [{"name": "Weekly", "key": "weekly"}, {"name": "4-week avg", "key": "avg"}],
+            "history": _history_multi(pd.DataFrame({"weekly": weekly, "avg": avg}), days=52),
+        }
+    elif kind == "rv_vs_implied":
         _, implied = _latest(sig["implied"])
         if implied is not None:
             gap = latest_value - implied
