@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T15:50:21.190083+00:00",
+  "generated_at": "2026-12-26T17:55:45.889061+00:00",
   "composite": {
     "status": "Mild Watch",
     "watches": 1,
@@ -1764,6 +1764,24 @@
   },
   "headlines": [
     {
+      "headline": "Brazil\u2019s Lula to return to Davos after 20 years, push for multilateralism",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/economy-news/brazils-lula-to-return-to-davos-after-20-years-push-for-multilateralism-5104162",
+      "published_at": "2026-12-26T17:30:23+00:00"
+    },
+    {
+      "headline": "Russian LNG tankers race to reach EU ports ahead of Jan. 1 ban, Bloomberg reports",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/commodities-news/russian-lng-tankers-race-to-reach-eu-ports-ahead-of-jan-1-ban-bloomberg-reports-5104159",
+      "published_at": "2026-12-26T16:04:27+00:00"
+    },
+    {
+      "headline": "Is Wall Street too bullish for 2027?",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/economy-news/is-wall-street-too-bullish-for-2027-5104157",
+      "published_at": "2026-12-26T15:51:21+00:00"
+    },
+    {
       "headline": "KPMG approves funding package for Australian business amid audit scandal",
       "source": "Investing.com",
       "link": "https://www.investing.com/news/stock-market-news/kpmg-approves-funding-package-for-australian-business-amid-audit-scandal-5104150",
@@ -1804,24 +1822,6 @@
       "source": "Investing.com",
       "link": "https://www.investing.com/news/commodities-news/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say-5104074",
       "published_at": "2026-12-25T17:18:43+00:00"
-    },
-    {
-      "headline": "Bo International Strengthens Essential Oil Production Portfolio For International Businesses",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/press-releases/bo-international-strengthens-essential-oil-production-portfolio-for-international-businesses-5104108",
-      "published_at": "2026-12-25T17:06:19+00:00"
-    },
-    {
-      "headline": "Hackers stole payment data in cyber incident at Italy\u2019s Nexi, company blog says",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/stock-market-news/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says-5104107",
-      "published_at": "2026-12-25T16:36:23+00:00"
-    },
-    {
-      "headline": "Projectile strikes tanker off Saudi Arabia\u2019s Al Jubail, UKMTO says",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/economy-news/projectile-strikes-tanker-off-saudi-arabias-al-jubail-ukmto-says-5104104",
-      "published_at": "2026-12-25T16:34:02+00:00"
     }
   ],
   "v2": {
