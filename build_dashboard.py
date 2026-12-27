@@ -574,6 +574,12 @@ HTML_TEMPLATE = """<!doctype html>
   .trend-table th { text-align: left; color: var(--muted); font-weight: 500; padding: 6px 8px; border-bottom: 1px solid var(--border); }
   .trend-table td { padding: 6px 8px; border-bottom: 1px solid var(--border); }
   .trend-table tr:last-child td { border-bottom: none; }
+  .trend-chart-title { color: var(--muted); font-size: 0.8rem; margin-bottom: 6px; }
+  .trend-key { margin-top: 16px; border-top: 1px solid var(--border); padding-top: 12px; max-width: 820px; }
+  .trend-key-title { font-size: 0.85rem; font-weight: 600; margin-bottom: 6px; }
+  .trend-key ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 0.8rem; line-height: 1.45; }
+  .trend-key li { margin-bottom: 4px; }
+  .trend-key b { color: var(--text); font-weight: 600; }
   .trend-toggles { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
   .trend-toggle {
     background: transparent;
@@ -754,26 +760,26 @@ function axisTickCallback(value) {
   return formatChartAxisLabel(label, value, this.chart.data.labels);
 }
 
-const chartDefaults = {
-  type: "line",
-  options: {
-    responsive: true,
-    plugins: { legend: { display: false } },
-    scales: {
-      x: { ticks: { color: "#8b949e", callback: axisTickCallback }, grid: { color: "#2a313c" } },
-      y: { ticks: { color: "#8b949e" }, grid: { color: "#2a313c" } },
-    },
-  },
-};
+// Axis titles: every chart says what its y-axis measures and what the x-axis is.
+function axisTitle(text) {
+  return { display: !!text, text: text || "", color: "#8b949e", font: { size: 11 } };
+}
+function chartScales(axes = {}, tickCallback = axisTickCallback) {
+  return {
+    x: { title: axisTitle(axes.x || "Date"), ticks: { color: "#8b949e", callback: tickCallback }, grid: { color: "#2a313c" } },
+    y: { title: axisTitle(axes.y), beginAtZero: !!axes.zero, ticks: { color: "#8b949e", precision: axes.integer ? 0 : undefined }, grid: { color: "#2a313c" } },
+  };
+}
 
-function renderLineChart(canvasId, history, labelKey, valueKey, color) {
+function renderLineChart(canvasId, history, labelKey, valueKey, color, axes) {
   const canvas = document.getElementById(canvasId);
   if (!history || history.length === 0) {
     canvas.parentElement.innerHTML += '<div class="no-data">No data available</div>';
     return;
   }
   new Chart(canvas, {
-    ...chartDefaults,
+    type: "line",
+    options: { responsive: true, plugins: { legend: { display: false } }, scales: chartScales(axes) },
     data: {
       labels: history.map(r => r[labelKey]),
       datasets: [{
@@ -788,7 +794,7 @@ function renderLineChart(canvasId, history, labelKey, valueKey, color) {
   });
 }
 
-function renderMultiLineChart(canvasId, history, labelKey, series) {
+function renderMultiLineChart(canvasId, history, labelKey, series, axes) {
   const canvas = document.getElementById(canvasId);
   if (!history || history.length === 0) {
     canvas.parentElement.innerHTML += '<div class="no-data">No data available</div>';
@@ -811,25 +817,22 @@ function renderMultiLineChart(canvasId, history, labelKey, series) {
     options: {
       responsive: true,
       plugins: { legend: { display: true, labels: { color: "#e6edf3" } } },
-      scales: {
-        x: { ticks: { color: "#8b949e", callback: axisTickCallback }, grid: { color: "#2a313c" } },
-        y: { ticks: { color: "#8b949e" }, grid: { color: "#2a313c" } },
-      },
+      scales: chartScales(axes),
     },
   });
 }
 
-renderLineChart("chart-t10y2y", DATA.indicators.t10y2y.history, "date", "value", "#58a6ff");
-renderLineChart("chart-hy", DATA.indicators.hy.history, "date", "value", "#d2a8ff");
-renderLineChart("chart-vix", DATA.indicators.vix.history, "date", "value", "#ffa657");
-renderLineChart("chart-intraday", DATA.vix_intraday.series, "timestamp", "value", "#7ee787");
+renderLineChart("chart-t10y2y", DATA.indicators.t10y2y.history, "date", "value", "#58a6ff", { y: "Spread (percentage points)" });
+renderLineChart("chart-hy", DATA.indicators.hy.history, "date", "value", "#d2a8ff", { y: "Spread (%)" });
+renderLineChart("chart-vix", DATA.indicators.vix.history, "date", "value", "#ffa657", { y: "VIX level" });
+renderLineChart("chart-intraday", DATA.vix_intraday.series, "timestamp", "value", "#7ee787", { y: "VIX level", x: "Time" });
 renderMultiLineChart("chart-vixterm", DATA.indicators.vix_term.history, "date", [
   { name: "VIX9D", key: "vix9d", color: "#f85149" },
   { name: "VIX", key: "vix", color: "#ffa657" },
   { name: "VIX3M", key: "vix3m", color: "#7ee787" },
-]);
-renderLineChart("chart-dxy", DATA.indicators.dxy.history, "date", "value", "#58a6ff");
-renderLineChart("chart-gold", DATA.indicators.gold.history, "date", "value", "#e3b341");
+], { y: "Index level" });
+renderLineChart("chart-dxy", DATA.indicators.dxy.history, "date", "value", "#58a6ff", { y: "Index level" });
+renderLineChart("chart-gold", DATA.indicators.gold.history, "date", "value", "#e3b341", { y: "US$ per ounce" });
 
 // ---------------------------------------------------------------------------
 // v2: trend of trends + themed signal groups
@@ -925,10 +928,17 @@ function renderTrend() {
       ${status ? `<span class="pill status-${status}">${status}</span>` : ""}
       <div class="trend-headline">${trendHeadline(now, before, scope)}</div>
       <div class="trend-layout">
-        <div><canvas id="chart-breadth" height="200"></canvas></div>
+        <div>
+          <div class="trend-chart-title">How many signals are deteriorating vs improving, day by day</div>
+          <canvas id="chart-breadth" height="200"></canvas>
+        </div>
         <div style="overflow-x: auto;">
           <table class="trend-table">
-            <thead><tr><th>Signal</th><th>Direction</th><th>Score</th><th>Pace</th><th>Stress pctl</th></tr></thead>
+            <thead><tr><th>Signal</th>
+              <th title="Which way it moved over the past 20 trading days">Direction</th>
+              <th title="Size of that move vs its typical monthly move; + is toward stress">Score</th>
+              <th title="Is the move speeding up or slowing vs 2 weeks ago">Pace</th>
+              <th title="Where today's level sits in its past-year range; 100 = most stressed">Stress pctl</th></tr></thead>
             <tbody>${rows}</tbody>
           </table>
         </div>
@@ -941,9 +951,24 @@ function renderTrend() {
       <button class="trend-toggle trend-toggle-all" data-group="__all">${allOn ? "Clear all" : "Select all"}</button>
     </div>
     ${typeof body === "string" ? body : body.html}
-    <div class="trend-method" style="margin-top: 14px;">${t.method} Score: + means worsening, in standard deviations.
-      Stress percentile: where today's level sits in the past year (100 = most stressed).
-      Counts on each group button show deteriorating out of scored signals in that group.</div>`;
+    <div class="trend-key">
+      <div class="trend-key-title">How to read this</div>
+      <ul>
+        <li><b>Chart:</b> each day over roughly the past six months (x-axis), the number of selected signals
+          that were deteriorating (red) or improving (green) (y-axis). A rising red line means stress is
+          spreading across more signals; the rest were steady or didn't have enough history yet.</li>
+        <li><b>Direction:</b> compares each signal's move over the past 20 trading days (about a month) with its
+          typical monthly move over the past year. Deteriorating means it moved toward stress by more than half a
+          typical move; improving means the same toward calm; steady is anything smaller.</li>
+        <li><b>Score:</b> the size of that move in "typical moves". +1.0 is a normal-sized month toward stress,
+          +2.0 twice that; negative numbers are moves toward calm.</li>
+        <li><b>Pace:</b> whether the move is getting bigger (faster) or smaller (slower) than two weeks ago.</li>
+        <li><b>Stress pctl:</b> where today's level sits in its past-year range. 100 is the most stressed reading
+          of the year, 0 the calmest. This is about level, while Direction is about the recent move.</li>
+        <li><b>Group buttons:</b> deteriorating out of scored signals in that group. <b>Status:</b> Watch when 30%
+          or more of the selected signals are deteriorating, Alert at 50%.</li>
+      </ul>
+    </div>`;
 
   if (trendChart) { trendChart.destroy(); trendChart = null; }
   if (typeof body !== "string") {
@@ -961,10 +986,7 @@ function renderTrend() {
         responsive: true,
         animation: false,
         plugins: { legend: { display: true, labels: { color: "#e6edf3" } } },
-        scales: {
-          x: { ticks: { color: "#8b949e", callback: axisTickCallback }, grid: { color: "#2a313c" } },
-          y: { beginAtZero: true, ticks: { color: "#8b949e", precision: 0 }, grid: { color: "#2a313c" } },
-        },
+        scales: chartScales({ y: "Number of signals", x: "Trading day (past ~6 months)", zero: true, integer: true }),
       },
     });
   }
@@ -1007,7 +1029,7 @@ function renderV2Card(c) {
   </div>`;
 }
 
-function renderBarChart(canvasId, rows, labelKey, valueKey) {
+function renderBarChart(canvasId, rows, labelKey, valueKey, axes) {
   const canvas = document.getElementById(canvasId);
   if (!rows || rows.length === 0) {
     canvas.parentElement.innerHTML += '<div class="no-data">No data available</div>';
@@ -1025,13 +1047,28 @@ function renderBarChart(canvasId, rows, labelKey, valueKey) {
     options: {
       responsive: true,
       plugins: { legend: { display: false } },
-      scales: {
-        x: { ticks: { color: "#8b949e" }, grid: { color: "#2a313c" } },
-        y: { ticks: { color: "#8b949e" }, grid: { color: "#2a313c" } },
-      },
+      scales: chartScales(axes, function (value) { return this.getLabelForValue(value); }),
     },
   });
 }
+
+// y-axis title for each new card's chart
+const V2_Y_AXIS = {
+  t10y3m: "Spread (percentage points)",
+  ccc: "Spread (bps)",
+  claims: "Claims (thousands)",
+  spx_200d: "% above (+) / below (−) 200-day avg",
+  breadth: "RSP ÷ SPY price ratio",
+  sofr_effr: "Overnight rate (%)",
+  sofr_tbill: "SOFR minus bill (bps)",
+  sofr_turn: "SOFR jump vs prior 5 days (bps)",
+  move: "MOVE level",
+  rv_spx: "Annualized volatility (%)",
+  rv_ust: "Annualized volatility (bps)",
+  rv_dxy: "Annualized volatility (%)",
+  spy_volume: "× normal volume (1.0 = normal)",
+  zn_volume: "× normal volume (1.0 = normal)",
+};
 
 function renderGroups() {
   const container = document.getElementById("v2-groups");
@@ -1053,13 +1090,15 @@ function renderGroups() {
   }).join("");
 
   pending.forEach(({ id, card }, i) => {
+    const axes = { y: V2_Y_AXIS[card.key] };
+    if (card.key === "claims") axes.x = "Week";
     if (card.key === "sofr_turn") {
-      renderBarChart(id, card.turns, "date", "spike_bps");
+      renderBarChart(id, card.turns, "date", "spike_bps", { y: axes.y, x: "Month-end" });
     } else if (card.chart && card.chart.type === "multi") {
       renderMultiLineChart(id, card.chart.history, "date",
-        card.chart.series.map((s, j) => ({ ...s, color: PALETTE[j % PALETTE.length] })));
+        card.chart.series.map((s, j) => ({ ...s, color: PALETTE[j % PALETTE.length] })), axes);
     } else if (card.chart) {
-      renderLineChart(id, card.chart.history, "date", "value", PALETTE[i % PALETTE.length]);
+      renderLineChart(id, card.chart.history, "date", "value", PALETTE[i % PALETTE.length], axes);
     }
   });
 
