@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T18:21:45.900575+00:00",
+  "generated_at": "2026-12-27T22:26:06.762330+00:00",
   "composite": {
     "status": "Mild Watch",
     "watches": 1,
@@ -1764,6 +1764,24 @@
   },
   "headlines": [
     {
+      "headline": "Trump says he won\u2019t sign China chip bill but will let it become law",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5104214",
+      "published_at": "2026-12-27T22:16:04+00:00"
+    },
+    {
+      "headline": "Google rolls out Gemini safeguards to curb cryptography risks",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/stock-market-news/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks-5104213",
+      "published_at": "2026-12-27T21:42:39+00:00"
+    },
+    {
+      "headline": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104211",
+      "published_at": "2026-12-27T21:20:04+00:00"
+    },
+    {
       "headline": "BofA lists 5 market opportunities as U.S. demographic shifts accelerate",
       "source": "Investing.com",
       "link": "https://www.investing.com/news/stock-market-news/bofa-lists-5-market-opportunities-as-us-demographic-shifts-accelerate-5104206",
@@ -1804,24 +1822,6 @@
       "source": "MarketWatch",
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3e9a5c93-75e2-427b-b6df-85b7dc02d536&mod=mw_rss_bulletins",
       "published_at": "2026-12-27T13:18:10+00:00"
-    },
-    {
-      "headline": "Brazil\u2019s Lula to return to Davos after 20 years, push for multilateralism",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/economy-news/brazils-lula-to-return-to-davos-after-20-years-push-for-multilateralism-5104162",
-      "published_at": "2026-12-26T17:30:23+00:00"
-    },
-    {
-      "headline": "Russian LNG tankers race to reach EU ports ahead of Jan. 1 ban, Bloomberg reports",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/commodities-news/russian-lng-tankers-race-to-reach-eu-ports-ahead-of-jan-1-ban-bloomberg-reports-5104159",
-      "published_at": "2026-12-26T16:04:27+00:00"
-    },
-    {
-      "headline": "Is Wall Street too bullish for 2027?",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/economy-news/is-wall-street-too-bullish-for-2027-5104157",
-      "published_at": "2026-12-26T15:51:21+00:00"
     }
   ],
   "v2": {
