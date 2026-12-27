@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T17:55:45.889061+00:00",
+  "generated_at": "2026-12-27T18:21:45.900575+00:00",
   "composite": {
     "status": "Mild Watch",
     "watches": 1,
@@ -1463,8 +1463,8 @@
     "gold": {
       "label": "Gold (GC=F)",
       "latest_date": "2026-12-24",
-      "latest_value": 3646.699951171875,
-      "pct_change_20d": 0.19507235204760567,
+      "latest_value": 3651.5,
+      "pct_change_20d": 0.3269563145526081,
       "unit": "$",
       "status": "Calm",
       "thresholds": "Based on 20-day move: Calm <6% \u00b7 Watch 6\u201312% \u00b7 Alert >12%",
@@ -1727,7 +1727,7 @@
         },
         {
           "date": "2026-12-24",
-          "value": 3646.699951171875
+          "value": 3651.5
         }
       ]
     }
@@ -1764,6 +1764,48 @@
   },
   "headlines": [
     {
+      "headline": "BofA lists 5 market opportunities as U.S. demographic shifts accelerate",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/stock-market-news/bofa-lists-5-market-opportunities-as-us-demographic-shifts-accelerate-5104206",
+      "published_at": "2026-12-27T17:34:52+00:00"
+    },
+    {
+      "headline": "Israel\u2019s central bank governor to step down early in March after eight years",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/economy-news/israels-central-bank-governor-amir-yaron-announces-his-resignation-5104196",
+      "published_at": "2026-12-27T16:48:17+00:00"
+    },
+    {
+      "headline": "Why Piper Sandler thinks a surprise housing rebound could play out in 2027",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/stock-market-news/why-piper-sandler-thinks-a-surprise-housing-rebound-could-play-out-in-2027-5104204",
+      "published_at": "2026-12-27T16:35:15+00:00"
+    },
+    {
+      "headline": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/commodities-news/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander-5104191",
+      "published_at": "2026-12-27T16:30:23+00:00"
+    },
+    {
+      "headline": "One session in, and Wall Street is already anxious about its \u2018Santa Claus rally\u2019",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cbe37581-1f04-4acb-9cc1-1b84faac1226&mod=mw_rss_bulletins",
+      "published_at": "2026-12-27T14:57:43+00:00"
+    },
+    {
+      "headline": "Economic calendar: New Year\u2019s Eve brings jobless-claims data",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b128a44a-18a1-47bf-a167-9d622d525edc&mod=mw_rss_bulletins",
+      "published_at": "2026-12-27T13:56:01+00:00"
+    },
+    {
+      "headline": "What you should be worrying about instead of a stock-market-wide crash",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3e9a5c93-75e2-427b-b6df-85b7dc02d536&mod=mw_rss_bulletins",
+      "published_at": "2026-12-27T13:18:10+00:00"
+    },
+    {
       "headline": "Brazil\u2019s Lula to return to Davos after 20 years, push for multilateralism",
       "source": "Investing.com",
       "link": "https://www.investing.com/news/economy-news/brazils-lula-to-return-to-davos-after-20-years-push-for-multilateralism-5104162",
@@ -1780,48 +1822,6 @@
       "source": "Investing.com",
       "link": "https://www.investing.com/news/economy-news/is-wall-street-too-bullish-for-2027-5104157",
       "published_at": "2026-12-26T15:51:21+00:00"
-    },
-    {
-      "headline": "KPMG approves funding package for Australian business amid audit scandal",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/stock-market-news/kpmg-approves-funding-package-for-australian-business-amid-audit-scandal-5104150",
-      "published_at": "2026-12-26T14:18:19+00:00"
-    },
-    {
-      "headline": "The S&P 500\u2019s earnings growth runs through Nvidia and Micron \u2014 for now",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2cf991b2-4d18-42b1-87e6-9d9d0d5c4bb0&mod=mw_rss_bulletins",
-      "published_at": "2026-12-26T13:59:31+00:00"
-    },
-    {
-      "headline": "Iraq militia warns residents near US embassy to move away, security tightened in Baghdad",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away-5104146",
-      "published_at": "2026-12-26T13:54:25+00:00"
-    },
-    {
-      "headline": "Buffett's children remain in control at Berkshire... for now",
-      "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
-      "published_at": "2026-12-26T13:52:10+00:00"
-    },
-    {
-      "headline": "US fire truck maker struggles to clear backlog despite expansion",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/economic-indicators/us-fire-truck-maker-struggles-to-clear-backlog-despite-expansion-5104142",
-      "published_at": "2026-12-26T13:48:43+00:00"
-    },
-    {
-      "headline": "Seven killed in strike on school in Yemen\u2019s Taiz, medical sources say",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/commodities-news/seven-killed-in-strike-on-school-in-yemens-taiz-medical-sources-say-5104148",
-      "published_at": "2026-12-26T13:18:04+00:00"
-    },
-    {
-      "headline": "US military says no major long-range attacks reported during Ukraine ceasefire",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/commodities-news/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say-5104074",
-      "published_at": "2026-12-25T17:18:43+00:00"
     }
   ],
   "v2": {
@@ -6701,13 +6701,13 @@
             "group": "activity",
             "label": "10Y Treasury Futures Volume vs Normal",
             "latest_date": "2026-12-24",
-            "latest_value": 0.4759,
+            "latest_value": 0.4116,
             "unit": "x",
             "about": "Volume in the front 10-year note future (ZN). Dips briefly around the quarterly contract roll, when trading moves to the next contract.",
             "subtitle": "This week's average daily volume vs a normal week over the past year.",
             "status": "Calm",
-            "value_text": "0.48x",
-            "detail": "Latest day 1.1M contracts",
+            "value_text": "0.41x",
+            "detail": "Latest day 0.5M contracts",
             "thresholds": "5-day avg vs 1-year median \u00b7 Calm <1.25x \u00b7 Watch 1.25\u20131.75x \u00b7 Alert >1.75x",
             "chart": {
               "type": "line",
@@ -7070,7 +7070,7 @@
                 },
                 {
                   "date": "2026-12-24",
-                  "value": 0.4759
+                  "value": 0.4116
                 }
               ]
             }
@@ -7248,10 +7248,10 @@
           "label": "10Y Treasury Futures Volume vs Normal",
           "group": "activity",
           "state": "improving",
-          "score": -1.95,
+          "score": -2.01,
           "score_2w_ago": -1.36,
           "pace": "faster",
-          "stress_percentile": 23.0,
+          "stress_percentile": 22.0,
           "as_of": "2026-12-24"
         },
         {
