@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T22:26:06.762330+00:00",
+  "generated_at": "2026-12-28T23:12:30.466337+00:00",
   "composite": {
     "status": "Mild Watch",
     "watches": 1,
@@ -10,16 +10,12 @@
   "indicators": {
     "t10y2y": {
       "label": "10Y-2Y Treasury Spread",
-      "latest_date": "2026-12-24",
+      "latest_date": "2026-12-28",
       "latest_value": 0.19,
       "unit": "pp",
       "status": "Watch",
       "thresholds": "Calm >0.25 \u00b7 Watch 0\u20130.25 \u00b7 Alert <0",
       "history": [
-        {
-          "date": "2026-09-28",
-          "value": 0.32
-        },
         {
           "date": "2026-09-29",
           "value": 0.37
@@ -259,22 +255,22 @@
         {
           "date": "2026-12-24",
           "value": 0.19
+        },
+        {
+          "date": "2026-12-28",
+          "value": 0.19
         }
       ]
     },
     "hy": {
       "label": "ICE BofA High Yield Spread",
-      "latest_date": "2026-12-23",
-      "latest_value": 3.55,
-      "latest_value_bps": 355.0,
+      "latest_date": "2026-12-24",
+      "latest_value": 3.53,
+      "latest_value_bps": 353.0,
       "unit": "pp",
       "status": "Calm",
       "thresholds": "Calm <400bps \u00b7 Watch 400\u2013500bps \u00b7 Alert >500bps",
       "history": [
-        {
-          "date": "2026-09-28",
-          "value": 3.02
-        },
         {
           "date": "2026-09-29",
           "value": 3.08
@@ -522,21 +518,21 @@
         {
           "date": "2026-12-23",
           "value": 3.55
+        },
+        {
+          "date": "2026-12-24",
+          "value": 3.53
         }
       ]
     },
     "vix": {
       "label": "VIX (Close)",
-      "latest_date": "2026-12-24",
-      "latest_value": 14.819999694824219,
+      "latest_date": "2026-12-28",
+      "latest_value": 15.430000305175781,
       "unit": "",
-      "status": "Calm",
+      "status": "Normal",
       "thresholds": "Calm <15 \u00b7 Normal 15\u201320 \u00b7 Elevated 20\u201325 \u00b7 High >25",
       "history": [
-        {
-          "date": "2026-09-28",
-          "value": 16.06999969482422
-        },
         {
           "date": "2026-09-29",
           "value": 16.040000915527344
@@ -788,27 +784,25 @@
         {
           "date": "2026-12-24",
           "value": 14.819999694824219
+        },
+        {
+          "date": "2026-12-28",
+          "value": 15.430000305175781
         }
       ]
     },
     "vix_term": {
       "label": "VIX Term Structure (VIX3M \u2212 VIX9D)",
       "subtitle": "Longer-dated minus near-term VIX; below zero means fear is concentrated in the next few days.",
-      "latest_date": "2026-12-24",
-      "vix9d": 11.71,
-      "vix": 14.82,
-      "vix3m": 18.71,
-      "spread": 7.0,
+      "latest_date": "2026-12-28",
+      "vix9d": 13.37,
+      "vix": null,
+      "vix3m": 18.25,
+      "spread": 4.880000000000001,
       "unit": "",
       "status": "Calm",
       "thresholds": "Calm: spread \u22652 (contango) \u00b7 Watch 0\u20132 (flattening) \u00b7 Alert <0 (inverted)",
       "history": [
-        {
-          "date": "2026-09-28",
-          "vix9d": 14.39,
-          "vix": 16.07,
-          "vix3m": 18.23
-        },
         {
           "date": "2026-09-29",
           "vix9d": 14.21,
@@ -1186,22 +1180,24 @@
           "vix9d": 11.71,
           "vix": 14.82,
           "vix3m": 18.71
+        },
+        {
+          "date": "2026-12-28",
+          "vix9d": 13.37,
+          "vix": null,
+          "vix3m": 18.25
         }
       ]
     },
     "dxy": {
       "label": "US Dollar Index (DXY)",
-      "latest_date": "2026-12-24",
-      "latest_value": 106.05999755859375,
-      "pct_change_20d": 1.9709598887213111,
+      "latest_date": "2026-12-28",
+      "latest_value": 106.427001953125,
+      "pct_change_20d": 1.9513388019796813,
       "unit": "",
       "status": "Calm",
       "thresholds": "Based on 20-day move: Calm <2% \u00b7 Watch 2\u20134% \u00b7 Alert >4%",
       "history": [
-        {
-          "date": "2026-09-28",
-          "value": 101.19999694824219
-        },
         {
           "date": "2026-09-29",
           "value": 101.37000274658203
@@ -1457,22 +1453,22 @@
         {
           "date": "2026-12-24",
           "value": 106.05999755859375
+        },
+        {
+          "date": "2026-12-28",
+          "value": 106.427001953125
         }
       ]
     },
     "gold": {
       "label": "Gold (GC=F)",
-      "latest_date": "2026-12-24",
-      "latest_value": 3651.5,
-      "pct_change_20d": 0.3269563145526081,
+      "latest_date": "2026-12-28",
+      "latest_value": 3607.300048828125,
+      "pct_change_20d": -1.595831720791786,
       "unit": "$",
       "status": "Calm",
       "thresholds": "Based on 20-day move: Calm <6% \u00b7 Watch 6\u201312% \u00b7 Alert >12%",
       "history": [
-        {
-          "date": "2026-09-28",
-          "value": 4168.39990234375
-        },
         {
           "date": "2026-09-29",
           "value": 4179.7001953125
@@ -1727,7 +1723,11 @@
         },
         {
           "date": "2026-12-24",
-          "value": 3651.5
+          "value": 3646.699951171875
+        },
+        {
+          "date": "2026-12-28",
+          "value": 3607.300048828125
         }
       ]
     }
@@ -1764,6 +1764,54 @@
   },
   "headlines": [
     {
+      "headline": "Southland Holdings assigns litigation proceeds to Zurich in settlement agreement",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/sec-filings/southland-holdings-assigns-litigation-proceeds-to-zurich-in-settlement-agreement-93CH-5105393",
+      "published_at": "2026-12-28T23:02:12+00:00"
+    },
+    {
+      "headline": "Box chief operating officer sells $244,324 in company stock",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/insider-trading-news/box-chief-operating-officer-sells-244324-in-company-stock-93CH-5105392",
+      "published_at": "2026-12-28T23:00:53+00:00"
+    },
+    {
+      "headline": "Winklevoss Capital buys $1.48M in Gemini Space Station stock",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/insider-trading-news/winklevoss-capital-buys-148m-in-gemini-space-station-stock-93CH-5105391",
+      "published_at": "2026-12-28T23:00:51+00:00"
+    },
+    {
+      "headline": "Dollar General evp Tracey Herrmann sells $841,311 in stock",
+      "source": "Investing.com",
+      "link": "https://www.investing.com/news/insider-trading-news/dollar-general-evp-tracey-herrmann-sells-841311-in-stock-93CH-5105390",
+      "published_at": "2026-12-28T23:00:50+00:00"
+    },
+    {
+      "headline": "What student-loan borrowers should be watching in 2027",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3bc1cdec-60e9-4061-954f-9b3e479ccf50&mod=mw_rss_bulletins",
+      "published_at": "2026-12-28T22:58:27+00:00"
+    },
+    {
+      "headline": "Trump says the Fed is America\u2019s biggest enemy. Why he can\u2019t stop rate hikes.",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=9844f27c-c560-4d05-acee-2939ac35cb78&mod=mw_rss_bulletins",
+      "published_at": "2026-12-28T21:35:34+00:00"
+    },
+    {
+      "headline": "Dow, S&P 500 and Nasdaq end lower as bill to curb chip exports hurts tech stocks",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e6250942-67b5-46e0-963d-f95ea32272fe&mod=mw_rss_bulletins",
+      "published_at": "2026-12-28T21:01:58+00:00"
+    },
+    {
+      "headline": "Dow flat, Nasdaq and S&P 500 down in final hour after U.S. strikes Cuba \u2014 live",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=deedd363-7c35-4fd1-ae7f-508d5e0aa9bf&mod=mw_rss_bulletins",
+      "published_at": "2026-12-28T20:07:40+00:00"
+    },
+    {
       "headline": "Trump says he won\u2019t sign China chip bill but will let it become law",
       "source": "Investing.com",
       "link": "https://www.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5104214",
@@ -1774,54 +1822,6 @@
       "source": "Investing.com",
       "link": "https://www.investing.com/news/stock-market-news/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks-5104213",
       "published_at": "2026-12-27T21:42:39+00:00"
-    },
-    {
-      "headline": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104211",
-      "published_at": "2026-12-27T21:20:04+00:00"
-    },
-    {
-      "headline": "BofA lists 5 market opportunities as U.S. demographic shifts accelerate",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/stock-market-news/bofa-lists-5-market-opportunities-as-us-demographic-shifts-accelerate-5104206",
-      "published_at": "2026-12-27T17:34:52+00:00"
-    },
-    {
-      "headline": "Israel\u2019s central bank governor to step down early in March after eight years",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/economy-news/israels-central-bank-governor-amir-yaron-announces-his-resignation-5104196",
-      "published_at": "2026-12-27T16:48:17+00:00"
-    },
-    {
-      "headline": "Why Piper Sandler thinks a surprise housing rebound could play out in 2027",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/stock-market-news/why-piper-sandler-thinks-a-surprise-housing-rebound-could-play-out-in-2027-5104204",
-      "published_at": "2026-12-27T16:35:15+00:00"
-    },
-    {
-      "headline": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
-      "source": "Investing.com",
-      "link": "https://www.investing.com/news/commodities-news/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander-5104191",
-      "published_at": "2026-12-27T16:30:23+00:00"
-    },
-    {
-      "headline": "One session in, and Wall Street is already anxious about its \u2018Santa Claus rally\u2019",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cbe37581-1f04-4acb-9cc1-1b84faac1226&mod=mw_rss_bulletins",
-      "published_at": "2026-12-27T14:57:43+00:00"
-    },
-    {
-      "headline": "Economic calendar: New Year\u2019s Eve brings jobless-claims data",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b128a44a-18a1-47bf-a167-9d622d525edc&mod=mw_rss_bulletins",
-      "published_at": "2026-12-27T13:56:01+00:00"
-    },
-    {
-      "headline": "What you should be worrying about instead of a stock-market-wide crash",
-      "source": "MarketWatch",
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3e9a5c93-75e2-427b-b6df-85b7dc02d536&mod=mw_rss_bulletins",
-      "published_at": "2026-12-27T13:18:10+00:00"
     }
   ],
   "v2": {
@@ -1834,22 +1834,18 @@
             "key": "t10y3m",
             "group": "recession",
             "label": "10Y-3M Treasury Spread",
-            "latest_date": "2026-12-24",
-            "latest_value": 0.58,
+            "latest_date": "2026-12-28",
+            "latest_value": 0.54,
             "unit": "pp",
             "about": "The Fed's preferred recession gauge. When 3-month bills pay more than 10-year notes, markets expect rate cuts ahead because growth is slowing.",
             "subtitle": null,
             "status": "Calm",
-            "value_text": "0.58",
+            "value_text": "0.54",
             "detail": null,
             "thresholds": "Calm >0.25 \u00b7 Watch 0\u20130.25 \u00b7 Alert <0 (inverted)",
             "chart": {
               "type": "line",
               "history": [
-                {
-                  "date": "2026-08-17",
-                  "value": 0.85
-                },
                 {
                   "date": "2026-08-18",
                   "value": 0.85
@@ -2205,6 +2201,10 @@
                 {
                   "date": "2026-12-24",
                   "value": 0.58
+                },
+                {
+                  "date": "2026-12-28",
+                  "value": 0.54
                 }
               ]
             }
@@ -2213,22 +2213,18 @@
             "key": "ccc",
             "group": "recession",
             "label": "CCC Credit Spread",
-            "latest_date": "2026-12-23",
-            "latest_value": 1332.0,
+            "latest_date": "2026-12-24",
+            "latest_value": 1336.0,
             "unit": "bps",
             "about": "Extra yield on the weakest junk bonds. These borrowers feel tighter money first, so this spread usually widens before the broad high-yield one.",
             "subtitle": "Extra yield investors demand to hold the riskiest junk bonds.",
             "status": "Alert",
-            "value_text": "1332 bps",
+            "value_text": "1336 bps",
             "detail": null,
             "thresholds": "Calm <1000bps \u00b7 Watch 1000\u20131300bps \u00b7 Alert >1300bps",
             "chart": {
               "type": "line",
               "history": [
-                {
-                  "date": "2026-08-20",
-                  "value": 1035.0
-                },
                 {
                   "date": "2026-08-21",
                   "value": 1037.0
@@ -2584,6 +2580,10 @@
                 {
                   "date": "2026-12-23",
                   "value": 1332.0
+                },
+                {
+                  "date": "2026-12-24",
+                  "value": 1336.0
                 }
               ]
             }
@@ -2891,22 +2891,18 @@
             "key": "spx_200d",
             "group": "equity",
             "label": "S&P 500 vs 200-day Average",
-            "latest_date": "2026-12-24",
-            "latest_value": 0.5358,
+            "latest_date": "2026-12-28",
+            "latest_value": 0.3233,
             "unit": "%",
             "about": "Where the index sits against its long-run trend line. Trading below it has marked most drawn-out sell-offs.",
             "subtitle": null,
             "status": "Watch",
-            "value_text": "+0.5%",
+            "value_text": "+0.3%",
             "detail": null,
             "thresholds": "Calm >3% above \u00b7 Watch 0\u20133% above \u00b7 Alert below the 200-day",
             "chart": {
               "type": "line",
               "history": [
-                {
-                  "date": "2026-08-19",
-                  "value": 8.7529
-                },
                 {
                   "date": "2026-08-20",
                   "value": 7.7493
@@ -3262,6 +3258,10 @@
                 {
                   "date": "2026-12-24",
                   "value": 0.5358
+                },
+                {
+                  "date": "2026-12-28",
+                  "value": 0.3233
                 }
               ]
             }
@@ -3270,22 +3270,18 @@
             "key": "breadth",
             "group": "equity",
             "label": "Equal-weight vs S&P 500 (RSP/SPY)",
-            "latest_date": "2026-12-24",
-            "latest_value": 0.2943,
+            "latest_date": "2026-12-28",
+            "latest_value": 0.2948,
             "unit": "ratio",
             "about": "Equal-weight S&P against the regular, cap-weighted one. When the equal-weight version lags, gains are coming from a handful of giant stocks, so the rally is narrow and more fragile.",
             "subtitle": "Equal-weight vs regular S&P; falling means a few giant stocks are carrying the market.",
             "status": "Calm",
-            "value_text": "+7.6% (3m)",
-            "detail": "RSP/SPY ratio 0.294",
+            "value_text": "+7.7% (3m)",
+            "detail": "RSP/SPY ratio 0.295",
             "thresholds": "3-month change in the ratio \u00b7 Calm better than \u22122% \u00b7 Watch \u22122% to \u22125% \u00b7 Alert worse than \u22125%",
             "chart": {
               "type": "line",
               "history": [
-                {
-                  "date": "2026-08-19",
-                  "value": 0.2882
-                },
                 {
                   "date": "2026-08-20",
                   "value": 0.2883
@@ -3641,6 +3637,10 @@
                 {
                   "date": "2026-12-24",
                   "value": 0.2943
+                },
+                {
+                  "date": "2026-12-28",
+                  "value": 0.2948
                 }
               ]
             }
@@ -3655,14 +3655,14 @@
             "key": "sofr_effr",
             "group": "funding",
             "label": "SOFR minus Fed Funds",
-            "latest_date": "2026-12-23",
-            "latest_value": 5.0,
+            "latest_date": "2026-12-24",
+            "latest_value": 8.0,
             "unit": "bps",
             "about": "SOFR is what it costs to borrow cash against Treasuries overnight; fed funds is unsecured bank lending. When secured cash costs more than unsecured, collateral is plentiful and cash is scarce, which pushes up repo and margin funding costs.",
             "subtitle": "Secured vs unsecured overnight cash; above zero means cash is tight relative to collateral.",
             "status": "Watch",
-            "value_text": "+5 bps",
-            "detail": "SOFR 4.19% \u00b7 Fed funds 4.14%",
+            "value_text": "+8 bps",
+            "detail": "SOFR 4.22% \u00b7 Fed funds 4.14%",
             "thresholds": "Calm <5bps \u00b7 Watch 5\u201315bps \u00b7 Alert >15bps",
             "chart": {
               "type": "multi",
@@ -3677,11 +3677,6 @@
                 }
               ],
               "history": [
-                {
-                  "date": "2026-08-14",
-                  "sofr": 3.62,
-                  "effr": 3.63
-                },
                 {
                   "date": "2026-08-17",
                   "sofr": 3.66,
@@ -4126,6 +4121,11 @@
                   "date": "2026-12-23",
                   "sofr": 4.19,
                   "effr": 4.14
+                },
+                {
+                  "date": "2026-12-24",
+                  "sofr": 4.22,
+                  "effr": 4.14
                 }
               ]
             }
@@ -4134,26 +4134,18 @@
             "key": "sofr_tbill",
             "group": "funding",
             "label": "SOFR minus 3-month T-bill",
-            "latest_date": "2026-12-22",
-            "latest_value": -17.0,
+            "latest_date": "2026-12-24",
+            "latest_value": -12.0,
             "unit": "bps",
             "about": "Overnight repo vs. the 3-month bill. A widening gap means overnight cash is getting pricier than term money, a sign of balance-sheet or reserve strain.",
             "subtitle": "Overnight repo vs the 3-month bill; a wider gap points to funding strain.",
             "status": "Calm",
-            "value_text": "-17 bps",
-            "detail": "3M bill 4.34% \u00b7 19th percentile of past year",
+            "value_text": "-12 bps",
+            "detail": "3M bill 4.34% \u00b7 31th percentile of past year",
             "thresholds": "Judged against its own past year, since the normal gap moves with Fed policy \u00b7 Calm below 80th percentile \u00b7 Watch 80\u201395th \u00b7 Alert above 95th",
             "chart": {
               "type": "line",
               "history": [
-                {
-                  "date": "2026-08-13",
-                  "value": -9.0
-                },
-                {
-                  "date": "2026-08-14",
-                  "value": -9.0
-                },
                 {
                   "date": "2026-08-17",
                   "value": -6.0
@@ -4505,6 +4497,14 @@
                 {
                   "date": "2026-12-22",
                   "value": -17.0
+                },
+                {
+                  "date": "2026-12-23",
+                  "value": -15.0
+                },
+                {
+                  "date": "2026-12-24",
+                  "value": -12.0
                 }
               ]
             }
@@ -4599,22 +4599,18 @@
             "key": "move",
             "group": "margin",
             "label": "MOVE Index",
-            "latest_date": "2026-12-24",
-            "latest_value": 82.73,
+            "latest_date": "2026-12-28",
+            "latest_value": 88.688,
             "unit": "",
             "about": "Options-implied Treasury volatility, the bond market's VIX.",
             "subtitle": "Options-implied Treasury volatility, the bond market's VIX.",
             "status": "Calm",
-            "value_text": "82.7",
+            "value_text": "88.7",
             "detail": null,
             "thresholds": "Calm <100 \u00b7 Watch 100\u2013130 \u00b7 Alert >130",
             "chart": {
               "type": "line",
               "history": [
-                {
-                  "date": "2026-08-17",
-                  "value": 75.63
-                },
                 {
                   "date": "2026-08-18",
                   "value": 74.98
@@ -4970,6 +4966,10 @@
                 {
                   "date": "2026-12-24",
                   "value": 82.73
+                },
+                {
+                  "date": "2026-12-28",
+                  "value": 88.688
                 }
               ]
             }
@@ -4978,14 +4978,14 @@
             "key": "rv_spx",
             "group": "margin",
             "label": "S&P 500 Realized Vol (20d)",
-            "latest_date": "2026-12-24",
-            "latest_value": 21.0681,
+            "latest_date": "2026-12-28",
+            "latest_value": 20.4146,
             "unit": "%",
             "about": "How much the S&P has actually moved over the past month, annualized. Clearinghouse margin models key off realized moves, so a rise here tends to come before higher initial margin. Realized above VIX means the market is moving more than options priced in.",
             "subtitle": "How much the S&P actually moved over 20 days, annualized, vs what VIX priced in.",
             "status": "Watch",
-            "value_text": "21.1%",
-            "detail": "VIX 14.8 \u00b7 realized is 6.2 above implied",
+            "value_text": "20.4%",
+            "detail": "VIX 15.4 \u00b7 realized is 5.0 above implied",
             "thresholds": "Calm <15% \u00b7 Watch 15\u201325% \u00b7 Alert >25%",
             "chart": {
               "type": "multi",
@@ -5000,11 +5000,6 @@
                 }
               ],
               "history": [
-                {
-                  "date": "2026-08-21",
-                  "realized": 13.1724,
-                  "implied": 15.13
-                },
                 {
                   "date": "2026-08-24",
                   "realized": 13.2614,
@@ -5449,6 +5444,11 @@
                   "date": "2026-12-24",
                   "realized": 21.0681,
                   "implied": 14.82
+                },
+                {
+                  "date": "2026-12-28",
+                  "realized": 20.4146,
+                  "implied": 15.43
                 }
               ]
             }
@@ -5457,14 +5457,14 @@
             "key": "rv_ust",
             "group": "margin",
             "label": "Treasury Realized Vol (10Y, 20d)",
-            "latest_date": "2026-12-24",
-            "latest_value": 77.2985,
+            "latest_date": "2026-12-28",
+            "latest_value": 71.4493,
             "unit": "bps",
             "about": "Realized volatility of the 10-year yield in basis points a year, the same units as MOVE. Drives margin on Treasury futures and rates swaps.",
             "subtitle": "Actual swings in the 10-year yield, in bps a year, the same units as MOVE.",
             "status": "Calm",
-            "value_text": "77 bps",
-            "detail": "MOVE 82.7 \u00b7 realized is 5.4 below implied",
+            "value_text": "71 bps",
+            "detail": "MOVE 88.7 \u00b7 realized is 17.2 below implied",
             "thresholds": "Calm <90bps \u00b7 Watch 90\u2013120bps \u00b7 Alert >120bps (annualized)",
             "chart": {
               "type": "multi",
@@ -5479,11 +5479,6 @@
                 }
               ],
               "history": [
-                {
-                  "date": "2026-08-19",
-                  "realized": 67.7202,
-                  "implied": 71.26
-                },
                 {
                   "date": "2026-08-20",
                   "realized": 67.4567,
@@ -5928,6 +5923,11 @@
                   "date": "2026-12-24",
                   "realized": 77.2985,
                   "implied": 82.73
+                },
+                {
+                  "date": "2026-12-28",
+                  "realized": 71.4493,
+                  "implied": 88.688
                 }
               ]
             }
@@ -5936,8 +5936,8 @@
             "key": "rv_dxy",
             "group": "margin",
             "label": "Dollar Realized Vol (20d)",
-            "latest_date": "2026-12-24",
-            "latest_value": 5.8663,
+            "latest_date": "2026-12-28",
+            "latest_value": 5.8753,
             "unit": "%",
             "about": "How much the dollar index has moved over the past month, annualized. Matters for FX margin and for the value of non-dollar collateral.",
             "subtitle": "How much the dollar index actually moved over 20 days, annualized.",
@@ -5948,10 +5948,6 @@
             "chart": {
               "type": "line",
               "history": [
-                {
-                  "date": "2026-08-19",
-                  "value": 5.1054
-                },
                 {
                   "date": "2026-08-20",
                   "value": 4.9349
@@ -6307,6 +6303,10 @@
                 {
                   "date": "2026-12-24",
                   "value": 5.8663
+                },
+                {
+                  "date": "2026-12-28",
+                  "value": 5.8753
                 }
               ]
             }
@@ -6321,22 +6321,18 @@
             "key": "spy_volume",
             "group": "activity",
             "label": "SPY Volume vs Normal",
-            "latest_date": "2026-12-24",
-            "latest_value": 0.9485,
+            "latest_date": "2026-12-28",
+            "latest_value": 0.7104,
             "unit": "x",
             "about": "Heavy equity trading means more trades to clear and settle, and more margin moving.",
             "subtitle": "This week's average daily volume vs a normal week over the past year.",
             "status": "Calm",
-            "value_text": "0.95x",
-            "detail": "Latest day 28.0M shares",
+            "value_text": "0.71x",
+            "detail": "Latest day 37.4M shares",
             "thresholds": "5-day avg vs 1-year median \u00b7 Calm <1.25x \u00b7 Watch 1.25\u20131.75x \u00b7 Alert >1.75x",
             "chart": {
               "type": "line",
               "history": [
-                {
-                  "date": "2026-08-19",
-                  "value": 0.5526
-                },
                 {
                   "date": "2026-08-20",
                   "value": 0.5838
@@ -6692,6 +6688,10 @@
                 {
                   "date": "2026-12-24",
                   "value": 0.9485
+                },
+                {
+                  "date": "2026-12-28",
+                  "value": 0.7104
                 }
               ]
             }
@@ -6700,22 +6700,18 @@
             "key": "zn_volume",
             "group": "activity",
             "label": "10Y Treasury Futures Volume vs Normal",
-            "latest_date": "2026-12-24",
-            "latest_value": 0.4116,
+            "latest_date": "2026-12-28",
+            "latest_value": 0.4759,
             "unit": "x",
             "about": "Volume in the front 10-year note future (ZN). Dips briefly around the quarterly contract roll, when trading moves to the next contract.",
             "subtitle": "This week's average daily volume vs a normal week over the past year.",
             "status": "Calm",
-            "value_text": "0.41x",
-            "detail": "Latest day 0.5M contracts",
+            "value_text": "0.48x",
+            "detail": "Latest day 0.0M contracts",
             "thresholds": "5-day avg vs 1-year median \u00b7 Calm <1.25x \u00b7 Watch 1.25\u20131.75x \u00b7 Alert >1.75x",
             "chart": {
               "type": "line",
               "history": [
-                {
-                  "date": "2026-08-19",
-                  "value": 1.2476
-                },
                 {
                   "date": "2026-08-20",
                   "value": 1.4141
@@ -7070,7 +7066,11 @@
                 },
                 {
                   "date": "2026-12-24",
-                  "value": 0.4116
+                  "value": 0.4759
+                },
+                {
+                  "date": "2026-12-28",
+                  "value": 0.4759
                 }
               ]
             }
@@ -7080,13 +7080,13 @@
     ],
     "trend_of_trends": {
       "available": true,
-      "headline": "3 of 17 signals deteriorating, down from 10 a month ago",
+      "headline": "4 of 17 signals deteriorating, down from 11 a month ago",
       "status": "Calm",
-      "as_of": "2026-12-24",
-      "deteriorating": 3,
-      "improving": 10,
+      "as_of": "2026-12-28",
+      "deteriorating": 4,
+      "improving": 8,
       "total": 17,
-      "deteriorating_month_ago": 10,
+      "deteriorating_month_ago": 11,
       "method": "Each signal's 20-trading-day change is compared with its own 20-day changes over the past year. More than 0.5 standard deviations toward stress counts as deteriorating; the same toward calm counts as improving. Pace compares today's score with 10 trading days ago. Watch when 30% of signals are deteriorating, Alert at 50%.",
       "signals": [
         {
@@ -7094,44 +7094,55 @@
           "label": "US Dollar Index",
           "group": "funding",
           "state": "deteriorating",
-          "score": 1.57,
-          "score_2w_ago": 1.82,
+          "score": 1.59,
+          "score_2w_ago": 1.54,
           "pace": "same pace",
-          "stress_percentile": 98.0,
-          "as_of": "2026-12-24"
+          "stress_percentile": 100.0,
+          "as_of": "2026-12-28"
         },
         {
-          "key": "breadth",
-          "label": "Equal-weight vs S&P 500 (RSP/SPY)",
-          "group": "equity",
+          "key": "sofr_tbill",
+          "label": "SOFR minus 3-month T-bill",
+          "group": "funding",
           "state": "deteriorating",
-          "score": 0.78,
-          "score_2w_ago": -1.04,
+          "score": 0.83,
+          "score_2w_ago": 1.36,
           "pace": "slower",
-          "stress_percentile": 17.0,
-          "as_of": "2026-12-24"
+          "stress_percentile": 32.0,
+          "as_of": "2026-12-28"
         },
         {
           "key": "t10y2y",
           "label": "10Y-2Y Treasury Spread",
           "group": "recession",
           "state": "deteriorating",
-          "score": 0.52,
+          "score": 0.63,
           "score_2w_ago": 1.0,
           "pace": "slower",
           "stress_percentile": 96.0,
-          "as_of": "2026-12-24"
+          "as_of": "2026-12-28"
         },
         {
-          "key": "sofr_tbill",
-          "label": "SOFR minus 3-month T-bill",
-          "group": "funding",
-          "state": "steady",
-          "score": 0.47,
-          "score_2w_ago": 1.61,
+          "key": "breadth",
+          "label": "Equal-weight vs S&P 500 (RSP/SPY)",
+          "group": "equity",
+          "state": "deteriorating",
+          "score": 0.58,
+          "score_2w_ago": -1.07,
           "pace": "slower",
-          "stress_percentile": 20.0,
-          "as_of": "2026-12-24"
+          "stress_percentile": 14.0,
+          "as_of": "2026-12-28"
+        },
+        {
+          "key": "t10y3m",
+          "label": "10Y-3M Treasury Spread",
+          "group": "recession",
+          "state": "steady",
+          "score": 0.3,
+          "score_2w_ago": 1.54,
+          "pace": "slower",
+          "stress_percentile": 83.0,
+          "as_of": "2026-12-28"
         },
         {
           "key": "rv_dxy",
@@ -7139,76 +7150,65 @@
           "group": "margin",
           "state": "steady",
           "score": 0.01,
-          "score_2w_ago": -0.57,
+          "score_2w_ago": -0.29,
           "pace": "slower",
           "stress_percentile": 80.0,
-          "as_of": "2026-12-24"
+          "as_of": "2026-12-28"
         },
         {
-          "key": "t10y3m",
-          "label": "10Y-3M Treasury Spread",
-          "group": "recession",
+          "key": "spx_200d",
+          "label": "S&P 500 vs 200-day Average",
+          "group": "equity",
           "state": "steady",
-          "score": -0.42,
-          "score_2w_ago": 0.63,
-          "pace": "same pace",
-          "stress_percentile": 71.0,
-          "as_of": "2026-12-24"
+          "score": -0.29,
+          "score_2w_ago": 2.03,
+          "pace": "slower",
+          "stress_percentile": 85.0,
+          "as_of": "2026-12-28"
         },
         {
           "key": "sofr_effr",
           "label": "SOFR minus Fed Funds",
           "group": "funding",
           "state": "steady",
-          "score": -0.43,
-          "score_2w_ago": 0.0,
-          "pace": "faster",
-          "stress_percentile": 89.0,
-          "as_of": "2026-12-24"
+          "score": -0.44,
+          "score_2w_ago": -0.63,
+          "pace": "same pace",
+          "stress_percentile": 96.0,
+          "as_of": "2026-12-28"
         },
         {
-          "key": "spx_200d",
-          "label": "S&P 500 vs 200-day Average",
-          "group": "equity",
-          "state": "improving",
-          "score": -0.74,
-          "score_2w_ago": 2.22,
+          "key": "move",
+          "label": "MOVE Index",
+          "group": "margin",
+          "state": "steady",
+          "score": -0.45,
+          "score_2w_ago": -0.73,
           "pace": "slower",
-          "stress_percentile": 84.0,
-          "as_of": "2026-12-24"
+          "stress_percentile": 73.0,
+          "as_of": "2026-12-28"
         },
         {
           "key": "hy",
           "label": "High Yield Spread",
           "group": "recession",
           "state": "improving",
-          "score": -0.9,
-          "score_2w_ago": 1.92,
+          "score": -0.61,
+          "score_2w_ago": 2.48,
           "pace": "slower",
-          "stress_percentile": 93.0,
-          "as_of": "2026-12-24"
+          "stress_percentile": 92.0,
+          "as_of": "2026-12-28"
         },
         {
-          "key": "move",
-          "label": "MOVE Index",
-          "group": "margin",
-          "state": "improving",
-          "score": -1.01,
-          "score_2w_ago": -0.43,
-          "pace": "faster",
-          "stress_percentile": 66.0,
-          "as_of": "2026-12-24"
-        },
-        {
-          "key": "rv_ust",
-          "label": "Treasury Realized Vol (10Y, 20d)",
-          "group": "margin",
+          "key": "ccc",
+          "label": "CCC Credit Spread",
+          "group": "recession",
           "state": "improving",
           "score": -1.17,
-          "score_2w_ago": -0.5,
-          "pace": "faster",
-          "stress_percentile": 65.0,
-          "as_of": "2026-12-24"
+          "score_2w_ago": 1.07,
+          "pace": "same pace",
+          "stress_percentile": 89.0,
+          "as_of": "2026-12-28"
         },
         {
           "key": "claims",
@@ -7219,62 +7219,62 @@
           "score_2w_ago": -0.38,
           "pace": "faster",
           "stress_percentile": 2.0,
-          "as_of": "2026-12-24"
-        },
-        {
-          "key": "ccc",
-          "label": "CCC Credit Spread",
-          "group": "recession",
-          "state": "improving",
-          "score": -1.37,
-          "score_2w_ago": 0.82,
-          "pace": "faster",
-          "stress_percentile": 89.0,
-          "as_of": "2026-12-24"
-        },
-        {
-          "key": "rv_spx",
-          "label": "S&P 500 Realized Vol (20d)",
-          "group": "margin",
-          "state": "improving",
-          "score": -1.66,
-          "score_2w_ago": 0.84,
-          "pace": "faster",
-          "stress_percentile": 88.0,
-          "as_of": "2026-12-24"
+          "as_of": "2026-12-28"
         },
         {
           "key": "zn_volume",
           "label": "10Y Treasury Futures Volume vs Normal",
           "group": "activity",
           "state": "improving",
-          "score": -2.01,
-          "score_2w_ago": -1.36,
+          "score": -1.66,
+          "score_2w_ago": -1.22,
           "pace": "faster",
-          "stress_percentile": 22.0,
-          "as_of": "2026-12-24"
+          "stress_percentile": 23.0,
+          "as_of": "2026-12-28"
         },
         {
-          "key": "spy_volume",
-          "label": "SPY Volume vs Normal",
-          "group": "activity",
+          "key": "rv_ust",
+          "label": "Treasury Realized Vol (10Y, 20d)",
+          "group": "margin",
           "state": "improving",
-          "score": -2.05,
-          "score_2w_ago": -0.67,
+          "score": -1.77,
+          "score_2w_ago": -1.09,
           "pace": "faster",
-          "stress_percentile": 62.0,
-          "as_of": "2026-12-24"
+          "stress_percentile": 59.0,
+          "as_of": "2026-12-28"
         },
         {
           "key": "vix",
           "label": "VIX",
           "group": "margin",
           "state": "improving",
-          "score": -2.9,
-          "score_2w_ago": 1.98,
+          "score": -1.8,
+          "score_2w_ago": 1.03,
           "pace": "faster",
-          "stress_percentile": 7.0,
-          "as_of": "2026-12-24"
+          "stress_percentile": 17.0,
+          "as_of": "2026-12-28"
+        },
+        {
+          "key": "rv_spx",
+          "label": "S&P 500 Realized Vol (20d)",
+          "group": "margin",
+          "state": "improving",
+          "score": -1.86,
+          "score_2w_ago": 0.86,
+          "pace": "faster",
+          "stress_percentile": 87.0,
+          "as_of": "2026-12-28"
+        },
+        {
+          "key": "spy_volume",
+          "label": "SPY Volume vs Normal",
+          "group": "activity",
+          "state": "improving",
+          "score": -2.4,
+          "score_2w_ago": 0.38,
+          "pace": "faster",
+          "stress_percentile": 35.0,
+          "as_of": "2026-12-28"
         }
       ],
       "groups": [
@@ -7305,7 +7305,6 @@
       "state_history": {
         "t10y2y": [
           0,
-          0,
           1,
           0,
           0,
@@ -7463,6 +7462,7 @@
           0,
           0,
           0,
+          1,
           1,
           1,
           1,
@@ -7488,7 +7488,6 @@
         "t10y3m": [
           0,
           0,
-          0,
           -1,
           -1,
           0,
@@ -7662,6 +7661,7 @@
           1,
           1,
           1,
+          0,
           0,
           0,
           0,
@@ -7686,7 +7686,6 @@
           -1,
           -1,
           -1,
-          -1,
           0,
           0,
           -1,
@@ -7846,12 +7845,12 @@
           1,
           -1,
           0,
+          -1,
           -1,
           -1
         ],
         "ccc": [
           0,
-          0,
           -1,
           -1,
           -1,
@@ -8026,6 +8025,7 @@
           1,
           0,
           0,
+          -1,
           -1,
           -1,
           -1,
@@ -8047,7 +8047,6 @@
           0,
           0,
           0,
-          0,
           -1,
           -1,
           -1,
@@ -8203,6 +8202,7 @@
           0,
           0,
           0,
+          -1,
           -1,
           -1,
           -1,
@@ -8230,7 +8230,6 @@
           null,
           null,
           null,
-          null,
           -1,
           -1,
           -1,
@@ -8393,11 +8392,11 @@
           -1,
           0,
           0,
-          -1
+          -1,
+          0
         ],
         "breadth": [
           0,
-          0,
           1,
           1,
           1,
@@ -8575,6 +8574,7 @@
           1,
           0,
           0,
+          1,
           1
         ],
         "vix": [
@@ -8596,7 +8596,6 @@
           -1,
           -1,
           -1,
-          -1,
           0,
           0,
           0,
@@ -8752,6 +8751,7 @@
           1,
           1,
           0,
+          -1,
           -1,
           -1,
           -1,
@@ -8766,7 +8766,6 @@
           -1,
           -1,
           -1,
-          -1,
           0,
           -1,
           -1,
@@ -8910,6 +8909,7 @@
           -1,
           0,
           0,
+          1,
           1,
           1,
           1,
@@ -8942,7 +8942,6 @@
           1
         ],
         "sofr_effr": [
-          -1,
           0,
           -1,
           1,
@@ -9113,6 +9112,7 @@
           0,
           0,
           -1,
+          0,
           0,
           0,
           0,
@@ -9146,7 +9146,6 @@
           0,
           0,
           0,
-          0,
           -1,
           -1,
           -1,
@@ -9303,7 +9302,8 @@
           0,
           1,
           1,
-          0
+          1,
+          1
         ],
         "move": [
           -1,
@@ -9321,7 +9321,6 @@
           -1,
           -1,
           -1,
-          -1,
           0,
           0,
           -1,
@@ -9485,7 +9484,8 @@
           -1,
           -1,
           -1,
-          -1
+          -1,
+          0
         ],
         "rv_spx": [
           1,
@@ -9493,7 +9493,6 @@
           1,
           1,
           1,
-          1,
           0,
           0,
           0,
@@ -9665,6 +9664,7 @@
           1,
           1,
           0,
+          -1,
           -1,
           -1,
           -1
@@ -9675,7 +9675,6 @@
           1,
           1,
           1,
-          1,
           0,
           0,
           0,
@@ -9846,13 +9845,13 @@
           -1,
           -1,
           1,
+          -1,
           -1,
           -1,
           -1,
           -1
         ],
         "rv_dxy": [
-          1,
           0,
           0,
           0,
@@ -10029,6 +10028,7 @@
           1,
           1,
           1,
+          0,
           0,
           0,
           0
@@ -10053,7 +10053,6 @@
           -1,
           -1,
           -1,
-          -1,
           0,
           -1,
           0,
@@ -10211,6 +10210,7 @@
           1,
           1,
           0,
+          -1,
           -1,
           -1,
           -1
@@ -10222,7 +10222,6 @@
           1,
           1,
           1,
-          1,
           0,
           0,
           -1,
@@ -10378,6 +10377,7 @@
           1,
           1,
           0,
+          -1,
           -1,
           -1,
           -1,
@@ -10399,12 +10399,6 @@
         ]
       },
       "history": [
-        {
-          "date": "2026-04-10",
-          "deteriorating": 4,
-          "improving": 6,
-          "total": 16
-        },
         {
           "date": "2026-04-13",
           "deteriorating": 3,
@@ -11475,8 +11469,14 @@
         },
         {
           "date": "2026-12-24",
-          "deteriorating": 3,
+          "deteriorating": 4,
           "improving": 10,
+          "total": 17
+        },
+        {
+          "date": "2026-12-28",
+          "deteriorating": 4,
+          "improving": 8,
           "total": 17
         }
       ]
