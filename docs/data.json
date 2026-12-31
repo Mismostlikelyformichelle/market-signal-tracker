@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T20:55:40.547311+00:00",
+  "generated_at": "2026-12-31T20:38:51.055779+00:00",
   "composite": {
     "status": "Mild Watch",
     "watches": 1,
@@ -16,14 +16,6 @@
       "status": "Watch",
       "thresholds": "Calm >0.25 \u00b7 Watch 0\u20130.25 \u00b7 Alert <0",
       "history": [
-        {
-          "date": "2026-09-30",
-          "value": 0.41
-        },
-        {
-          "date": "2026-10-01",
-          "value": 0.46
-        },
         {
           "date": "2026-10-02",
           "value": 0.45
@@ -267,14 +259,6 @@
       "status": "Calm",
       "thresholds": "Calm <400bps \u00b7 Watch 400\u2013500bps \u00b7 Alert >500bps",
       "history": [
-        {
-          "date": "2026-09-30",
-          "value": 3.12
-        },
-        {
-          "date": "2026-10-01",
-          "value": 3.24
-        },
         {
           "date": "2026-10-02",
           "value": 3.1
@@ -529,14 +513,6 @@
       "status": "Normal",
       "thresholds": "Calm <15 \u00b7 Normal 15\u201320 \u00b7 Elevated 20\u201325 \u00b7 High >25",
       "history": [
-        {
-          "date": "2026-09-30",
-          "value": 16.34000015258789
-        },
-        {
-          "date": "2026-10-01",
-          "value": 16.389999389648438
-        },
         {
           "date": "2026-10-02",
           "value": 15.3100004196167
@@ -799,18 +775,6 @@
       "status": "Calm",
       "thresholds": "Calm: spread \u22652 (contango) \u00b7 Watch 0\u20132 (flattening) \u00b7 Alert <0 (inverted)",
       "history": [
-        {
-          "date": "2026-09-30",
-          "vix9d": 14.2,
-          "vix": 16.34,
-          "vix3m": 18.37
-        },
-        {
-          "date": "2026-10-01",
-          "vix9d": 14.0,
-          "vix": 16.39,
-          "vix3m": 18.58
-        },
         {
           "date": "2026-10-02",
           "vix9d": 12.06,
@@ -1189,14 +1153,6 @@
       "thresholds": "Based on 20-day move: Calm <2% \u00b7 Watch 2\u20134% \u00b7 Alert >4%",
       "history": [
         {
-          "date": "2026-09-30",
-          "value": 101.44999694824219
-        },
-        {
-          "date": "2026-10-01",
-          "value": 102.0999984741211
-        },
-        {
           "date": "2026-10-02",
           "value": 101.93000030517578
         },
@@ -1460,14 +1416,6 @@
       "thresholds": "Based on 20-day move: Calm <6% \u00b7 Watch 6\u201312% \u00b7 Alert >12%",
       "history": [
         {
-          "date": "2026-09-30",
-          "value": 4186.7001953125
-        },
-        {
-          "date": "2026-10-01",
-          "value": 4202.2998046875
-        },
-        {
           "date": "2026-10-02",
           "value": 4162.2998046875
         },
@@ -1724,32 +1672,21 @@
   },
   "vix_intraday": {
     "latest": {
-      "timestamp": "2026-12-29T20:40:00+00:00",
-      "value": 15.539999961853027
+      "timestamp": "2026-12-31T20:23:00+00:00",
+      "value": 17.829999923706055
     },
     "series": [
       {
-        "timestamp": "2026-12-29T20:40:00+00:00",
-        "value": 15.539999961853027
+        "timestamp": "2026-12-31T20:23:00+00:00",
+        "value": 17.829999923706055
       }
     ],
-    "session_date": "2026-12-29",
+    "session_date": "2026-12-31",
     "is_stale": false
   },
   "econ_calendar": {
     "days_ahead": 30,
-    "events": [
-      {
-        "date": "2026-12-23",
-        "name": "GDP Release",
-        "is_past": true,
-        "headline": {
-          "text": "US third-quarter GDP growth unrevised at 4.3%",
-          "source": "Reuters",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc0h5ODBlNHNoQWJOcnNlYTU3OUEyek05SHhVQ3JQQkRVcC1ENFVwSU16dGxUdmQwak1FTUVrUHZadVlwbjJIYmpvcWp1ekhLX0tqQm5mbTR0Wk5IYnIxRVptd1IzMHc0cGhlQ2lLdkNhMnJ4SFg4b2hjS2liMURpLXg2V2d3MXhSa3hFSVhB?oc=5"
-        }
-      }
-    ],
+    "events": [],
     "last_refreshed": "2026-12-23T19:28:21.250083+00:00"
   },
   "headlines": [
